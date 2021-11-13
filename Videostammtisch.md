@@ -1,5 +1,3 @@
-# Videostammtisch
-
 Der Videostammtisch findet aktuell wöchentlich statt und wird *live* auf [Twitch](https://www.twitch.tv/retro_kompott) gestreamt und auf [Youtube](https://www.youtube.com/channel/UC3n_WXlK-BlcGAJOMMV2vaQ) veröffentlicht.
 
 Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompott-Webseite](http://blog.retrokompott.de/live-video-stammtisch). Eine Übersicht über die geplanten Sendungen stehen im [Sendeplan](http://blog.retrokompott.de/sendeplan).
