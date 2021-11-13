@@ -60,7 +60,7 @@ Interessant ist, dass nichts nachbearbeitet wurde, die beiden sind sehr synchron
 
 *21:43 Outro*
 
-Das Hintergrundbild im Outro ist ein Auszug aus dem Titelbildschirm von Shadow of the Beast 2 und das Biest, von dem der Lurch verfolgt wird, ist das Spieler Sprite aus der Amigaversion von Shadow the the Beast.
+Das Hintergrundbild im Outro ist ein Auszug aus dem Titelbildschirm von Shadow of the Beast 2 und das Biest, von dem der Lurch verfolgt wird, ist das Spieler Sprite aus der Amigaversion von Shadow of the Beast.
 
 ### [Episode 075 - Dungeon Keeper](https://www.youtube.com/watch?v=HycPFCKe1fk)
 
