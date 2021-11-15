@@ -1,4 +1,6 @@
-|*Besucht uns*        ||
+---
+*Besucht uns und unsere Community*:
+|||
 |:--------------------|:--------------------------------------------------------------------------------------------------------
 |Homepage             | [https://www.retrokompott.de](https://www.retrokompott.de)
 |Podcast Feed         | [http://blog.retrokompott.de/feed](http://blog.retrokompott.de/feed)
