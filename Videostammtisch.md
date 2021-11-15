@@ -2,7 +2,7 @@ Der Videostammtisch findet aktuell wöchentlich statt und wird *live* auf [Twitc
 
 Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompott-Webseite](http://blog.retrokompott.de/live-video-stammtisch). Eine Übersicht über die geplanten Sendungen stehen im [Sendeplan](http://blog.retrokompott.de/sendeplan).
 
-## Liste der Easter Eggs in den Best Of's
+## Liste der Easter Eggs in den Best Of's 🥚
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
 
