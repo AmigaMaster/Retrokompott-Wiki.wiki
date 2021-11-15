@@ -4,13 +4,55 @@ Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompo
 
 ## Liste der Easter Eggs in den Best Of's
 
+### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
+
+Unser erster Versuch und leider ist viel zu wenig vom Spiel zu sehen, was wir deshalb in Videostammtisch 050 nachgeholt haben.
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 002 - R-Type](https://www.youtube.com/watch?v=Zd-twKQaIyA)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 003 - Cannon Fodder](https://www.youtube.com/watch?v=MkcQEoHqBFY)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 004 - IO](https://www.youtube.com/watch?v=NoycionG814)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 005 - Top Banana](https://www.youtube.com/watch?v=FKgMC_IeGxU)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 006 - Ghouls´n Ghosts](https://www.youtube.com/watch?v=6Lxa0sUVPCs)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 007 - Giana Sisters](https://www.youtube.com/watch?v=6MS9K9Vi9iM)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 008 - Paperboy](https://www.youtube.com/watch?v=DpVeEjVdVAs)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 009 - Rodland](https://www.youtube.com/watch?v=7ALlA1R6WWI)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 010 - Outrun](https://www.youtube.com/watch?v=hMM1cwdC1po)
+
+In dieser Episode gibt es keine Easter Eggs.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 071 - Wings](https://www.youtube.com/watch?v=VSuGbGvOKVQ)
 
-*09:30 Kleiner Ingo*
+*[09:30](https://www.youtube.com/watch?v=VSuGbGvOKVQ&t=570) Kleiner Ingo*
 
 Nachdem in Wings der Pilot mit dem Namen Ingo gestorben ist, nennt Ingo den neuen Spieler "Ingi". Da dieses wie die kleine Form von Ingo klingt, wurden folgende Anpassungen vorgenommen:
 
@@ -19,60 +61,60 @@ Nachdem in Wings der Pilot mit dem Namen Ingo gestorben ist, nennt Ingo den neue
 - Pagefault2000 zu Pagefault200 geändert
 - auch der Zoom Name unten links im Bild wurde auf Ingi angepasst
 
-*18:09 - Outro: Lurch im Flugzeug*
+*[18:09](https://www.youtube.com/watch?v=VSuGbGvOKVQ&t=1089) Outro*
 
-Der Lurch unternimmt eine kleine Spritztour im Wings-Flugzeug.
+Der Lurch sitzt im Wings-Flugzeug.
 
 ### [Episode 072 - Barbie](https://www.youtube.com/watch?v=hcxD9G4aCHs)
 
-*03:35 Stefans Jaulen*
+*[03:35](https://www.youtube.com/watch?v=hcxD9G4aCHs&t=215) Stefans Jaulen*
 
 Stefans Jaulen ist in Wirklichkeit ein bearbeiteter Wildkatzenschrei.
 
-*09:13 Explicit Schild*
+*[09:13](https://www.youtube.com/watch?v=hcxD9G4aCHs&t=553) Explicit Schild*
 
 Das Schild zeigt zwei stilisierte Brüste in Anlehnung an den expliziten Inhalt (und Robin schaut interessiert hin 😂).
 
 ### [Episode - 073 - Die Siedler](https://www.youtube.com/watch?v=vqxZH0Fj1Ug)
 
-*00:00 Intro*
+*[00:00](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=0) Intro*
 
 Das Intro ist zum Teil mit zusätzlichen Soundeffekten nachvertont, die es so im eigentlichen Spiel nicht gibt.
 
-*14:09 Michael hustet*
+*[14:09](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=849) Michael hustet*
 
 Das eingespielte Husten stammt nicht aus den Videostammtischen
 
-*16:58 Berufe der Siedler*
+*[16:58](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=1018) Berufe der Siedler*
 
 Immer wenn Michael einen Beruf aufzählt, erscheint der passende Soundeffekt dazu.
 
 ### [Episode 074 - Shadow of the Beast](https://www.youtube.com/watch?v=-3VWYBvYErE)
 
-*06:28 Boing Ball*
+*[06:28](https://www.youtube.com/watch?v=-3VWYBvYErE&t=388) Boing Ball*
 
 Nachdem Ingo Lionheart nicht mag und vorher schon über einige Amiga Spiele hergezogen ist, wird er vom Boing Ball aus dem Videostammtisch geschubst.
 
-*15:58 Chor*
+*[15:58](https://www.youtube.com/watch?v=-3VWYBvYErE&t=958) Chor*
 
 Während Danny "Meine Augen, meine Augen" zitiert, ist parallel dazu das Original von Andreas aus dem Top Banana Videostammtisch zu hören.
 Interessant ist, dass nichts nachbearbeitet wurde, die beiden sind sehr synchron und selbst die Tonlage passt hervorragend zusammen.
 
-*21:43 Outro*
+*[21:43](https://www.youtube.com/watch?v=-3VWYBvYErE&t=1303) Outro*
 
 Das Hintergrundbild im Outro ist ein Auszug aus dem Titelbildschirm von Shadow of the Beast 2 und das Biest, von dem der Lurch verfolgt wird, ist das Spieler Sprite aus der Amigaversion von Shadow of the Beast.
 
 ### [Episode 075 - Dungeon Keeper](https://www.youtube.com/watch?v=HycPFCKe1fk)
 
-*04:54 Huhn*
+*[04:54](https://www.youtube.com/watch?v=HycPFCKe1fk&t=294) Huhn*
 
 Im Chatfenster oben links erscheint thematisch passend ein Huhn.
 
-*06:15 Föhn*
+*[06:15](https://www.youtube.com/watch?v=HycPFCKe1fk&t=375) Föhn*
 
 Ingo erscheint als föhnender Geist. Der Teil stammt aus einer Twitch Gala, in der Ingo versucht mit dem Föhn eine alte Kunststoffschutzfolie von einem Gamepad zu lösen.
 
-*10:09 Outro*
+*[10:09](https://www.youtube.com/watch?v=HycPFCKe1fk&t=609) Outro*
 
 Die verschiedenen Stimmenauszüge gliedern sich wie folgt:
 
