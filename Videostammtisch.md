@@ -86,6 +86,30 @@ In dieser Episode gibt es keine Easter Eggs.
 
 In dieser Episode gibt es keine Easter Eggs.
 
+### [Episode 021 - Ruff'n Tumble](https://www.youtube.com/watch?v=2w66mf0KX4A)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 022 - Last Ninja 2](https://www.youtube.com/watch?v=N-lQ249Wx-g)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 023 - X-Out](https://www.youtube.com/watch?v=HLGTKCSRXN0)
+
+*[00:00](https://www.youtube.com/watch?v=HLGTKCSRXN0&t=0) Intro*
+
+Die erste Episode mit den Lurch-Intro.
+
+### [Episode 024 - Lost Vikings](https://www.youtube.com/watch?v=Qp7yCjKJ05c)
+
+*[00:12](https://www.youtube.com/watch?v=Qp7yCjKJ05c&t=12) Mond*
+
+Die Ausblendung des Best Of Titels ist so gestaltet, dass es so aussieht als würde der Mond die Einblendung verdrängen.
+
+### [Episode 025 - Turrican 3 und andere](https://www.youtube.com/watch?v=8PSIiVyhI-I)
+
+In dieser Episode gibt es keine Easter Eggs.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
