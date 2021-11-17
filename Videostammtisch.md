@@ -46,6 +46,46 @@ In dieser Episode gibt es keine Easter Eggs.
 
 In dieser Episode gibt es keine Easter Eggs.
 
+### [Episode 011 - Apidya](https://www.youtube.com/watch?v=QR1__CZLWaQ)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 012 - Paradroid](https://www.youtube.com/watch?v=bJX0Dk8s5qo)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 013 - Rick Dangerous](https://www.youtube.com/watch?v=RsTKlY4b_Yg)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 014 - Ugh](https://www.youtube.com/watch?v=hHPXNQ60EW4)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 015 - Bubble Bobble](https://www.youtube.com/watch?v=rP88XFZMwn4)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 016 - Thunderblade](https://www.youtube.com/watch?v=9hqwFe0GuKI)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 017 - Bomb Jack](https://www.youtube.com/watch?v=vs-Rs6XTO88)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 018 - Turrican](https://www.youtube.com/watch?v=IyTvk1LnKAk)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 019 - Last Ninja](https://www.youtube.com/watch?v=q9oycisNTnw)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 020 - Turrican 2](https://www.youtube.com/watch?v=2w66mf0KX4A)
+
+In dieser Episode gibt es keine Easter Eggs.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
