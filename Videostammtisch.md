@@ -110,6 +110,16 @@ Die Ausblendung des Best Of Titels ist so gestaltet, dass es so aussieht als wü
 
 In dieser Episode gibt es keine Easter Eggs.
 
+### [Episode 026 - James Pond](https://www.youtube.com/watch?v=izT2SC4jw1c)
+
+*Allgemein*
+
+Die Texteinblendungen haben immer einen Bezug zu James Bond Filmen.
+
+*[14:57](https://youtu.be/izT2SC4jw1c?t=897)* Outro
+
+Der arme Lurch gerät zwischen die Fronten und wird verletzt.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
