@@ -116,9 +116,23 @@ In dieser Episode gibt es keine Easter Eggs.
 
 Die Texteinblendungen haben immer einen Bezug zu James Bond Filmen.
 
-*[14:57](https://youtu.be/izT2SC4jw1c?t=897)* Outro
+*[14:57](https://youtu.be/izT2SC4jw1c?t=897) Outro*
 
 Der arme Lurch gerät zwischen die Fronten und wird verletzt.
+
+### [Episode 027 - Castle of Illusion](https://www.youtube.com/watch?v=VXDFrHaUlmM)
+
+*[00:00](https://www.youtube.com/watch?v=VXDFrHaUlmM&t=0) Krankenwagen*
+
+Der Krankenwagen bezieht sich noch auf das Ende von Episode 026, als der Lurch angeschossen wird. Der Krankenwagen ist auf dem Rückweg, nachdem er den Lurch verarztet hat. Wer ganz genau hinschaut, wird auch das Pflaster am Lurchschwanz entdecken.
+
+*[05:10](https://www.youtube.com/watch?v=VXDFrHaUlmM&t=310) Filmtitel*
+
+Angriff der Killertomaten-Äpfel ist ein Bezug auf den Film [Angriff der Killertomaten](https://www.imdb.com/title/tt0080391). Der Zusatz "Äpfel" kommt daher weil Patrick den in der Grafik dargestellten roten Apfel versehentlich als Tomate betitelt.
+
+*[14:42](https://www.youtube.com/watch?v=VXDFrHaUlmM&t=882) Outro*
+
+Auch hier trägt der Lurch noch sein Pflaster.
 
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
