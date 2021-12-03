@@ -134,6 +134,20 @@ Angriff der Killertomaten-Äpfel ist ein Bezug auf den Film [Angriff der Killert
 
 Auch hier trägt der Lurch noch sein Pflaster.
 
+### [Episode 028 - Cool Spot](https://www.youtube.com/watch?v=FGzh5D1ULNY)
+
+*[19:39](https://www.youtube.com/watch?v=FGzh5D1ULNY&t=1179) Outro*
+
+Das kurze Zucken / Blinken am Ende der Folge stellt das Ausschalten eines Röhrenbildschirms dar. Der Effekt tritt in dieser Episode das erste mal auf und wird in vielen der folgenden Stammtische ebenfalls genutzt. Der Soundeffekt stammt von einem echten Röhrenfernseher, leider ohne Angabe des Modells.
+
+### [Episode 029 - Katakis](https://www.youtube.com/watch?v=aP3m70SoiuI)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 030 - Traps 'n' Treasures](https://www.youtube.com/watch?v=mV1SECZjGIQ)
+
+In dieser Episode gibt es keine Easter Eggs.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
