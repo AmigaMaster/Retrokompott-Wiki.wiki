@@ -152,6 +152,20 @@ In dieser Episode gibt es keine Easter Eggs.
 
 In dieser Episode gibt es keine Easter Eggs.
 
+### [Episode 031 - Last Ninja 3](https://www.youtube.com/watch?v=1Oqxdb02-Qk)
+
+*Allgemein*
+
+Es wurden diverse Spielszenen nachvertont.
+
+*[02:43](https://www.youtube.com/watch?v=1Oqxdb02-Qk&t=163) Ein Lemming zu Besuch*
+
+Nachdem Ingo von Klippen und herunterstürzen und Michael vom Spiel Lemmings sprechen, läuft doch zufällig eines der putzigen, behaarten Tiere durch das Bild.
+
+*[21:44](https://www.youtube.com/watch?v=1Oqxdb02-Qk&t=1304) Danny muss töten*
+
+Die Szene ist eine Anlehnung an Terminator. Danny's Stimme und Augen wurden nur etwas nachbearbeitet.
+
 ### [Episode 071 - Wings](https://www.youtube.com/watch?v=VSuGbGvOKVQ)
 
 *[09:30](https://www.youtube.com/watch?v=VSuGbGvOKVQ&t=570) Kleiner Ingo*
