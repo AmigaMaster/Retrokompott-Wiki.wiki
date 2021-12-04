@@ -148,10 +148,6 @@ In dieser Episode gibt es keine Easter Eggs.
 
 In dieser Episode gibt es keine Easter Eggs.
 
-### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 031 - Last Ninja 3](https://www.youtube.com/watch?v=1Oqxdb02-Qk)
 
 *Allgemein*
@@ -165,6 +161,10 @@ Nachdem Ingo von Klippen und herunterstürzen und Michael vom Spiel Lemmings spr
 *[21:44](https://www.youtube.com/watch?v=1Oqxdb02-Qk&t=1304) Danny muss töten*
 
 Die Szene ist eine Anlehnung an Terminator. Danny's Stimme und Augen wurden nur etwas nachbearbeitet.
+
+### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
+
+In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 071 - Wings](https://www.youtube.com/watch?v=VSuGbGvOKVQ)
 
