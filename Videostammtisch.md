@@ -162,6 +162,24 @@ Nachdem Ingo von Klippen und herunterstürzen und Michael vom Spiel Lemmings spr
 
 Die Szene ist eine Anlehnung an Terminator. Danny's Stimme und Augen wurden nur etwas nachbearbeitet.
 
+### [Episode 032 - Lionheart](https://www.youtube.com/watch?v=OMXATBID01k)
+
+*Allgemein*
+
+Es gibt an mehreren Stellen Hinweis auf Wasser und sterbende Ninjas. Das bezieht sich auf die Last Ninja Videostammtische, bei dem der Ninja immer stirbt, sobald er Wasser berührt.
+
+*[00:00](https://www.youtube.com/watch?v=OMXATBID01k) Intro*
+
+Man kann im Hintergrund ganz schwach das Design der Lionheart Spielepackung sehen und ein echter Löwe ist zu hören.  
+
+*[43:35](https://www.youtube.com/watch?v=OMXATBID01k&t=2615) Pieper*
+
+Danny's Pieper hat nicht funktioniert und wurde nachträglich mit verschiedenen Katzengeräuschen (passend zu Lionheart) vertont.
+
+*[49:59](https://www.youtube.com/watch?v=OMXATBID01k&t=2999) Fun Fact*
+
+Die Szene, in der Arne ununterbrochen redet, ist **nicht** zusammengeschnitten oder in anderer Form nachvertont oder verändert. Auch Olivers Versuche dazwischen zu grätschen sind real. Es handelt sich um einen ungeschnittenen, langen Take, der in doppelter Geschwindigkeit abgespielt wird.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
