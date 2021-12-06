@@ -180,6 +180,20 @@ Danny's Pieper hat nicht funktioniert und wurde nachträglich mit verschiedenen 
 
 Die Szene, in der Arne ununterbrochen redet, ist **nicht** zusammengeschnitten oder in anderer Form nachvertont oder verändert. Auch Olivers Versuche dazwischen zu grätschen sind real. Es handelt sich um einen ungeschnittenen, langen Take, der in doppelter Geschwindigkeit abgespielt wird.
 
+### [Episode 033 - Hard 'n' Heavy](https://www.youtube.com/watch?v=4oazL11rraE)
+
+*Allgemein*
+
+Da Patrick häufig auf seinen Tisch bzw. Arcadestick geklopft hat, wird als Running Gag immer eine kleine Staubwolke eingeblendet.
+
+*[26:35](https://www.youtube.com/watch?v=4oazL11rraE&t=1595) Lache*
+
+Das ist wirklich rein Patricks Lache, nur um neun Halbtöne tiefer abgespielt.
+
+### [Episode 034 - Golden Axe](https://www.youtube.com/watch?v=7FSK6S3pXb0)
+
+In dieser Episode gibt es keine Easter Eggs.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
