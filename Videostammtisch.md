@@ -194,6 +194,32 @@ Das ist wirklich rein Patricks Lache, nur um neun Halbtöne tiefer abgespielt.
 
 In dieser Episode gibt es keine Easter Eggs.
 
+### [Episode 035 - Impossible Mission](https://www.youtube.com/watch?v=HRCoHwgmIjY)
+
+*[26:34](https://www.youtube.com/watch?v=HRCoHwgmIjY&t=1594) Outro*
+
+Das Outro stellt den Lurch dar, wie er einen Aufzug verlässt und dann stirbt. Die Soundeffekte dazu stammen aus dem Impossible Mission Spiel.
+
+### [Episode 036 - Rainbow Island](https://www.youtube.com/watch?v=Io-cfga9Tu4)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 037 - North & South](https://www.youtube.com/watch?v=hCG3AUCey7w)
+
+*Allgemein*
+
+Es wurden diverse Spielszenen nachvertont, häufig mit den original Soundeffekten.
+
+### [Episode 038 - Defender of the Crown](https://www.youtube.com/watch?v=Z6QZGbA8hM4)
+
+*Allgemein*
+
+Es wurden viele Spielszenen nachvertont.
+
+*[24:21](https://www.youtube.com/watch?v=Z6QZGbA8hM4&t=1461) Ausrufezeichen und Soundeffekt*
+
+Das Ausrufezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid, in dem dem Spieler auf diese Art und Weise vermittelt wird, dass er entdeckt wurde.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
