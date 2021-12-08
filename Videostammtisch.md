@@ -220,6 +220,24 @@ Es wurden viele Spielszenen nachvertont.
 
 Das Ausrufezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid, in dem dem Spieler auf diese Art und Weise vermittelt wird, dass er entdeckt wurde.
 
+### [Episode 039 - Chaos Engine](https://www.youtube.com/watch?v=dwCJULf9SJ4)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 040 - Lemmings](https://www.youtube.com/watch?v=aOmXI8F5mBI)
+
+*Allgemein*
+
+Es wurden diverse Soundeffekte aus dem Spiel Lemmings in diesem (und anderen) Best Of's benutzt.
+
+*[29:22](https://www.youtube.com/watch?v=aOmXI8F5mBI&t=1762) Dialog*
+
+Der Dialog im Outro hat so nie stattgefunden, sondern wurde rein aus Ausschnitten aus dem Lemmings Videostammtisch zusammengeschnitten.
+
+*[29:41](https://www.youtube.com/watch?v=aOmXI8F5mBI&t=1871) Grüße*
+
+In der Namensliste am Ende finden sich die Namen der bisherigen Videostammtischteilnehmer wieder. Man muss sich das Video schon Bild für Bild anschauen, da jeder Name maximal für 2 Bilder zu sehen ist. Die Namensliste umfasst insgesamt 3333 Einträge.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
