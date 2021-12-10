@@ -238,6 +238,38 @@ Der Dialog im Outro hat so nie stattgefunden, sondern wurde rein aus Ausschnitte
 
 In der Namensliste am Ende finden sich die Namen der bisherigen Videostammtischteilnehmer wieder. Man muss sich das Video schon Bild für Bild anschauen, da jeder Name maximal für 2 Bilder zu sehen ist. Die Namensliste umfasst insgesamt 3333 Einträge.
 
+### [Episode 041 - Duck Tales](https://www.youtube.com/watch?v=PnDJ5I-mScw)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 042 - Alien Breed](https://www.youtube.com/watch?v=PT00stjsv7c)
+
+*[34:39](https://www.youtube.com/watch?v=PT00stjsv7c&t=2079) Outro*
+
+Im Outro werden wir von Aliens überrannt. Wer ganz genau hinhört und hinschaut, der hört Ingo mit einem "What?!?" und wer einen gut eingestellten Monitor hat (Smartphones stellen das mangels ausreichendem Kontrast nicht dar!), der erkennt, dass bei den Schüssen immer kurz ein roter Text aufflackert. Die eingeblendeten Texte sind:
+
+- `* S * O * S *`
+- `W I R  W E R D E N  A N G E G R I F F E N !`
+- `R U F T  R I P L E Y !`
+
+Mit Ripley ist natürlich Ellen Ripley aus der Alien Filmreihe gemeint.
+
+### [Episode 043 - Qwak](https://www.youtube.com/watch?v=1mtoApmlUGE)
+
+*[30:26](https://www.youtube.com/watch?v=1mtoApmlUGE&t=1826) Outro*
+
+Die Qwak-Ente wird gegrillt (das hat sie auch verdient!).
+
+### [Episode 044 - California Games](https://www.youtube.com/watch?v=05Btgb-0GLI)
+
+*[20:48](https://www.youtube.com/watch?v=05Btgb-0GLI&t=1248) Nachvertonung*
+
+Ab hier wurden sehr viele Spielszenen nachvertont.
+
+### [Episode 045 - Syndicate](https://www.youtube.com/watch?v=QWNUJop6Hpo)
+
+In dieser Episode gibt es keine Easter Eggs.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
