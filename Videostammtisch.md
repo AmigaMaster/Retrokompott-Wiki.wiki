@@ -270,6 +270,24 @@ Ab hier wurden sehr viele Spielszenen nachvertont.
 
 In dieser Episode gibt es keine Easter Eggs.
 
+### [Episode 046 - Test Drive](https://www.youtube.com/watch?v=Jm54xRYSlqc)
+
+*Allgemein*
+
+Es wurden viele Spielszenen nachvertont.
+
+*[12:53](https://www.youtube.com/watch?v=Jm54xRYSlqc&t=773) Landesspezifische Musik, Deutschland*
+
+Wenn Manfred durch die verschiedenen Länder reist, ertönt immer eine dazu klischeehafte "Melodie". Hier Blasmusik für Deutschland.
+
+*[14:22](https://www.youtube.com/watch?v=Jm54xRYSlqc&t=862) Italien*
+
+Das Geräusch eines Vespa Rollers.
+
+*[17:19](https://www.youtube.com/watch?v=Jm54xRYSlqc&t=1039) Spanien*
+
+Ein Flamenco.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
