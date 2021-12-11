@@ -288,6 +288,28 @@ Das Geräusch eines Vespa Rollers.
 
 Ein Flamenco.
 
+### [Episode 047 - Hexenküche](https://www.youtube.com/watch?v=I1FJH2LAKvM)
+
+*Allgemein*
+
+Es wurden einige Spielszenen nachvertont.
+
+*[08:05](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=485) Fliegende Hexen*
+
+Die um Patrick fliegenden Hexen wurden nachvertont.
+
+*[09:41](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=581) Oliver weint*
+
+Nicht wirklich, auch das wurde nachvertont.
+
+*[09:50](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=590) Lemmings*
+
+Das berühmte "Oh No" stammt aus Lemmings.
+
+*[25:51](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=1551) Fliegenklatsche*
+
+Im Outro werden die fliegenden Hexen mit der Fliegenklatsche eine nach der anderen plattgemacht.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
