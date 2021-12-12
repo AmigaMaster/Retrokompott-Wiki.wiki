@@ -292,9 +292,7 @@ Ein Flamenco.
 
 *Allgemein*
 
-Es wurden einige Spielszenen nachvertont.
-
-*[08:05](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=485) Fliegende Hexen*
+Es wurden einige Spielszenen sowie die um Patrick herum fliegenden Hexen nachvertont.
 
 Die um Patrick fliegenden Hexen wurden nachvertont.
 
@@ -309,6 +307,20 @@ Das berühmte "Oh No" stammt aus Lemmings.
 *[25:51](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=1551) Fliegenklatsche*
 
 Im Outro werden die fliegenden Hexen mit der Fliegenklatsche eine nach der anderen plattgemacht.
+
+### [Episode 048 - Hexenküche 2](https://www.youtube.com/watch?v=ks2mvYan13g)
+
+*[05:23](https://www.youtube.com/watch?v=ks2mvYan13g&t=323) Arnes Lache*
+
+AB dem Zeitpunkt, an dem Arne das erste mal die Lache nachmacht, wird es in diesem und folgenden Best Of's immer wieder benutzt.
+
+*[25:18](https://www.youtube.com/watch?v=ks2mvYan13g&t=1518) Gedicht*
+
+Auch im Original bringt Marcel das Gedicht nicht zu Ende, er sagt also das Wort 'scheiße' nicht. Das ist im Best Of durch einen Zensurbalken über dem Mund jedoch verdeckt. Das Ende des Gedichts erinnert stark an Heinz Erhardt.
+
+### [Episode 049 - Ports of Call](https://www.youtube.com/watch?v=jQiDTxzvIxM)
+
+Es wurden viele Spielszenen nachvertont.
 
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
