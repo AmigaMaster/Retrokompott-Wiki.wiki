@@ -6,7 +6,7 @@ Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompo
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
 
-Unser erster Versuch und leider ist viel zu wenig vom Spiel zu sehen, was wir deshalb in Videostammtisch 050 nachgeholt haben.
+Unser erster Versuch und leider ist viel zu wenig vom Spiel zu sehen, was wir deshalb in [Videostammtisch 050](#episode-050---prince-of-persia) nachgeholt haben.
 
 In dieser Episode gibt es keine Easter Eggs.
 
@@ -321,6 +321,32 @@ Auch im Original bringt Marcel das Gedicht nicht zu Ende, er sagt also das Wort 
 ### [Episode 049 - Ports of Call](https://www.youtube.com/watch?v=jQiDTxzvIxM)
 
 Es wurden viele Spielszenen nachvertont.
+
+### [Episode 050 - Prince of Persia](https://www.youtube.com/watch?v=7zaYE_SMDis)
+
+*Allgemein*
+
+Es wurden viele Spielszenen nachvertont.
+
+*[28:30](https://www.youtube.com/watch?v=7zaYE_SMDis&t=1710) Max Headroom*
+
+Eine Anspielung auf die Serie Max Headroom aus den 80ern.
+
+### [Episode 051 - Hostages](https://www.youtube.com/watch?v=Uh8KIBCdvTI)
+
+*Allgemein*
+
+Es wurden einige Spielszenen nachvertont.
+
+### [Episode 052 - Gods](https://www.youtube.com/watch?v=h2EON6MylAM)
+
+*[03:48](https://www.youtube.com/watch?v=h2EON6MylAM&t=228) Tierlaut*
+
+Wurde ersetzt durch ein echtes Löwenbrüllen.
+
+*[13:39](https://www.youtube.com/watch?v=h2EON6MylAM&t=819) Metal Gear Solid*
+
+Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid.
 
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
