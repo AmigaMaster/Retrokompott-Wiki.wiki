@@ -348,6 +348,38 @@ Wurde ersetzt durch ein echtes Löwenbrüllen.
 
 Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid.
 
+### [Episode 053 - Marble Madness](https://www.youtube.com/watch?v=jqFGN0EWmyE)
+
+*Allgemein*
+
+Es wurden diverse Spielszenen nachvertont.
+
+*[03:56](https://www.youtube.com/watch?v=jqFGN0EWmyE&t=236) Schrei*
+
+Ab hier wurde bei jedem Absturz der Kugel Sebastians Schrei hinzugefügt.
+
+*[23:14](https://www.youtube.com/watch?v=jqFGN0EWmyE&t=1394) Lache*
+
+Miriams Lache ist nachvertont und durch eine andere Lache ersetzt.
+
+### [Episode 054 - Zombies ate my Neighbors](https://www.youtube.com/watch?v=29wwF_cJYME)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 055 - Commando](https://www.youtube.com/watch?v=Vnvklz2c4fU)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 056 - Gauntlet](https://www.youtube.com/watch?v=xzlrh66wUVc)
+
+In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 057 - Wizball](https://www.youtube.com/watch?v=6dpw_m1qDWw)
+
+*[16:12](https://www.youtube.com/watch?v=6dpw_m1qDWw&t=972) Outro*
+
+Das Outro wurde aus verschiedenen Teilen aus dem Wizball Videostammtisch zusammengeschnitten.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
