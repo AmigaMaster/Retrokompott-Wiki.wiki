@@ -380,6 +380,16 @@ In dieser Episode gibt es keine Easter Eggs.
 
 Das Outro wurde aus verschiedenen Teilen aus dem Wizball Videostammtisch zusammengeschnitten.
 
+### [Episode 058 - Soccer Kid](https://www.youtube.com/watch?v=zQl6TvGqf3E)
+
+*[00:53](https://www.youtube.com/watch?v=zQl6TvGqf3E&t=53) Ingo steht im Regen*
+
+Da Ingo Jump and Runs und Fußball nicht mag, steht er immer deprimiert im Regen. Das wiederholt sich jedes mal, wenn er im Bild ist.
+
+*[14:11](https://www.youtube.com/watch?v=zQl6TvGqf3E&t=851) Schlürfen*
+
+Das Schlürfen ist selbstverständlich nachvertont.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
