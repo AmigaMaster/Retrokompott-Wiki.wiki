@@ -406,6 +406,32 @@ Der kurz aufgehende Mond besteht aus einer Mondtextur, die über einen menschlic
 
 Es wurden viele Spielszenen nachvertont.
 
+### [Episode 061 - Menace](https://www.youtube.com/watch?v=-h19L9s_rgs)
+
+*Allgemein*
+
+Es wurden einige Spielszenen nachvertont.
+
+*[00:21](https://www.youtube.com/watch?v=-h19L9s_rgs&t=21) Mampfen*
+
+Die Aliens wurden nachvertont.
+
+*[08:11](https://www.youtube.com/watch?v=-h19L9s_rgs&t=491) Lemmings*
+
+Das berühmte "Yippie" aus Lemmings ist zu hören.
+
+*[13:17](https://www.youtube.com/watch?v=-h19L9s_rgs&t=797) Ins Mikro pusten*
+
+Auch wenn bei Ingo nichts unmöglich ist, so ist das Pusten ins Mikrofon nachvertont. Als Soundeffekt haben ein Gasventil und ein Ballon hergehalten.
+
+*[25:32](https://www.youtube.com/watch?v=-h19L9s_rgs&t=1532) Outro*
+
+Das Springen des Lurch-Raumschiffs ist dem Warpsprung aus Star Trek nachempfunden.
+
+### [Episode 062 - Sonic](https://www.youtube.com/watch?v=dZMandQIdaM)
+
+Durch einen Fehler beim Streaming gibt es kein Best Of.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
