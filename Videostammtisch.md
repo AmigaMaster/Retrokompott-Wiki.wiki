@@ -186,7 +186,7 @@ Die Szene, in der Arne ununterbrochen redet, ist **nicht** zusammengeschnitten o
 
 Da Patrick häufig auf seinen Tisch bzw. Arcadestick geklopft hat, wird als Running Gag immer eine kleine Staubwolke eingeblendet.
 
-*[26:35](https://www.youtube.com/watch?v=4oazL11rraE&t=1595) Lache*
+*[26:20](https://www.youtube.com/watch?v=4oazL11rraE&t=1580) Lache*
 
 Das ist wirklich rein Patricks Lache, nur um neun Halbtöne tiefer abgespielt.
 
@@ -196,7 +196,7 @@ In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 035 - Impossible Mission](https://www.youtube.com/watch?v=HRCoHwgmIjY)
 
-*[26:34](https://www.youtube.com/watch?v=HRCoHwgmIjY&t=1594) Outro*
+*[26:27](https://www.youtube.com/watch?v=HRCoHwgmIjY&t=1587) Outro*
 
 Das Outro stellt den Lurch dar, wie er einen Aufzug verlässt und dann stirbt. Die Soundeffekte dazu stammen aus dem Impossible Mission Spiel.
 
@@ -234,7 +234,7 @@ Es wurden diverse Soundeffekte aus dem Spiel Lemmings in diesem (und anderen) Be
 
 Der Dialog im Outro hat so nie stattgefunden, sondern wurde rein aus Ausschnitten aus dem Lemmings Videostammtisch zusammengeschnitten.
 
-*[29:41](https://www.youtube.com/watch?v=aOmXI8F5mBI&t=1871) Grüße*
+*[29:41](https://www.youtube.com/watch?v=aOmXI8F5mBI&t=1781) Grüße*
 
 In der Namensliste am Ende finden sich die Namen der bisherigen Videostammtischteilnehmer wieder. Man muss sich das Video schon Bild für Bild anschauen, da jeder Name maximal für 2 Bilder zu sehen ist. Die Namensliste umfasst insgesamt 3333 Einträge.
 
@@ -376,7 +376,7 @@ In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 057 - Wizball](https://www.youtube.com/watch?v=6dpw_m1qDWw)
 
-*[16:12](https://www.youtube.com/watch?v=6dpw_m1qDWw&t=972) Outro*
+*[16:03](https://www.youtube.com/watch?v=6dpw_m1qDWw&t=963) Outro*
 
 Das Outro wurde aus verschiedenen Teilen aus dem Wizball Videostammtisch zusammengeschnitten.
 
