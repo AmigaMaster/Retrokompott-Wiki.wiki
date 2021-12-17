@@ -390,6 +390,22 @@ Da Ingo Jump and Runs und Fußball nicht mag, steht er immer deprimiert im Regen
 
 Das Schlürfen ist selbstverständlich nachvertont.
 
+### [Episode 059 - Mega lo Mania](https://www.youtube.com/watch?v=e1jjtA-RlDE)
+
+*[11:00](https://www.youtube.com/watch?v=e1jjtA-RlDE&t=660) Blitz*
+
+Der Blitz stellt eine Anspielung auf den Film / die Serie Highlander dar.
+
+*[16:10](https://www.youtube.com/watch?v=e1jjtA-RlDE&t=970) Mond*
+
+Der kurz aufgehende Mond besteht aus einer Mondtextur, die über einen menschlichen Po gelegt wurde.
+
+### [Episode 060 - It came from the Desert](https://www.youtube.com/watch?v=-D31KNZVj8Y)
+
+*Allgemein*
+
+Es wurden viele Spielszenen nachvertont.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
