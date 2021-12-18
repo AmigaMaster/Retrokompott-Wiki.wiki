@@ -432,6 +432,28 @@ Das Springen des Lurch-Raumschiffs ist dem Warpsprung aus Star Trek nachempfunde
 
 Durch einen Fehler beim Streaming gibt es kein Best Of.
 
+### [Episode 063 - Command and Conquer](https://www.youtube.com/watch?v=5jjb0Q5WWfk)
+
+*[05:29](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=329) Lemmings*
+
+Die Soundeffekte stammen aus dem Spiel Lemmings und der Übergang in die Texteinblendung ist abgestimmt auf das Plop-Geräusch.
+
+*[05:47](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=347) Sonic*
+
+Hier wurde der Soundeffekt von Sonic nachgeahmt, wenn er einen Ring einsammelt.
+
+*[11:10](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=670) Baby weint*
+
+Ab hier ist im Hintergrund immer ein weinendes Baby zu hören, wenn Marcel im Bild ist und wieder über Command and Conquer herzieht. Das zieht sich durch das weitere Best of durch.
+
+*[15:58](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=958) Arnes Kommentar*
+
+Der Kommentar von Arne ist nur eingespielt und hat so nie stattgefunden. Patrick wird bezogen auf das Thema Hochzeit und Marcels und Arnes eingespieltem Kommentar rot im Gesicht bevor er plötzlich zum Teufel mutiert.
+
+*[21:40](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=1300) Outro*
+
+Im Outro wurden diverse "Mimimis" von Stefan und Danny genutzt, um "das Lied der Mimosen" zu schneiden. Das bezieht sich auf Marcel, der den ganzen Stammtisch durch nur am meckern war und hier auch wieder durch das im Hintergrund zu hörende weinende Baby dargestellt wird.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
