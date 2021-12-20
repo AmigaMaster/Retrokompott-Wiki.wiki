@@ -454,6 +454,16 @@ Der Kommentar von Arne ist nur eingespielt und hat so nie stattgefunden. Patrick
 
 Im Outro wurden diverse "Mimimis" von Stefan und Danny genutzt, um "das Lied der Mimosen" zu schneiden. Das bezieht sich auf Marcel, der den ganzen Stammtisch durch nur am meckern war und hier auch wieder durch das im Hintergrund zu hörende weinende Baby dargestellt wird.
 
+### [Episode 064 - Kikstart](https://www.youtube.com/watch?v=SyvyF5xn2aw)
+
+*[02:36](https://www.youtube.com/watch?v=SyvyF5xn2aw&t=156) Ki(c)kstart*
+
+Was Michael im Bild zeigt, ist das sogenannte Kickstart Logo des Amiga Computers, das nach dem Einschalten angezeigt wird. Nicht zu verwechseln mit dem Spiel Kikstart - und genau um diese Verwechselung geht es.
+
+*[20:43](https://www.youtube.com/watch?v=SyvyF5xn2aw&t=1243) Outro*
+
+Das "rengdengedeng" (Marcel) stammt aus dem Kikstart Videostammtisch und wurde im Abspann als verwendet.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
