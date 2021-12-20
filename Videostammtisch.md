@@ -464,6 +464,16 @@ Was Michael im Bild zeigt, ist das sogenannte Kickstart Logo des Amiga Computers
 
 Das "rengdengedeng" (Marcel) stammt aus dem Kikstart Videostammtisch und wurde im Abspann als verwendet.
 
+### [Episode 065 - Super Mario Bros](https://www.youtube.com/watch?v=gW6ubTQKKY0)
+
+*[16:55](https://www.youtube.com/watch?v=gW6ubTQKKY0&t=1015) Michael brennt*
+
+Eine mittlerweile legendäre Szene, in der Michael reichlich genervt und Feuer und Flamme ist.
+
+*[18:04](https://www.youtube.com/watch?v=gW6ubTQKKY0&t=1084) Metal Gear Solid*
+
+Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
