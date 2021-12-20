@@ -474,6 +474,23 @@ Eine mittlerweile legendäre Szene, in der Michael reichlich genervt und Feuer u
 
 Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid.
 
+### [Episode 066 - Mario 64](https://www.youtube.com/watch?v=zvBNbv0HapU)
+
+*Allgemein*
+
+Es wurden diverse Spielszenen nachvertont.
+
+*[04:10](https://www.youtube.com/watch?v=zvBNbv0HapU&t=250) Arne ist verliebt*
+
+Und das spiegelt sich in seiner RSN8887 Logo Einblendung wieder - dort steigen Herzchen nach oben.
+
+*[05:51](https://www.youtube.com/watch?v=zvBNbv0HapU&t=351) Nachvertonung*
+
+Stefans Rufe sind nicht seine eigenen, sondern zwei nachbearbeitete Rufe eines Schafs.
+
+### [Episode 067 - Pinball Dreams Reihe](https://www.youtube.com/watch?v=AZjh5zZJ3Uw)
+
+In dieser Episode gibt es keine Easter Eggs.
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
