@@ -491,6 +491,28 @@ Stefans Rufe sind nicht seine eigenen, sondern zwei nachbearbeitete Rufe eines S
 ### [Episode 067 - Pinball Dreams Reihe](https://www.youtube.com/watch?v=AZjh5zZJ3Uw)
 
 In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 068 - Rocky Horror Show](https://www.youtube.com/watch?v=Y4VMIMl4jPw)
+
+*[00:00](https://www.youtube.com/watch?v=Y4VMIMl4jPw&t=0) Intro*
+
+Das Lachen im Intro ist ein nachbearbeiteter Auszug von Arnes Hexenlachen aus dem Hexenküche Videostammtisch.
+Das "Stirb" stammt von Andreas aus einem alten Videostammtisch und wurde ebenfalls nachbearbeitet.
+
+*[10:15](https://www.youtube.com/watch?v=Y4VMIMl4jPw&t=616) Ingo drückt den Knopf*
+
+Ingos Schrei und der anschließende Dialog zwischen Michael, Arne und Miriam sind aus alten Videostammtisch Ausschnitten zusammengesetzt.
+
+*[17:02](https://www.youtube.com/watch?v=Y4VMIMl4jPw&t=1022) Arne schlürft seinen Kaffee*
+
+Ist natürlich nachvertont.
+
+*[24:27](https://www.youtube.com/watch?v=Y4VMIMl4jPw&t=1467) Outro*
+
+Der zusätzliche Abspann klärt Ingos Verbleib nach der Explosion. Die Szene ist komplett aus alten Videostammtischausschnitten zusammengesetzt:
+
+Ingo findet sich im Explosionskrater wieder. Er versucht herauszuklettern, stürzt jedoch wieder ab und bemerkt, dass er ohne Hilfe nicht aus dem Loch entkommen kann.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
