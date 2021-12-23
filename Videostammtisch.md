@@ -621,3 +621,13 @@ Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear
 *[25:26](https://www.youtube.com/watch?v=uqLt99xeYV4&t=1526) Outro*
 
 Der Hintergrund stammt aus der Eröffnungsszene von Winter Games auf dem Amiga.
+
+### [Episode 077 - Populous](https://www.youtube.com/watch?v=GVmdJVU7ib8)
+
+*[02:05](https://www.youtube.com/watch?v=GVmdJVU7ib8&t=125) Haare und schreiender Ingo*
+
+Zuerst föhnt Ingo sich seine letzten drei Haare vom Kopf, bevor er dann den Haaren schreiend hinterher rennt. Der Schrei stammt von Ingo aber aus einem anderen Videostammtisch.
+
+*[13:57](https://www.youtube.com/watch?v=GVmdJVU7ib8&t=836) Outro*
+
+Das Outro ist aus verschiedenen Auszügen aus diversen Videostammtischen zusammengeschnitten. Ingo aktiviert versehentlich seinen Föhn und Michael, Stefan und Patrick kommentieren das.
