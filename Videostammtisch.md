@@ -513,6 +513,28 @@ Der zusätzliche Abspann klärt Ingos Verbleib nach der Explosion. Die Szene ist
 
 Ingo findet sich im Explosionskrater wieder. Er versucht herauszuklettern, stürzt jedoch wieder ab und bemerkt, dass er ohne Hilfe nicht aus dem Loch entkommen kann.
 
+### [Episode 069 - Super Cars 2](https://www.youtube.com/watch?v=a_xbl4hAeN8)
+
+*[00:00](https://www.youtube.com/watch?v=a_xbl4hAeN8&t=0) Intro*
+
+Der Lurch sitzt im Porsche.
+
+*[03:57](https://www.youtube.com/watch?v=a_xbl4hAeN8&t=237) 3D Scrolltext*
+
+Der 3D Scrolltext und der Textinhalt "Krieg der Straßen" sind eine Anspielung auf Krieg der Sterne / Star Wars.
+
+*[08:18](https://www.youtube.com/watch?v=a_xbl4hAeN8&t=498) Zoomender Text*
+
+Auch hier ist der zoomende Text "Car Wars" eine Anspielung auf Star Wars / Krieg der Sterne.
+
+*[17:09](https://www.youtube.com/watch?v=a_xbl4hAeN8&t=1029) Bein zertritt Text*
+
+Eine Anspielung auf Monty Python, bei denen dieser Gag schon im Intro sowie in den Episoden immer wieder vorkam. [Monty Python's Flying Circus (Intro) S2 (1970)](https://www.youtube.com/watch?v=2AxiATxLofk)
+
+*[24:18](https://www.youtube.com/watch?v=a_xbl4hAeN8&t=1458) Outro*
+
+Auch hier fährt der Retro Lurch seine Runden im Porsche.
+
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 In dieser Episode gibt es keine Easter Eggs.
@@ -534,25 +556,21 @@ Der Lurch sitzt im Wings-Flugzeug.
 
 ### [Episode 072 - Barbie](https://www.youtube.com/watch?v=hcxD9G4aCHs)
 
-*[03:35](https://www.youtube.com/watch?v=hcxD9G4aCHs&t=215) Stefans Jaulen*
+*[03:30](https://www.youtube.com/watch?v=hcxD9G4aCHs&t=210) Stefans Jaulen*
 
 Stefans Jaulen ist in Wirklichkeit ein bearbeiteter Wildkatzenschrei.
 
-*[09:13](https://www.youtube.com/watch?v=hcxD9G4aCHs&t=553) Explicit Schild*
+*[09:10](https://www.youtube.com/watch?v=hcxD9G4aCHs&t=550) Explicit Schild*
 
 Das Schild zeigt zwei stilisierte Brüste in Anlehnung an den expliziten Inhalt (und Robin schaut interessiert hin 😂).
 
 ### [Episode - 073 - Die Siedler](https://www.youtube.com/watch?v=vqxZH0Fj1Ug)
 
-*[00:00](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=0) Intro*
-
-Das Intro ist zum Teil mit zusätzlichen Soundeffekten nachvertont, die es so im eigentlichen Spiel nicht gibt.
-
-*[14:09](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=849) Michael hustet*
+*[12:03](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=723) Manfred hustet*
 
 Das eingespielte Husten stammt nicht aus den Videostammtischen
 
-*[16:58](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=1018) Berufe der Siedler*
+*[14:47](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=887) Berufe der Siedler*
 
 Immer wenn Michael einen Beruf aufzählt, erscheint der passende Soundeffekt dazu.
 
@@ -560,7 +578,7 @@ Immer wenn Michael einen Beruf aufzählt, erscheint der passende Soundeffekt daz
 
 *[06:28](https://www.youtube.com/watch?v=-3VWYBvYErE&t=388) Boing Ball*
 
-Nachdem Ingo Lionheart nicht mag und vorher schon über einige Amiga Spiele hergezogen ist, wird er vom Boing Ball aus dem Videostammtisch geschubst.
+Nachdem Ingo Lionheart nicht mag und vorher schon über einige Amiga Spiele hergezogen ist, wird er vom Boing Ball aus dem Videostammtisch geschubst. Der zu hörende Schrei stammt von Ingo aus einem anderen Videostammtisch.
 
 *[15:58](https://www.youtube.com/watch?v=-3VWYBvYErE&t=958) Chor*
 
@@ -582,6 +600,8 @@ Im Chatfenster oben links erscheint thematisch passend ein Huhn.
 Ingo erscheint als föhnender Geist. Der Teil stammt aus einer Twitch Gala, in der Ingo versucht mit dem Föhn eine alte Kunststoffschutzfolie von einem Gamepad zu lösen.
 
 *[10:09](https://www.youtube.com/watch?v=HycPFCKe1fk&t=609) Outro*
+
+Das Outro wird Dunkel weil man hört, wie die Türen zur Hölle geschlossen werden.
 
 Die verschiedenen Stimmenauszüge gliedern sich wie folgt:
 
