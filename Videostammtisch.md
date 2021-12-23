@@ -564,7 +564,7 @@ Stefans Jaulen ist in Wirklichkeit ein bearbeiteter Wildkatzenschrei.
 
 Das Schild zeigt zwei stilisierte Brüste in Anlehnung an den expliziten Inhalt (und Robin schaut interessiert hin 😂).
 
-### [Episode - 073 - Die Siedler](https://www.youtube.com/watch?v=vqxZH0Fj1Ug)
+### [Episode 073 - Die Siedler](https://www.youtube.com/watch?v=vqxZH0Fj1Ug)
 
 *[12:03](https://www.youtube.com/watch?v=vqxZH0Fj1Ug&t=723) Manfred hustet*
 
@@ -611,3 +611,13 @@ Die verschiedenen Stimmenauszüge gliedern sich wie folgt:
 - das laute "Stirb" und "Sterbt ihr Schergen" ist Danny (nachbearbeitet)
 - "Ooooh" ist Arne
 - "Ohahaha" ist Miriam
+
+### [Episode 076 - Winter Games](https://www.youtube.com/watch?v=uqLt99xeYV4)
+
+*[22:07](https://www.youtube.com/watch?v=uqLt99xeYV4&t=1327) Metal Gear Solid*
+
+Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid.
+
+*[25:26](https://www.youtube.com/watch?v=uqLt99xeYV4&t=1526) Outro*
+
+Der Hintergrund stammt aus der Eröffnungsszene von Winter Games auf dem Amiga.
