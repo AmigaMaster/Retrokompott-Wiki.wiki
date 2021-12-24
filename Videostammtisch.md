@@ -632,8 +632,10 @@ Zuerst föhnt Ingo sich seine letzten drei Haare vom Kopf, bevor er dann den Haa
 
 Das Outro ist aus verschiedenen Auszügen aus diversen Videostammtischen zusammengeschnitten. Ingo aktiviert versehentlich seinen Föhn und Michael, Stefan und Patrick kommentieren das.
 
-### [Episode 078 - Need for Speed (noch unentdecktes vorhanden!)](https://www.youtube.com/watch?v=M2h5BLj3qGI)
+### [Episode 078 - Need for Speed (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=M2h5BLj3qGI)
 
 *[02:02](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=122) Einkaufswagen*
 
 Der Einkaufswagen ist mit "Need for Meat" betitelt, in Anlehnung an den Spieltitel und weil Manfred einen Einkaufswagen erwähnt.
+
+*[??:??] Wer findet mich?*
