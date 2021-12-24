@@ -639,3 +639,13 @@ Das Outro ist aus verschiedenen Auszügen aus diversen Videostammtischen zusamme
 Der Einkaufswagen ist mit "Need for Meat" betitelt, in Anlehnung an den Spieltitel und weil Manfred einen Einkaufswagen erwähnt.
 
 *[??:??] Wer findet mich?*
+
+### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
+
+*Allgemein*
+
+Es wurden vereinzelte Spielszenen nachvertont.
+
+Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
+
+*[??:??] Wer findet mich?*
