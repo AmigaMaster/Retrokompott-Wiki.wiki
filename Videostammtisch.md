@@ -462,7 +462,7 @@ Was Michael im Bild zeigt, ist das sogenannte Kickstart Logo des Amiga Computers
 
 *[20:43](https://www.youtube.com/watch?v=SyvyF5xn2aw&t=1243) Outro*
 
-Das "rengdengedeng" (Marcel) stammt aus dem Kikstart Videostammtisch und wurde im Abspann als verwendet.
+Das "rengdengedeng" (Marcel) stammt aus dem Kikstart Videostammtisch und wurde im Abspann als Motorengeräusch verwendet.
 
 ### [Episode 065 - Super Mario Bros](https://www.youtube.com/watch?v=gW6ubTQKKY0)
 
