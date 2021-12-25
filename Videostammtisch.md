@@ -634,6 +634,10 @@ Das Outro ist aus verschiedenen Auszügen aus diversen Videostammtischen zusamme
 
 ### [Episode 078 - Need for Speed (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=M2h5BLj3qGI)
 
+*[00:00](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=0) Intro*
+
+Der Lurch sitzt im Porsche und es gibt einen Stereoeffekt.
+
 *[02:02](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=122) Einkaufswagen*
 
 Der Einkaufswagen ist mit "Need for Meat" betitelt, in Anlehnung an den Spieltitel und weil Manfred einen Einkaufswagen erwähnt.
