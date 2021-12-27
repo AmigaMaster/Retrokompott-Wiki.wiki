@@ -632,7 +632,7 @@ Zuerst föhnt Ingo sich seine letzten drei Haare vom Kopf, bevor er dann den Haa
 
 Das Outro ist aus verschiedenen Auszügen aus diversen Videostammtischen zusammengeschnitten. Ingo aktiviert versehentlich seinen Föhn und Michael, Stefan und Patrick kommentieren das.
 
-### [Episode 078 - Need for Speed (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=M2h5BLj3qGI)
+### [Episode 078 - Need for Speed](https://www.youtube.com/watch?v=M2h5BLj3qGI)
 
 *[00:00](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=0) Intro*
 
@@ -642,7 +642,15 @@ Der Lurch sitzt im Porsche und es gibt einen Stereoeffekt.
 
 Der Einkaufswagen ist mit "Need for Meat" betitelt, in Anlehnung an den Spieltitel und weil Manfred einen Einkaufswagen erwähnt.
 
-*[??:??] Wer findet mich?*
+*Ab [02:23](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=143) Nachvertonung*
+
+Egal ob Stefan oder Michael: Niemand schlürft sein Getränk - die Szenen sind alle nachvertont.
+
+*[09:25](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=565) Outro*
+
+Nicht nur sitzt auch hier der Lurch am Porsche, die Räder sind jetzt auch mit einem kleinen Schönheitsfehler animiert: Die Bremssattel drehen sich mit.
+
+Das "Rengdengedeng" stammt von Marcel und auch hier gibt es einen Stereoeffekt.
 
 ### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
 
