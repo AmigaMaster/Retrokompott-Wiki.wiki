@@ -661,3 +661,17 @@ Es wurden vereinzelte Spielszenen nachvertont.
 Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
 
 *[??:??] Wer findet mich?*
+
+### [Episode 079 - Frankie goes to Hollywood](https://www.youtube.com/watch?v=aGNktt_BaNY)
+
+*[07:17](https://www.youtube.com/watch?v=aGNktt_BaNY&t=437) Metal Gear Solid*
+
+Das Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid. Dieses mal mit sehr ähnlicher Schriftart zum Original.
+
+*[08:13](https://www.youtube.com/watch?v=aGNktt_BaNY&t=493) Gähnen*
+
+Der Soundeffekt ist ein nachbearbeiteter Schneeleopard.
+
+*[10:36](https://www.youtube.com/watch?v=aGNktt_BaNY&t=636) Outro*
+
+Die Szenen mit Stefan und Ingo stammen beide aus diesem Videostammtisch, haben nur keine andere Verwendung gefunden.
