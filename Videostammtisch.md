@@ -1,4 +1,4 @@
-Der Videostammtisch findet aktuell wöchentlich statt und wird *live* auf [Twitch](https://www.twitch.tv/retro_kompott) gestreamt und auf [Youtube](https://www.youtube.com/channel/UC3n_WXlK-BlcGAJOMMV2vaQ) veröffentlicht.
+Der Videostammtisch findet aktuell wöchentlich statt und wird *live* auf [Twitch](https://www.twitch.tv/retro_kompott) gesendet und auf [Youtube](https://www.youtube.com/channel/UC3n_WXlK-BlcGAJOMMV2vaQ) veröffentlicht.
 
 Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompott-Webseite](http://blog.retrokompott.de/live-video-stammtisch). Eine Übersicht über die geplanten Sendungen stehen im [Sendeplan](http://blog.retrokompott.de/sendeplan).
 
@@ -636,7 +636,7 @@ Das Outro ist aus verschiedenen Auszügen aus diversen Videostammtischen zusamme
 
 *[00:00](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=0) Intro*
 
-Der Lurch sitzt im Porsche und es gibt einen Stereoeffekt.
+Der Lurch sitzt im Porsche und es gibt einen Stereo-Effekt.
 
 *[02:02](https://www.youtube.com/watch?v=M2h5BLj3qGI&t=122) Einkaufswagen*
 
@@ -650,17 +650,7 @@ Egal ob Stefan oder Michael: Niemand schlürft sein Getränk - die Szenen sind a
 
 Nicht nur sitzt auch hier der Lurch am Porsche, die Räder sind jetzt auch mit einem kleinen Schönheitsfehler animiert: Die Bremssattel drehen sich mit.
 
-Das "Rengdengedeng" stammt von Marcel und auch hier gibt es einen Stereoeffekt.
-
-### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
-
-*Allgemein*
-
-Es wurden vereinzelte Spielszenen nachvertont.
-
-Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
-
-*[??:??] Wer findet mich?*
+Das "Rengdengedeng" stammt von Marcel und auch hier gibt es einen Stereo-Effekt.
 
 ### [Episode 079 - Frankie goes to Hollywood](https://www.youtube.com/watch?v=aGNktt_BaNY)
 
@@ -675,3 +665,13 @@ Der Soundeffekt ist ein nachbearbeiteter Schneeleopard.
 *[10:36](https://www.youtube.com/watch?v=aGNktt_BaNY&t=636) Outro*
 
 Die Szenen mit Stefan und Ingo stammen beide aus diesem Videostammtisch, haben nur keine andere Verwendung gefunden.
+
+### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
+
+*Allgemein*
+
+Es wurden vereinzelte Spielszenen nachvertont.
+
+Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
+
+*[??:??] Wer findet mich?*
