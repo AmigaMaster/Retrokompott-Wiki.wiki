@@ -675,3 +675,11 @@ Es wurden vereinzelte Spielszenen nachvertont.
 Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
 
 *[??:??] Wer findet mich?*
+
+### [Episode 087 - Earthworm Jim  (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=sP_sqSZptUQ)
+
+*Allgemein*
+
+Es wurden vereinzelte Spielszenen massiv nachvertont.
+
+*[??:??] Wer findet mich?*
