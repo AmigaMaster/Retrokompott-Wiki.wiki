@@ -1,5 +1,5 @@
 ---
-*Besucht uns und unsere Community*:
+*Besucht den Retrokompott und seine Community*:
 |||
 |:--------------------|:--------------------------------------------------------------------------------------------------------
 |Homepage             | [https://www.retrokompott.de](https://www.retrokompott.de)
