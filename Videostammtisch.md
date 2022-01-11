@@ -666,6 +666,51 @@ Der Soundeffekt ist ein nachbearbeiteter Schneeleopard.
 
 Die Szenen mit Stefan und Ingo stammen beide aus diesem Videostammtisch, haben nur keine andere Verwendung gefunden.
 
+### [Episode 080 - World Games (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=P5RsRY-ce-w)
+
+*Allgemein*
+
+Die Episode wurde massiv nachvertont.
+
+*[??:??] Wer findet mich?*
+
+### [Episode 081 - Super Mario (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=pgH89bu0pys)
+
+*[??:??] Wer findet mich?*
+
+### [Episode 082 - Populous 2 (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=m412wIbF5YQ)
+
+*Allgemein*
+
+An diversen Stellen wurden Szenen nachvertont.
+
+*[??:??] Wer findet mich?*
+
+### [Episode 083 - Xenon 2 - Megablast (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=N7g1ZMTk7rM)
+
+*[??:??] Wer findet mich?*
+
+### [Episode 084 - Castlevania](https://www.youtube.com/watch?v=TJCOETIwkF8)
+
+*[00:00](https://www.youtube.com/watch?v=TJCOETIwkF8&t=00) - Intro Stereo-Effekte*
+
+Das Intro hört man am besten über Kopfhörer, da hier Stereoeffekte mit eingebunden sind:
+
+- Schritte bewegen sich mit der Figur von links nach rechts
+- Donner und Grummeln bewegen sich im Stereoraum
+- Am Anfang wird ein kleines, animiertes Stereologo mit eingeblendet
+- In der Summe gibt es in dieser Szene 11 abgemischte Tonspuren sowie 7 Videospuren
+
+*[??:??] Wer findet mich?*
+
+### [Episode 085 - Antheads (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=6BQObGZnK_8)
+
+*Allgemein*
+
+Es wurden diverse Spielszenen nachvertont. Die Soundeffekte dazu stammen aus dem Best Of It came from the Desert Zusammenschnitt, wurden zum Teil aber ersetzt und ergänzt.
+
+*[??:??] Wer findet mich?*
+
 ### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
 
 *Allgemein*
@@ -683,3 +728,11 @@ Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
 Es wurden vereinzelte Spielszenen massiv nachvertont.
 
 *[??:??] Wer findet mich?*
+
+### [Episode 088 - Theme Hospital (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=qVv1FVz10Ts)
+
+*[??:??] Wer findet mich?*
+
+### [Episode 089 - Buggy Boy](https://www.youtube.com/watch?v=1JxemREns1U)
+
+In dieser Episode gibt es keine Easter Eggs.
