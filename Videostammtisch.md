@@ -736,3 +736,9 @@ Es wurden vereinzelte Spielszenen massiv nachvertont.
 ### [Episode 089 - Buggy Boy](https://www.youtube.com/watch?v=1JxemREns1U)
 
 In dieser Episode gibt es keine Easter Eggs.
+
+### [Episode 090 - International Karate + (Es gibt noch unentdecktes)](https://youtu.be/O0sgBVKpqYM)
+
+*[06:21](https://youtu.be/O0sgBVKpqYM&t=381) eingeblendete Figuren*
+
+Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potter und Larry Laffer (aus der Sierra Spielereihe Leisure Suit Larry) eingeblendet werden.
