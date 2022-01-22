@@ -7,7 +7,7 @@ Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompo
 Die Liste aller bisher entdeckten oder im Zuge des BoingsWorld Discord Adventskalenders 2021 veröffentlichten Easter Eggs.  
 Jedes Best Of ist mit einem Klick auf die Überschrift direkt verlinks und ein Klick auf die Zeitangaben springt sofort zur Stelle des Easter Eggs.
 
->**INFO:** Es gibt weiterhin unentdeckte Easter Eggs
+>**INFO:** Es gibt weiterhin unentdeckte Easter Eggs  
 >Falls du eines finden solltest, aktualisiere gerne dieses Wiki oder hinterlasse eine Nachricht auf dem BoingsWorld Discord Server. Einladungslink in der Fußnote unten auf dieser Seite.
 
 ### [Episode 023 - X-Out](https://www.youtube.com/watch?v=HLGTKCSRXN0)
@@ -530,11 +530,11 @@ Die Szenen mit Stefan und Ingo stammen beide aus diesem Videostammtisch, haben n
 
 Die Episode wurde massiv nachvertont.
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 081 - Super Mario (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=pgH89bu0pys)
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 082 - Populous 2 (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=m412wIbF5YQ)
 
@@ -542,13 +542,13 @@ Die Episode wurde massiv nachvertont.
 
 An diversen Stellen wurden Szenen nachvertont.
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 083 - Xenon 2 - Megablast (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=N7g1ZMTk7rM)
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
-### [Episode 084 - Castlevania](https://www.youtube.com/watch?v=TJCOETIwkF8)
+### [Episode 084 - Castlevania (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=TJCOETIwkF8)
 
 *[00:00](https://www.youtube.com/watch?v=TJCOETIwkF8&t=00) - Intro Stereo-Effekte*
 
@@ -559,7 +559,7 @@ Das Intro hört man am besten über Kopfhörer, da hier Stereoeffekte mit eingeb
 - Am Anfang wird ein kleines, animiertes Stereologo mit eingeblendet
 - In der Summe gibt es in dieser Szene 11 abgemischte Tonspuren sowie 7 Videospuren
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 085 - Antheads (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=6BQObGZnK_8)
 
@@ -567,17 +567,15 @@ Das Intro hört man am besten über Kopfhörer, da hier Stereoeffekte mit eingeb
 
 Es wurden diverse Spielszenen nachvertont. Die Soundeffekte dazu stammen aus dem Best Of It came from the Desert Zusammenschnitt, wurden zum Teil aber ersetzt und ergänzt.
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
 
 *Allgemein*
 
-Es wurden vereinzelte Spielszenen nachvertont.
+Es wurden vereinzelte Spielszenen nachvertont und auch dieses Best of wird idealerweise mit Kopfhörern genossen.
 
-Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
-
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 087 - Earthworm Jim  (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=sP_sqSZptUQ)
 
@@ -585,11 +583,11 @@ Auch dieses Best of wird idealerweise mit Kopfhörern genossen.
 
 Es wurden vereinzelte Spielszenen massiv nachvertont.
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 088 - Theme Hospital (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=qVv1FVz10Ts)
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ### [Episode 090 - International Karate + (Es gibt noch unentdecktes)](https://youtu.be/O0sgBVKpqYM)
 
@@ -597,7 +595,7 @@ Es wurden vereinzelte Spielszenen massiv nachvertont.
 
 Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potter und Larry Laffer (aus der Sierra Spielereihe Leisure Suit Larry) eingeblendet werden.
 
-*[??:??] Wer findet mich?*
+>*[??:??] Wer findet mich?*
 
 ## Episoden ohne Easter Eggs
 
