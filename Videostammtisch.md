@@ -1,98 +1,14 @@
-Der Videostammtisch findet aktuell wöchentlich statt und wird *live* auf [Twitch](https://www.twitch.tv/retro_kompott) gesendet und auf [Youtube](https://www.youtube.com/channel/UC3n_WXlK-BlcGAJOMMV2vaQ) veröffentlicht.
+Der Videostammtisch findet aktuell wöchentlich statt und wird *live* auf [Twitch](https://www.twitch.tv/retro_kompott) gesendet und auf [YouTube](https://www.youtube.com/channel/UC3n_WXlK-BlcGAJOMMV2vaQ) veröffentlicht.
 
-Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompott-Webseite](http://blog.retrokompott.de/live-video-stammtisch). Eine Übersicht über die geplanten Sendungen stehen im [Sendeplan](http://blog.retrokompott.de/sendeplan).
+Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompott-Webseite](http://blog.retrokompott.de/live-video-stammtisch). Eine Übersicht über die geplanten Sendungen findet sich im [Sendeplan](http://blog.retrokompott.de/sendeplan).
 
-## Liste der Easter Eggs in den Best Of's 🥚
+## Episoden mit Easter Eggs 🥚
 
-### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
+Die Liste aller bisher entdeckten oder im Zuge des BoingsWorld Discord Adventskalenders 2021 veröffentlichten Easter Eggs.  
+Jedes Best Of ist mit einem Klick auf die Überschrift direkt verlinks und ein Klick auf die Zeitangaben springt sofort zur Stelle des Easter Eggs.
 
-Unser erster Versuch und leider ist viel zu wenig vom Spiel zu sehen, was wir deshalb in [Videostammtisch 050](#episode-050---prince-of-persia) nachgeholt haben.
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 002 - R-Type](https://www.youtube.com/watch?v=Zd-twKQaIyA)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 003 - Cannon Fodder](https://www.youtube.com/watch?v=MkcQEoHqBFY)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 004 - IO](https://www.youtube.com/watch?v=NoycionG814)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 005 - Top Banana](https://www.youtube.com/watch?v=FKgMC_IeGxU)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 006 - Ghouls´n Ghosts](https://www.youtube.com/watch?v=6Lxa0sUVPCs)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 007 - Giana Sisters](https://www.youtube.com/watch?v=6MS9K9Vi9iM)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 008 - Paperboy](https://www.youtube.com/watch?v=DpVeEjVdVAs)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 009 - Rodland](https://www.youtube.com/watch?v=7ALlA1R6WWI)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 010 - Outrun](https://www.youtube.com/watch?v=hMM1cwdC1po)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 011 - Apidya](https://www.youtube.com/watch?v=QR1__CZLWaQ)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 012 - Paradroid](https://www.youtube.com/watch?v=bJX0Dk8s5qo)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 013 - Rick Dangerous](https://www.youtube.com/watch?v=RsTKlY4b_Yg)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 014 - Ugh](https://www.youtube.com/watch?v=hHPXNQ60EW4)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 015 - Bubble Bobble](https://www.youtube.com/watch?v=rP88XFZMwn4)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 016 - Thunderblade](https://www.youtube.com/watch?v=9hqwFe0GuKI)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 017 - Bomb Jack](https://www.youtube.com/watch?v=vs-Rs6XTO88)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 018 - Turrican](https://www.youtube.com/watch?v=IyTvk1LnKAk)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 019 - Last Ninja](https://www.youtube.com/watch?v=q9oycisNTnw)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 020 - Turrican 2](https://www.youtube.com/watch?v=2w66mf0KX4A)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 021 - Ruff'n Tumble](https://www.youtube.com/watch?v=2w66mf0KX4A)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 022 - Last Ninja 2](https://www.youtube.com/watch?v=N-lQ249Wx-g)
-
-In dieser Episode gibt es keine Easter Eggs.
+>**INFO:** Es gibt weiterhin unentdeckte Easter Eggs
+>Falls du eines finden solltest, aktualisiere gerne dieses Wiki oder hinterlasse eine Nachricht auf dem BoingsWorld Discord Server. Einladungslink in der Fußnote unten auf dieser Seite.
 
 ### [Episode 023 - X-Out](https://www.youtube.com/watch?v=HLGTKCSRXN0)
 
@@ -105,10 +21,6 @@ Die erste Episode mit den Lurch-Intro.
 *[00:12](https://www.youtube.com/watch?v=Qp7yCjKJ05c&t=12) Mond*
 
 Die Ausblendung des Best Of Titels ist so gestaltet, dass es so aussieht als würde der Mond die Einblendung verdrängen.
-
-### [Episode 025 - Turrican 3 und andere](https://www.youtube.com/watch?v=8PSIiVyhI-I)
-
-In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 026 - James Pond](https://www.youtube.com/watch?v=izT2SC4jw1c)
 
@@ -139,14 +51,6 @@ Auch hier trägt der Lurch noch sein Pflaster.
 *[19:39](https://www.youtube.com/watch?v=FGzh5D1ULNY&t=1179) Outro*
 
 Das kurze Zucken / Blinken am Ende der Folge stellt das Ausschalten eines Röhrenbildschirms dar. Der Effekt tritt in dieser Episode das erste mal auf und wird in vielen der folgenden Stammtische ebenfalls genutzt. Der Soundeffekt stammt von einem echten Röhrenfernseher, leider ohne Angabe des Modells.
-
-### [Episode 029 - Katakis](https://www.youtube.com/watch?v=aP3m70SoiuI)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 030 - Traps 'n' Treasures](https://www.youtube.com/watch?v=mV1SECZjGIQ)
-
-In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 031 - Last Ninja 3](https://www.youtube.com/watch?v=1Oqxdb02-Qk)
 
@@ -190,19 +94,11 @@ Da Patrick häufig auf seinen Tisch bzw. Arcadestick geklopft hat, wird als Runn
 
 Das ist wirklich rein Patricks Lache, nur um neun Halbtöne tiefer abgespielt.
 
-### [Episode 034 - Golden Axe](https://www.youtube.com/watch?v=7FSK6S3pXb0)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 035 - Impossible Mission](https://www.youtube.com/watch?v=HRCoHwgmIjY)
 
 *[26:27](https://www.youtube.com/watch?v=HRCoHwgmIjY&t=1587) Outro*
 
 Das Outro stellt den Lurch dar, wie er einen Aufzug verlässt und dann stirbt. Die Soundeffekte dazu stammen aus dem Impossible Mission Spiel.
-
-### [Episode 036 - Rainbow Island](https://www.youtube.com/watch?v=Io-cfga9Tu4)
-
-In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 037 - North & South](https://www.youtube.com/watch?v=hCG3AUCey7w)
 
@@ -220,10 +116,6 @@ Es wurden viele Spielszenen nachvertont.
 
 Das Ausrufezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid, in dem dem Spieler auf diese Art und Weise vermittelt wird, dass er entdeckt wurde.
 
-### [Episode 039 - Chaos Engine](https://www.youtube.com/watch?v=dwCJULf9SJ4)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 040 - Lemmings](https://www.youtube.com/watch?v=aOmXI8F5mBI)
 
 *Allgemein*
@@ -237,10 +129,6 @@ Der Dialog im Outro hat so nie stattgefunden, sondern wurde rein aus Ausschnitte
 *[29:41](https://www.youtube.com/watch?v=aOmXI8F5mBI&t=1781) Grüße*
 
 In der Namensliste am Ende finden sich die Namen der bisherigen Videostammtischteilnehmer wieder. Man muss sich das Video schon Bild für Bild anschauen, da jeder Name maximal für 2 Bilder zu sehen ist. Die Namensliste umfasst insgesamt 3333 Einträge.
-
-### [Episode 041 - Duck Tales](https://www.youtube.com/watch?v=PnDJ5I-mScw)
-
-In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 042 - Alien Breed](https://www.youtube.com/watch?v=PT00stjsv7c)
 
@@ -266,10 +154,6 @@ Die Qwak-Ente wird gegrillt (das hat sie auch verdient!).
 
 Ab hier wurden sehr viele Spielszenen nachvertont.
 
-### [Episode 045 - Syndicate](https://www.youtube.com/watch?v=QWNUJop6Hpo)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 046 - Test Drive](https://www.youtube.com/watch?v=Jm54xRYSlqc)
 
 *Allgemein*
@@ -294,15 +178,13 @@ Ein Flamenco.
 
 Es wurden einige Spielszenen sowie die um Patrick herum fliegenden Hexen nachvertont.
 
-Die um Patrick fliegenden Hexen wurden nachvertont.
-
 *[09:41](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=581) Oliver weint*
 
 Nicht wirklich, auch das wurde nachvertont.
 
 *[09:50](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=590) Lemmings*
 
-Das berühmte "Oh No" stammt aus Lemmings.
+Das berühmte "Oh no" stammt aus Lemmings.
 
 *[25:51](https://www.youtube.com/watch?v=I1FJH2LAKvM&t=1551) Fliegenklatsche*
 
@@ -312,7 +194,7 @@ Im Outro werden die fliegenden Hexen mit der Fliegenklatsche eine nach der ander
 
 *[05:23](https://www.youtube.com/watch?v=ks2mvYan13g&t=323) Arnes Lache*
 
-AB dem Zeitpunkt, an dem Arne das erste mal die Lache nachmacht, wird es in diesem und folgenden Best Of's immer wieder benutzt.
+Ab dem Zeitpunkt, an dem Arne das erste Mal die Lache nachahmt, wird es in diesem und folgenden Best Of's immer wieder benutzt.
 
 *[25:18](https://www.youtube.com/watch?v=ks2mvYan13g&t=1518) Gedicht*
 
@@ -362,18 +244,6 @@ Ab hier wurde bei jedem Absturz der Kugel Sebastians Schrei hinzugefügt.
 
 Miriams Lache ist nachvertont und durch eine andere Lache ersetzt.
 
-### [Episode 054 - Zombies ate my Neighbors](https://www.youtube.com/watch?v=29wwF_cJYME)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 055 - Commando](https://www.youtube.com/watch?v=Vnvklz2c4fU)
-
-In dieser Episode gibt es keine Easter Eggs.
-
-### [Episode 056 - Gauntlet](https://www.youtube.com/watch?v=xzlrh66wUVc)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 057 - Wizball](https://www.youtube.com/watch?v=6dpw_m1qDWw)
 
 *[16:03](https://www.youtube.com/watch?v=6dpw_m1qDWw&t=963) Outro*
@@ -384,7 +254,7 @@ Das Outro wurde aus verschiedenen Teilen aus dem Wizball Videostammtisch zusamme
 
 *[00:53](https://www.youtube.com/watch?v=zQl6TvGqf3E&t=53) Ingo steht im Regen*
 
-Da Ingo Jump and Runs und Fußball nicht mag, steht er immer deprimiert im Regen. Das wiederholt sich jedes mal, wenn er im Bild ist.
+Da Ingo Jump and Runs und Fußball nicht mag, steht er immer deprimiert im Regen. Das wiederholt sich jedes Mal, wenn er im Bild ist.
 
 *[14:11](https://www.youtube.com/watch?v=zQl6TvGqf3E&t=851) Schlürfen*
 
@@ -427,10 +297,6 @@ Auch wenn bei Ingo nichts unmöglich ist, so ist das Pusten ins Mikrofon nachver
 *[25:32](https://www.youtube.com/watch?v=-h19L9s_rgs&t=1532) Outro*
 
 Das Springen des Lurch-Raumschiffs ist dem Warpsprung aus Star Trek nachempfunden.
-
-### [Episode 062 - Sonic](https://www.youtube.com/watch?v=dZMandQIdaM)
-
-Durch einen Fehler beim Streaming gibt es kein Best Of.
 
 ### [Episode 063 - Command and Conquer](https://www.youtube.com/watch?v=5jjb0Q5WWfk)
 
@@ -488,10 +354,6 @@ Und das spiegelt sich in seiner RSN8887 Logo Einblendung wieder - dort steigen H
 
 Stefans Rufe sind nicht seine eigenen, sondern zwei nachbearbeitete Rufe eines Schafs.
 
-### [Episode 067 - Pinball Dreams Reihe](https://www.youtube.com/watch?v=AZjh5zZJ3Uw)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 068 - Rocky Horror Show](https://www.youtube.com/watch?v=Y4VMIMl4jPw)
 
 *[00:00](https://www.youtube.com/watch?v=Y4VMIMl4jPw&t=0) Intro*
@@ -534,10 +396,6 @@ Eine Anspielung auf Monty Python, bei denen dieser Gag schon im Intro sowie in d
 *[24:18](https://www.youtube.com/watch?v=a_xbl4hAeN8&t=1458) Outro*
 
 Auch hier fährt der Retro Lurch seine Runden im Porsche.
-
-### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
-
-In dieser Episode gibt es keine Easter Eggs.
 
 ### [Episode 071 - Wings](https://www.youtube.com/watch?v=VSuGbGvOKVQ)
 
@@ -733,12 +591,90 @@ Es wurden vereinzelte Spielszenen massiv nachvertont.
 
 *[??:??] Wer findet mich?*
 
-### [Episode 089 - Buggy Boy](https://www.youtube.com/watch?v=1JxemREns1U)
-
-In dieser Episode gibt es keine Easter Eggs.
-
 ### [Episode 090 - International Karate + (Es gibt noch unentdecktes)](https://youtu.be/O0sgBVKpqYM)
 
 *[06:21](https://youtu.be/O0sgBVKpqYM&t=381) eingeblendete Figuren*
 
 Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potter und Larry Laffer (aus der Sierra Spielereihe Leisure Suit Larry) eingeblendet werden.
+
+*[??:??] Wer findet mich?*
+
+## Episoden ohne Easter Eggs
+
+### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
+
+Unser erster Versuch und leider ist viel zu wenig vom Spiel zu sehen, was wir deshalb in [Videostammtisch 050](#episode-050---prince-of-persia) nachgeholt haben.
+
+### [Episode 002 - R-Type](https://www.youtube.com/watch?v=Zd-twKQaIyA)
+
+### [Episode 003 - Cannon Fodder](https://www.youtube.com/watch?v=MkcQEoHqBFY)
+
+### [Episode 004 - IO](https://www.youtube.com/watch?v=NoycionG814)
+
+### [Episode 005 - Top Banana](https://www.youtube.com/watch?v=FKgMC_IeGxU)
+
+### [Episode 006 - Ghouls´n Ghosts](https://www.youtube.com/watch?v=6Lxa0sUVPCs)
+
+### [Episode 007 - Giana Sisters](https://www.youtube.com/watch?v=6MS9K9Vi9iM)
+
+### [Episode 008 - Paperboy](https://www.youtube.com/watch?v=DpVeEjVdVAs)
+
+### [Episode 009 - Rodland](https://www.youtube.com/watch?v=7ALlA1R6WWI)
+
+### [Episode 010 - Outrun](https://www.youtube.com/watch?v=hMM1cwdC1po)
+
+### [Episode 011 - Apidya](https://www.youtube.com/watch?v=QR1__CZLWaQ)
+
+### [Episode 012 - Paradroid](https://www.youtube.com/watch?v=bJX0Dk8s5qo)
+
+### [Episode 013 - Rick Dangerous](https://www.youtube.com/watch?v=RsTKlY4b_Yg)
+
+### [Episode 014 - Ugh](https://www.youtube.com/watch?v=hHPXNQ60EW4)
+
+### [Episode 015 - Bubble Bobble](https://www.youtube.com/watch?v=rP88XFZMwn4)
+
+### [Episode 016 - Thunderblade](https://www.youtube.com/watch?v=9hqwFe0GuKI)
+
+### [Episode 017 - Bomb Jack](https://www.youtube.com/watch?v=vs-Rs6XTO88)
+
+### [Episode 018 - Turrican](https://www.youtube.com/watch?v=IyTvk1LnKAk)
+
+### [Episode 019 - Last Ninja](https://www.youtube.com/watch?v=q9oycisNTnw)
+
+### [Episode 020 - Turrican 2](https://www.youtube.com/watch?v=2w66mf0KX4A)
+
+### [Episode 021 - Ruff'n Tumble](https://www.youtube.com/watch?v=2w66mf0KX4A)
+
+### [Episode 022 - Last Ninja 2](https://www.youtube.com/watch?v=N-lQ249Wx-g)
+
+### [Episode 025 - Turrican 3 und andere](https://www.youtube.com/watch?v=8PSIiVyhI-I)
+
+### [Episode 029 - Katakis](https://www.youtube.com/watch?v=aP3m70SoiuI)
+
+### [Episode 030 - Traps 'n' Treasures](https://www.youtube.com/watch?v=mV1SECZjGIQ)
+
+### [Episode 034 - Golden Axe](https://www.youtube.com/watch?v=7FSK6S3pXb0)
+
+### [Episode 036 - Rainbow Island](https://www.youtube.com/watch?v=Io-cfga9Tu4)
+
+### [Episode 039 - Chaos Engine](https://www.youtube.com/watch?v=dwCJULf9SJ4)
+
+### [Episode 041 - Duck Tales](https://www.youtube.com/watch?v=PnDJ5I-mScw)
+
+### [Episode 045 - Syndicate](https://www.youtube.com/watch?v=QWNUJop6Hpo)
+
+### [Episode 054 - Zombies ate my Neighbors](https://www.youtube.com/watch?v=29wwF_cJYME)
+
+### [Episode 055 - Commando](https://www.youtube.com/watch?v=Vnvklz2c4fU)
+
+### [Episode 056 - Gauntlet](https://www.youtube.com/watch?v=xzlrh66wUVc)
+
+### [Episode 062 - Sonic](https://www.youtube.com/watch?v=dZMandQIdaM)
+
+Durch einen Fehler beim Streaming gibt es kein Best Of, also auch kein Easter Egg.
+
+### [Episode 067 - Pinball Dreams Reihe](https://www.youtube.com/watch?v=AZjh5zZJ3Uw)
+
+### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
+
+### [Episode 089 - Buggy Boy](https://www.youtube.com/watch?v=1JxemREns1U)
