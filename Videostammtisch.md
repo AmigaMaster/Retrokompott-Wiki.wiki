@@ -591,6 +591,10 @@ Es wurden vereinzelte Spielszenen massiv nachvertont.
 
 ### [Episode 090 - International Karate + (Es gibt noch unentdecktes)](https://youtu.be/O0sgBVKpqYM)
 
+*[00:13](&t=13) Schatten*
+
+Der Schatten, der die Texteinblendung zertritt ist niemand geringerer als Manfreds kleiner Bruder Chuck Norris.
+
 *[06:21](https://youtu.be/O0sgBVKpqYM&t=381) eingeblendete Figuren*
 
 Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potter und Larry Laffer (aus der Sierra Spielereihe Leisure Suit Larry) eingeblendet werden.
