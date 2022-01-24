@@ -601,6 +601,12 @@ Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potte
 
 >*[??:??] Wer findet mich?*
 
+### [Episode 091 - Super Turrican (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=cEOX4pbw0e8)
+
+*[12:39](https://www.youtube.com/watch?v=cEOX4pbw0e8&t=759) Mimimi*
+
+Das "Mimimi" stammt von Danny aus einem Twitch Stream.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
