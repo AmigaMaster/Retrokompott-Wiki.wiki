@@ -607,6 +607,12 @@ Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potte
 
 Das "Mimimi" stammt von Danny aus einem Twitch Stream.
 
+### [Episode 092 - Mad TV (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=XzlZ9aZ0XoI)
+
+*[02:26](https://www.youtube.com/watch?v=XzlZ9aZ0XoI&t=146) Tierischer Auftritt*
+
+Wer hat die Schnecke im Bild gesehen, die sich bei Stefans Spielgeschwindigkeit wohlfühlt?
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
