@@ -524,13 +524,20 @@ Der Soundeffekt ist ein nachbearbeiteter Schneeleopard.
 
 Die Szenen mit Stefan und Ingo stammen beide aus diesem Videostammtisch, haben nur keine andere Verwendung gefunden.
 
-### [Episode 080 - World Games (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=P5RsRY-ce-w)
+### [Episode 080 - World Games](https://www.youtube.com/watch?v=P5RsRY-ce-w)
 
 *Allgemein*
 
 Die Episode wurde massiv nachvertont.
 
->*[??:??] Wer findet mich?*
+*[20:21](https://www.youtube.com/watch?v=P5RsRY-ce-w&t=1221) Dynamische Fässeranzahl*
+
+Eine Szene zeigt, wie die C64 Version von World Games Ungenauigkeiten in der Berechnung der Entfernung beim Fässerspringen ausgleicht.
+Die Anzahl der Fässer wird vom Programmcode um eins erhöht oder verringert, je nachdem an welcher Pixelkoordinate der Spieler landet!
+
+*[28:59](https://www.youtube.com/watch?v=P5RsRY-ce-w&t=1739) Outro*
+
+Es wird das Rätsel gelöst, wo der Baumstamm, den Manfred während des Trainings aus dem Bildschirm geworfen hat, gelandet ist. Die Audiokommentare dazu sind aus diversen anderen Videostammtischen zusammengesetzt.
 
 ### [Episode 081 - Super Mario (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=pgH89bu0pys)
 
