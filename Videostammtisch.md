@@ -620,6 +620,10 @@ Das "Mimimi" stammt von Danny aus einem Twitch Stream.
 
 Wer hat die Schnecke im Bild gesehen, die sich bei Stefans Spielgeschwindigkeit wohlfühlt?
 
+### [Episode 093 - Desert Strike (Es gibt noch unentdecktes)](https://youtu.be/d34ooCB5uFw)
+
+>*[??:??] Wer findet mich?*
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
