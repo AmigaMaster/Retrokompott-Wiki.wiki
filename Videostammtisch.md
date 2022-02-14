@@ -624,6 +624,12 @@ Wer hat die Schnecke im Bild gesehen, die sich bei Stefans Spielgeschwindigkeit 
 
 >*[??:??] Wer findet mich?*
 
+### [Episode 094 - Maniac Mansion (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=hyATC3u9oj0)
+
+*Allgemein*
+
+Es wurden diverse Charaktere aus dem Maniac Mansion Mania Universum für das Best of benutzt. Download auf der [Maniac Mansion Mania Homepage](https://www.maniac-mansion-mania.com)
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
