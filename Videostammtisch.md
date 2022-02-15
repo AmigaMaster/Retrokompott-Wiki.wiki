@@ -628,7 +628,12 @@ Wer hat die Schnecke im Bild gesehen, die sich bei Stefans Spielgeschwindigkeit 
 
 *Allgemein*
 
-Es wurden diverse Charaktere aus dem Maniac Mansion Mania Universum für das Best of benutzt. Download auf der [Maniac Mansion Mania Homepage](https://www.maniac-mansion-mania.com)
+Es wurden diverse Charaktere aus dem Maniac Mansion Mania Universum für das Best of benutzt. Download auf der [Maniac Mansion Mania Homepage](https://www.maniac-mansion-mania.com) im [Wiki](http://wiki.maniac-mansion-mania.de/wiki/Kategorie:Charaktere) oder auf der [Charakterseite](https://www.maniac-mansion-mania.com/index.php/de/spielwelt/charaktere.html)
+
+*[19:04](https://www.youtube.com/watch?v=hyATC3u9oj0&t=1144) Inspektor Clouseau*
+
+Ist eine Figur aus der Maniac Mansion Mania Reihe und hat hier seinen Gastauftritt.  
+Im Hintergrund wird die die Melodie von der rosarote Panther gesungen.
 
 ## Episoden ohne Easter Eggs
 
