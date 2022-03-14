@@ -635,6 +635,20 @@ Es wurden diverse Charaktere aus dem Maniac Mansion Mania Universum für das Bes
 Ist eine Figur aus der Maniac Mansion Mania Reihe und hat hier seinen Gastauftritt.  
 Im Hintergrund wird die die Melodie von der rosarote Panther gesungen.
 
+### [Episode 095 - Mr. Nutz](https://www.youtube.com/watch?v=-f0YtMZRoy0)
+
+*[01:35](https://www.youtube.com/watch?v=-f0YtMZRoy0&t=95) Mr. Nutz Titelbild*
+
+Die Animation im Hintergrund wurde zusätzlich hinein geschnitten.
+
+*[08:03](https://www.youtube.com/watch?v=-f0YtMZRoy0&t=483) Figur im Bild*
+
+Die Figur, die kurz durch das Bild springt ist der Charakter aus dem Spiel Top Banana.
+
+*[10:25](https://www.youtube.com/watch?v=-f0YtMZRoy0&t=625) Outro*
+
+Wer bis ganz zum Ende schaut, der wird noch von Mr. Nutz überrascht. Das Geräusch stammt von einem Streifenhörnchen.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
