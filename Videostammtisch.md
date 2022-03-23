@@ -649,6 +649,30 @@ Die Figur, die kurz durch das Bild springt ist der Charakter aus dem Spiel Top B
 
 Wer bis ganz zum Ende schaut, der wird noch von Mr. Nutz überrascht. Das Geräusch stammt von einem Streifenhörnchen.
 
+### [Episode 096 - Gobliiins](https://www.youtube.com/watch?v=jvPcXtxElq4)
+
+*[08:24](https://www.youtube.com/watch?v=jvPcXtxElq4&t=504) Schlürfen*
+
+Das Schlürfen ist nachträglich hinzugefügt.
+
+*[16:14](https://www.youtube.com/watch?v=jvPcXtxElq4&t=974) Gähnen*
+
+Was wir dort hören, ist ein etwas langsamer abgespielter Schneeleopard.
+
+*[18:10](https://www.youtube.com/watch?v=jvPcXtxElq4&t=1090) Zähler*
+
+Stellt das Schnellraten aus der Fernsehshow Dalli Dalli aus den 70er und 80er Jahren dar.
+
+### [Episode 097 - Donkey Kong Country](https://www.youtube.com/watch?v=Pr6I9Jl01-E)
+
+*[15:51](https://www.youtube.com/watch?v=Pr6I9Jl01-E&t=951) Robin im Hintergrund*
+
+Die Kommentare von Robin wurden zusätzlich hineingemischt und haben so nicht stattgefunden.
+
+*[17:50](https://www.youtube.com/watch?v=Pr6I9Jl01-E&t=1070) Robin im Hintergrund*
+
+Auch hier wurden Robins Kommentare zusätzlich hineingemischt.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
@@ -728,3 +752,7 @@ Durch einen Fehler beim Streaming gibt es kein Best Of, also auch kein Easter Eg
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 ### [Episode 089 - Buggy Boy](https://www.youtube.com/watch?v=1JxemREns1U)
+
+### [Episode 100 - Sonic the Hedgehog](https://www.youtube.com/watch?v=CZsk6gZmWRA)
+
+Es gibt leider kein Best Of - schaut bitte den Originalstream an.
