@@ -539,9 +539,37 @@ Die Anzahl der Fässer wird vom Programmcode um eins erhöht oder verringert, je
 
 Es wird das Rätsel gelöst, wo der Baumstamm, den Manfred während des Trainings aus dem Bildschirm geworfen hat, gelandet ist. Die Audiokommentare dazu sind aus diversen anderen Videostammtischen zusammengesetzt.
 
-### [Episode 081 - Super Mario (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=pgH89bu0pys)
+### [Episode 081 - Super Mario World](https://www.youtube.com/watch?v=pgH89bu0pys)
 
->*[??:??] Wer findet mich?*
+*[06:55](https://www.youtube.com/watch?v=pgH89bu0pys&t=415) Bubble Bobble Referenz*
+
+Bub aus Bubble Bobble jagt Mario.
+
+Einen zweiten, kleinen Auftritt hat Bub bei 07:41, in Sebastians Gameplay.
+
+*[07:52](https://www.youtube.com/watch?v=pgH89bu0pys&t=472) Kuh*
+
+Hier wurde eine Kuh mit über Stefans Tonspur gelegt.
+
+*[07:58](https://www.youtube.com/watch?v=pgH89bu0pys&t=478) Referenz auf Super Mario Bros Videostammtisch*
+
+Das "Brenne du scheiß Klempner" stammt von Michael aus dem Super Mario Bros Videostamtisch.
+
+*[08:27](https://www.youtube.com/watch?v=pgH89bu0pys&t=507) Meditative Klänge*
+
+Das zu hörende "Ooommmm" ist Marcels Stimme.
+
+*[08:53](https://www.youtube.com/watch?v=pgH89bu0pys&t=533) Patricks Auftritt*
+
+Stilecht tritt Patrick als Soldat natürlich mit Helm *und* rotem Beret auf.
+
+Das "Spring du blödes Vieh" stammt aus einem anderen Videostammtisch.
+
+*[11:07](https://www.youtube.com/watch?v=pgH89bu0pys&t=667) Outro*
+
+Das Outro ist aus diversen Ausschnitten aus Videostammtischen und einer Mario Parodie zusammengesetzt.
+
+Das "Aaaaaaah" stammt von Marcel.
 
 ### [Episode 082 - Populous 2 (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=m412wIbF5YQ)
 
@@ -752,6 +780,8 @@ Durch einen Fehler beim Streaming gibt es kein Best Of, also auch kein Easter Eg
 ### [Episode 070 - Wing Commander](https://www.youtube.com/watch?v=nOENI5Ktjws)
 
 ### [Episode 089 - Buggy Boy](https://www.youtube.com/watch?v=1JxemREns1U)
+
+### [Episode 098 - Fire and Ice](https://www.youtube.com/watch?v=QHVSWbBtOm0)
 
 ### [Episode 100 - Sonic the Hedgehog](https://www.youtube.com/watch?v=CZsk6gZmWRA)
 
