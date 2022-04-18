@@ -701,6 +701,30 @@ Die Kommentare von Robin wurden zusätzlich hineingemischt und haben so nicht st
 
 Auch hier wurden Robins Kommentare zusätzlich hineingemischt.
 
+### [Episode 099 - Chuck Rock (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=3r_vytAHQnQ)
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 101 - Commander Keen (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=L4gKaE1fdMk)
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 102 - Flashback (Es gibt noch ein feines, unentdecktes Detail)](https://www.youtube.com/watch?v=x9yoh1SxRqM)
+
+*Allgemein*
+
+Das Intro und Outro im Best of sind jeweils Auszüge aus der Remastered Edition von Flashback und ab und an sehen wir den Lurch auf seinen Reisen durch die unendlichen Weiten.
+
+>*[??:??] Wer findet mich?*
+
+*[02:48](https://www.youtube.com/watch?v=x9yoh1SxRqM&t=168) Hammer*
+
+Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild.
+
+*[06:20](https://www.youtube.com/watch?v=x9yoh1SxRqM&t=380) Hund*
+
+Das Hundejaulen wurde nachvertont.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
