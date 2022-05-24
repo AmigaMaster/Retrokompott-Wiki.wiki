@@ -725,6 +725,12 @@ Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild.
 
 Das Hundejaulen wurde nachvertont.
 
+### [Episode 107 - Ghosts 'n Goblins](https://www.youtube.com/watch?v=le2K71_hnkY)
+
+*[19:44](https://www.youtube.com/watch?v=le2K71_hnkY&t=1184) Rülpsen*
+
+Das Rülpsen stammt natürlich nicht von Miriam, sondern wurde nachträglich hineingeschnitten.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
