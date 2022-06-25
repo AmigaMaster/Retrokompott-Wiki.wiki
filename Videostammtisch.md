@@ -725,11 +725,25 @@ Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild.
 
 Das Hundejaulen wurde nachvertont.
 
-### [Episode 107 - Ghosts 'n Goblins](https://www.youtube.com/watch?v=le2K71_hnkY)
+### [Episode 107 - Ghosts 'n Goblins (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=le2K71_hnkY)
 
 *[19:44](https://www.youtube.com/watch?v=le2K71_hnkY&t=1184) Rülpsen*
 
 Das Rülpsen stammt natürlich nicht von Miriam, sondern wurde nachträglich hineingeschnitten.
+
+### [Episode 110 - Arkanoid & Co (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=GKr4Mkvtetk)
+
+*[01:14](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=74) Flagge*
+
+Ganz ehrlich: Wer von Euch hat die Flagge am Raumschiff im Hintergrund bemerkt?
+
+*[08:32](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=512) Ballersatz*
+
+Nachdem Michael so ausdrücklich das Wort "Scheiße" brüllt, verwandelt sich der Arkanoid Ball in eben so einen Haufen.
+
+*[15:22](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=922) Musik*
+
+Wer ganz genau hinhört, der hört eine vertraute Melodie, die im Raumschiff gespielt wird. Es handelt sich dabei um die Titelmelodie von Arkanoid.
 
 ## Episoden ohne Easter Eggs
 
