@@ -725,11 +725,39 @@ Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild.
 
 Das Hundejaulen wurde nachvertont.
 
+### [Episode 103 - Oil Imperium (Es gibt noch unentdecktes)]((https://www.youtube.com/watch?v=RK--5_ZClbI))
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 104 - Stunt Car Racer (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=b_DuPWJSSs4)
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 105 - Kirby's Dream Land (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=He4RFNApL7o)
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 106 - Hanse (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=rDV29V-3oPM)
+
+>*[??:??] Wer findet mich?*
+
 ### [Episode 107 - Ghosts 'n Goblins (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=le2K71_hnkY)
 
 *[19:44](https://www.youtube.com/watch?v=le2K71_hnkY&t=1184) Rülpsen*
 
 Das Rülpsen stammt natürlich nicht von Miriam, sondern wurde nachträglich hineingeschnitten.
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 108 - The Goonies (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=7_Iwshu-qho)
+
+*[12:59](https://www.youtube.com/watch?v=7_Iwshu-qho&t=779) Outro*
+
+Die Sammlung von Patricks Ausbrüchen stammt aus Abschnitten aus dem Goonies Videostammtisch. Der Dialog zwischen Michael und Stefan wurde aus alten Videostammtischen zusammengeschnitten.
+
+### [Episode 109 - Dragon's Lair C64 (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=z7i3E77ei5o)
+
+ (Es gibt noch unentdecktes)
 
 ### [Episode 110 - Arkanoid & Co (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=GKr4Mkvtetk)
 
@@ -744,6 +772,16 @@ Nachdem Michael so ausdrücklich das Wort "Scheiße" brüllt, verwandelt sich de
 *[15:22](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=922) Musik*
 
 Wer ganz genau hinhört, der hört eine vertraute Melodie, die im Raumschiff gespielt wird. Es handelt sich dabei um die Titelmelodie von Arkanoid.
+
+### [Episode 111 - Toki (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=Hw3ZhgadrXM)
+
+>*[??:??] Wer findet mich?*
+
+### [Episode 112 - Theme Park (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=jH03O8qo41g)
+
+*[08:11](https://www.youtube.com/watch?v=jH03O8qo41g&t=491) Rauchende Burg*
+
+Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
 
 ## Episoden ohne Easter Eggs
 
