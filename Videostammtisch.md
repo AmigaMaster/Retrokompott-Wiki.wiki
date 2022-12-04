@@ -571,13 +571,43 @@ Das Outro ist aus diversen Ausschnitten aus Videostammtischen und einer Mario Pa
 
 Das "Aaaaaaah" stammt von Marcel.
 
-### [Episode 082 - Populous 2 (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=m412wIbF5YQ)
+### [Episode 082 - Populous 2](https://www.youtube.com/watch?v=m412wIbF5YQ)
 
 *Allgemein*
 
 An diversen Stellen wurden Szenen nachvertont.
 
->*[??:??] Wer findet mich?*
+*[04:03](https://www.youtube.com/watch?v=m412wIbF5YQ&t=243) Lemmings Geräusche*
+
+Die zu hörenden Geräusche stammen aus dem Spiel Lemmings.
+
+*[10:53](https://www.youtube.com/watch?v=m412wIbF5YQ&t=653) Tonspur*
+
+Das eingespielte "Das ist ja Wahnsinn, jetzt kann ich in den Ruhestand gehen" stammt von Marcel aus einem anderen Videostammtisch. Es wird eingespielt, nachdem Sebastian "Amiga Masterrace" erwähnt hat.
+
+*[11:17](https://www.youtube.com/watch?v=m412wIbF5YQ&t=677) Zensiert*
+
+Nachdem Michael den AmigaMaster (Marcel) beleidigt hat (und dieser die Zusammenschnitte erstellt, also in diesem Zusammenhang Gott ist), wurde das Logo von Michaels Avatar zensiert.
+Im Original enthält es ein gelbes, rundes Logo.
+
+*[11:34](https://www.youtube.com/watch?v=m412wIbF5YQ&t=694) Linux Pinguin*
+
+Ganz heimlich hat sich der Linux Pinguin bei Sebastian eingeschlichen, nachdem er erwähnt, dass PC's super sind, so lange man ein richtiges Betriebssystem darauf installiert.
+
+Obwohl die Einblendung des Logos offensichtlich ist, fällt er vielen nicht auf, da die Aufmerksamkeit in der Regel auf dem Spielbild oder dem Sprecher liegt.
+
+*[11:40](https://www.youtube.com/watch?v=m412wIbF5YQ&t=700) Husten*
+
+Das Husten ist nachvertont. Michaels Ton war dieses mal wirklich ausgeschaltet.
+
+*[13:05](https://www.youtube.com/watch?v=m412wIbF5YQ&t=785) Ingo's Auftritt*
+
+Das "Wisst ihr, was man hier auf dem Klo machen kann" stammt aus einem anderen Videostammtisch. Ingo war zum Fazit nicht mehr anwesend.
+
+*[14:14](https://www.youtube.com/watch?v=m412wIbF5YQ&t=854) Outro Nachvertonung*
+
+Das zugrundeliegende Spielprinzip von Populous erfordert ein stupides Glätten der Landfläche. Wir hören hier Michael in einem Loop aus Ausschnitten aus dem Populous 2 Videostammtisch, in denen er immer wieder und wieder das Land planiert.
+Die eingeschobenen Sprüche stammen aus anderen Videostammtischen.
 
 ### [Episode 083 - Xenon 2 - Megablast (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=N7g1ZMTk7rM)
 
@@ -782,6 +812,10 @@ Wer ganz genau hinhört, der hört eine vertraute Melodie, die im Raumschiff ges
 *[08:11](https://www.youtube.com/watch?v=jH03O8qo41g&t=491) Rauchende Burg*
 
 Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
+
+### [Episode 113 - Pro Pinball Reihe (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=XIZsvryXmso)
+
+>*[??:??] Wer findet mich?*
 
 ## Episoden ohne Easter Eggs
 
