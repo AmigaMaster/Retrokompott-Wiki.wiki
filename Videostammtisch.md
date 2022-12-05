@@ -609,9 +609,18 @@ Das "Wisst ihr, was man hier auf dem Klo machen kann" stammt aus einem anderen V
 Das zugrundeliegende Spielprinzip von Populous erfordert ein stupides Glätten der Landfläche. Wir hören hier Michael in einem Loop aus Ausschnitten aus dem Populous 2 Videostammtisch, in denen er immer wieder und wieder das Land planiert.
 Die eingeschobenen Sprüche stammen aus anderen Videostammtischen.
 
-### [Episode 083 - Xenon 2 - Megablast (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=N7g1ZMTk7rM)
+### [Episode 083 - Xenon 2 - Megablast](https://www.youtube.com/watch?v=N7g1ZMTk7rM)
 
->*[??:??] Wer findet mich?*
+*[10:06](https://www.youtube.com/watch?v=N7g1ZMTk7rM&t=606) Pfeifton*
+
+Der Peifton soll das Original Spielende von Xenon 2 simulieren. Auch dort ist es so, dass nur ein weißer Punkt mit einem Pfeifton zu hören ist und das Spiel danach von vorne beginnt.
+
+*[16:43](https://www.youtube.com/watch?v=N7g1ZMTk7rM&t=1003) Outro*
+
+Valentin erklärt, wie man den Cheat Mode in Xenon 2 auf dem Megadrive aktiviert. Während dieser Zeit fliegt das Xenon 2 Raumschiff hinter dem Text mehrfach vorbei.
+Die Kommentare von Michael und Valentin am Ende stammen aus einem anderen Videostammtisch.
+
+Ganz am Ende fliegt das Xenon 2 Raumschiff ganz dicht an der Kamera vorbei und beendet damit das Best Of.
 
 ### [Episode 084 - Castlevania (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=TJCOETIwkF8)
 
