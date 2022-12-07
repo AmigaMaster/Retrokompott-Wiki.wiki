@@ -622,7 +622,7 @@ Die Kommentare von Michael und Valentin am Ende stammen aus einem anderen Videos
 
 Ganz am Ende fliegt das Xenon 2 Raumschiff ganz dicht an der Kamera vorbei und beendet damit das Best Of.
 
-### [Episode 084 - Castlevania (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=TJCOETIwkF8)
+### [Episode 084 - Castlevania](https://www.youtube.com/watch?v=TJCOETIwkF8)
 
 *[00:00](https://www.youtube.com/watch?v=TJCOETIwkF8&t=00) - Intro Stereo-Effekte*
 
