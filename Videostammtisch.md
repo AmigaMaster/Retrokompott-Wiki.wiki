@@ -633,7 +633,32 @@ Das Intro hört man am besten über Kopfhörer, da hier Stereoeffekte mit eingeb
 - Am Anfang wird ein kleines, animiertes Stereologo mit eingeblendet
 - In der Summe gibt es in dieser Szene 11 abgemischte Tonspuren sowie 7 Videospuren
 
->*[??:??] Wer findet mich?*
+*[06:59](https://www.youtube.com/watch?v=TJCOETIwkF8&t=419) Metal Gear Solid*
+
+Die Fragezeichen und der Soundeffekt sind eine Anlehnung an das Spiel Metal Gear Solid.
+
+*[07:23](https://www.youtube.com/watch?v=TJCOETIwkF8&t=443) Nach links gehen*
+
+Nachdem Ingo vergessen hat, wo links ist, wird es ihm im die Ohren gehauen.
+Ein neuer Rekord mit 17 übereinander liegenden Videospuren.
+
+*[09:34](https://www.youtube.com/watch?v=TJCOETIwkF8&t=574) Michael schlägt sich an die Stirn*
+
+Auch wenn man es denken könnte, das Klatschgeräusch ist *nicht* nachträglich hinzugefügt.
+
+*[17:15](https://www.youtube.com/watch?v=TJCOETIwkF8&t=1035) Outro Stereoeffekte und "Sinus-Bewegung"
+
+Auch hier gibt es wieder eine Menge Stereoeffekte und es empfiehlt sich, das Outro mit Kopfhörern zu genießen.
+
+Die Funktion zur Bewegung des Geistes lautet (Bildschirmkoordinaten als Fließkommazahl):
+
+```math
+x = sin(time/66)/2.5+0.5
+```
+
+```math
+y = sin(time/39)/3+0.5
+```
 
 ### [Episode 085 - Antheads (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=6BQObGZnK_8)
 
