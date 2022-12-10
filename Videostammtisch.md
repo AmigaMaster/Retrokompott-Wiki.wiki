@@ -646,7 +646,7 @@ Ein neuer Rekord mit 17 übereinander liegenden Videospuren.
 
 Auch wenn man es denken könnte, das Klatschgeräusch ist *nicht* nachträglich hinzugefügt.
 
-*[17:15](https://www.youtube.com/watch?v=TJCOETIwkF8&t=1035) Outro Stereoeffekte und "Sinus-Bewegung"
+*[17:15](https://www.youtube.com/watch?v=TJCOETIwkF8&t=1035) Outro Stereoeffekte und "Sinus-Bewegung"*
 
 Auch hier gibt es wieder eine Menge Stereoeffekte und es empfiehlt sich, das Outro mit Kopfhörern zu genießen.
 
@@ -660,13 +660,27 @@ x = sin(time/66)/2.5+0.5
 y = sin(time/39)/3+0.5
 ```
 
-### [Episode 085 - Antheads (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=6BQObGZnK_8)
+### [Episode 085 - Antheads](https://www.youtube.com/watch?v=6BQObGZnK_8)
 
 *Allgemein*
 
 Es wurden diverse Spielszenen nachvertont. Die Soundeffekte dazu stammen aus dem Best Of It came from the Desert Zusammenschnitt, wurden zum Teil aber ersetzt und ergänzt.
 
->*[??:??] Wer findet mich?*
+*[00:00](https://www.youtube.com/watch?v=6BQObGZnK_8) Intro*
+
+Mit Kopfhörern ergibt sich wieder ein Stereoeffekt.
+
+*[03:21](https://www.youtube.com/watch?v=6BQObGZnK_8&t=201) - Texteinblendung*
+
+Bezieht sich auf das Krankenhaus aus dem ersten Teil. Dort landet man nämlich bei jedem kleinen Fehler sofort und daher ist es das Gebäude, was der Spieler am häufigsten zu sehen bekommt.
+
+*[11:05](https://www.youtube.com/watch?v=6BQObGZnK_8&t=665) - Texteinblendung*
+
+Stellt einen Bezug zu Zak McKracken dar.
+
+*[16:31](https://www.youtube.com/watch?v=6BQObGZnK_8&t=991) Outro*
+
+Ingos Einsprecher stammt aus einem anderen Videostammtisch. Er nimmt hier Bezug auf die tote Ameise, die gleichzeitig auch verdeutlichen soll, dass kein Insekt überlebt hat und es auch keinen dritten Teil gibt.
 
 ### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
 
