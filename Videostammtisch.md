@@ -682,13 +682,27 @@ Stellt einen Bezug zu Zak McKracken dar.
 
 Ingos Einsprecher stammt aus einem anderen Videostammtisch. Er nimmt hier Bezug auf die tote Ameise, die gleichzeitig auch verdeutlichen soll, dass kein Insekt überlebt hat und es auch keinen dritten Teil gibt.
 
-### [Episode 086 - Parodius (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=u5ObiEFghQU)
+### [Episode 086 - Parodius](https://www.youtube.com/watch?v=u5ObiEFghQU)
 
 *Allgemein*
 
 Es wurden vereinzelte Spielszenen nachvertont und auch dieses Best of wird idealerweise mit Kopfhörern genossen.
 
->*[??:??] Wer findet mich?*
+*[02:18](https://www.youtube.com/watch?v=u5ObiEFghQU&t=138) - Lachender Kürbis*
+
+Das Lachen stammt von Arne aus dem Hexenküche Videostammtisch.
+
+*[15:15](https://www.youtube.com/watch?v=u5ObiEFghQU&t=915) - Mimimi*
+
+Das Mimimi von Manfred ist so wie auch das Stöhnen von Oliver zusätzlich hineingeschnitten.
+
+*[16:06](https://www.youtube.com/watch?v=u5ObiEFghQU&t=966) Sumoringer*
+
+Wenn der Sumoringer seinen Mawashi als Waffe benutzt, erkennt man sein Vermächtnis (als Hühnereier dargestellt) und ein Huhn schreit kurz auf.
+
+*[19:44](https://www.youtube.com/watch?v=u5ObiEFghQU&t=1184) Outro*
+
+Der Lurch ist etwas nervös beim Umgang mit der Dame und kann seinen Schwanz nicht mehr ganz kontrollieren.
 
 ### [Episode 087 - Earthworm Jim  (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=sP_sqSZptUQ)
 
