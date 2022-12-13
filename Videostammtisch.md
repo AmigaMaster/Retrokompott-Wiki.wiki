@@ -704,13 +704,37 @@ Wenn der Sumoringer seinen Mawashi als Waffe benutzt, erkennt man sein Vermächt
 
 Der Lurch ist etwas nervös beim Umgang mit der Dame und kann seinen Schwanz nicht mehr ganz kontrollieren.
 
-### [Episode 087 - Earthworm Jim  (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=sP_sqSZptUQ)
+### [Episode 087 - Earthworm Jim](https://www.youtube.com/watch?v=sP_sqSZptUQ)
 
 *Allgemein*
 
 Es wurden vereinzelte Spielszenen massiv nachvertont.
 
->*[??:??] Wer findet mich?*
+*[00:12](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=12) Stirb*
+
+Das "stirb" ist Ingo, von der Stimmlage nur ein gutes Stück erhöht.
+
+*[01:11](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=71) Mimimi*
+
+Das "Mimimi", das Earthworm da von sich gibt, ist Danny.
+
+*[05:57](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=360) Stefan's Jaulen*
+
+Das Geräusch ist eine echte Hauskatze, nur eine Oktave tiefer mit Pitch-Korrektur abgespielt.
+
+*[06:31](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=391) Mimimi*
+
+Das gesangliche "Mimimi" stammt Danny.
+
+*[11:15](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=675) Schrei*
+
+Der kurze Schrei von Earthworm Jim ist von Ingo.
+
+*[11:15](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=675) Schrei*
+
+*[12:33](https://www.youtube.com/watch?v=sP_sqSZptUQ&t=753) Jim kann nicht mehr*
+
+Und der Lurch bringt ihm ein Wasser vorbei. Das Sprite stammt aus Earthworm Jim 2.
 
 ### [Episode 088 - Theme Hospital (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=qVv1FVz10Ts)
 
