@@ -736,13 +736,32 @@ Der kurze Schrei von Earthworm Jim ist von Ingo.
 
 Und der Lurch bringt ihm ein Wasser vorbei. Das Sprite stammt aus Earthworm Jim 2.
 
-### [Episode 088 - Theme Hospital (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=qVv1FVz10Ts)
+### [Episode 088 - Theme Hospital](https://www.youtube.com/watch?v=qVv1FVz10Ts)
 
->*[??:??] Wer findet mich?*
+*[00:00] (https://www.youtube.com/watch?v=qVv1FVz10Ts) Intro*
+
+Nachdem der Lurch im Intro umgefallen ist, wird er von dem 7up-Punkt aus dem Spiel Cool Spot auf einer Tragbahre durch's Bild geschoben.
+Deshalb erscheint er auch nicht in der Texteinblendung.
+
+*[04:25] (https://www.youtube.com/watch?v=qVv1FVz10Ts&t=265) Kopf platzt*
+
+Ganz kurz sieht und hört man, wie Stefans Kopf platzt.
+
+*[07:04](https://www.youtube.com/watch?v=qVv1FVz10Ts&t=424) Dialog*
+
+Die Aussage mit dem Toilettenpapier stammt aus einem anderen Videostammtisch.
+
+*[07:26](https://www.youtube.com/watch?v=qVv1FVz10Ts&t=448) Dialog*
+
+Auch das "Oah, scheiße, Mann" von Michael stammt aus einem anderen Videostammtisch.
+
+*[10:01](https://www.youtube.com/watch?v=qVv1FVz10Ts&t=601) Lurch*
+
+Der Lurch ist verarztet und trägt einen Kopfverband.
 
 ### [Episode 090 - International Karate + (Es gibt noch unentdecktes)](https://youtu.be/O0sgBVKpqYM)
 
-*[00:13](&t=13) Schatten*
+*[00:13](https://youtu.be/O0sgBVKpqYM&t=13) Schatten*
 
 Der Schatten, der die Texteinblendung zertritt ist niemand geringerer als Manfreds kleiner Bruder Chuck Norris.
 
