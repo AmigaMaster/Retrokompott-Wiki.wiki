@@ -759,7 +759,7 @@ Auch das "Oah, scheiße, Mann" von Michael stammt aus einem anderen Videostammti
 
 Der Lurch ist verarztet und trägt einen Kopfverband.
 
-### [Episode 090 - International Karate + (Es gibt noch unentdecktes)](https://youtu.be/O0sgBVKpqYM)
+### [Episode 090 - International Karate +](https://youtu.be/O0sgBVKpqYM)
 
 *[00:13](https://youtu.be/O0sgBVKpqYM&t=13) Schatten*
 
