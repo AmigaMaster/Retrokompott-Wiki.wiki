@@ -738,12 +738,12 @@ Und der Lurch bringt ihm ein Wasser vorbei. Das Sprite stammt aus Earthworm Jim 
 
 ### [Episode 088 - Theme Hospital](https://www.youtube.com/watch?v=qVv1FVz10Ts)
 
-*[00:00] (https://www.youtube.com/watch?v=qVv1FVz10Ts) Intro*
+*[00:00](https://www.youtube.com/watch?v=qVv1FVz10Ts) Intro*
 
 Nachdem der Lurch im Intro umgefallen ist, wird er von dem 7up-Punkt aus dem Spiel Cool Spot auf einer Tragbahre durch's Bild geschoben.
 Deshalb erscheint er auch nicht in der Texteinblendung.
 
-*[04:25] (https://www.youtube.com/watch?v=qVv1FVz10Ts&t=265) Kopf platzt*
+*[04:25](https://www.youtube.com/watch?v=qVv1FVz10Ts&t=265) Kopf platzt*
 
 Ganz kurz sieht und hört man, wie Stefans Kopf platzt.
 
@@ -765,11 +765,21 @@ Der Lurch ist verarztet und trägt einen Kopfverband.
 
 Der Schatten, der die Texteinblendung zertritt ist niemand geringerer als Manfreds kleiner Bruder Chuck Norris.
 
+*[02:40](https://www.youtube.com/watch?v=O0sgBVKpqYM&t=160) Fliegender Kopf*
+
+Wer genau hinschaut, erkennt die Silhouette von Bruce Lee's Kopf durch das Bild fliegen.
+
 *[06:21](https://youtu.be/O0sgBVKpqYM&t=381) eingeblendete Figuren*
 
 Sebastian erwähnt Harry und Larry, die dann auch prompt als Figuren Harry Potter und Larry Laffer (aus der Sierra Spielereihe Leisure Suit Larry) eingeblendet werden.
 
->*[??:??] Wer findet mich?*
+*[07:39](https://www.youtube.com/watch?v=O0sgBVKpqYM&t=459) Schwarzer Gürtel und Stempel*
+
+Das, was Arne als Stirnband trägt, ist der schwarze Gürtel. Und seid ehrlich: Habt ihr den Chuck Norris Approved Stempel im Chatfenster gesehen?
+
+*[12:56](https://www.youtube.com/watch?v=O0sgBVKpqYM&t=776) Outro*
+
+Der Lurch trägt den schwarzen Gürtel um seinen Hals.
 
 ### [Episode 091 - Super Turrican (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=cEOX4pbw0e8)
 
