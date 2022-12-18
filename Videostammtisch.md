@@ -781,17 +781,29 @@ Das, was Arne als Stirnband trägt, ist der schwarze Gürtel. Und seid ehrlich: 
 
 Der Lurch trägt den schwarzen Gürtel um seinen Hals.
 
-### [Episode 091 - Super Turrican (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=cEOX4pbw0e8)
+### [Episode 091 - Super Turrican](https://www.youtube.com/watch?v=cEOX4pbw0e8)
+
+*[11:05](https://www.youtube.com/watch?v=cEOX4pbw0e8&t=665) Yeehaw*
+
+Das zu hörende "Yeehaw" stammt von Stefan aus einem anderen Videostammtisch.
 
 *[12:39](https://www.youtube.com/watch?v=cEOX4pbw0e8&t=759) Mimimi*
 
 Das "Mimimi" stammt von Danny aus einem Twitch Stream.
 
-### [Episode 092 - Mad TV (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=XzlZ9aZ0XoI)
+### [Episode 092 - Mad TV](https://www.youtube.com/watch?v=XzlZ9aZ0XoI)
+
+*[00:00](https://www.youtube.com/watch?v=XzlZ9aZ0XoI&t=0) Schlagzeilen*
+
+Die Schlagzeilen wurden individuell auf die Personen angepasst die gerade im Bild sind und, sofern möglich, sogar Bezug auf den gesprochenen Inhalt genommen.
 
 *[02:26](https://www.youtube.com/watch?v=XzlZ9aZ0XoI&t=146) Tierischer Auftritt*
 
 Wer hat die Schnecke im Bild gesehen, die sich bei Stefans Spielgeschwindigkeit wohlfühlt?
+
+*[08:08](https://www.youtube.com/watch?v=XzlZ9aZ0XoI&t=488) Was huscht da durch's Bild?*
+
+Es ist der Amiga-Mauspfeil von Kickstart 1.x.
 
 ### [Episode 093 - Desert Strike (Es gibt noch unentdecktes)](https://youtu.be/d34ooCB5uFw)
 
