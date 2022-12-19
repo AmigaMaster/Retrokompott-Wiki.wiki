@@ -805,9 +805,19 @@ Wer hat die Schnecke im Bild gesehen, die sich bei Stefans Spielgeschwindigkeit 
 
 Es ist der Amiga-Mauspfeil von Kickstart 1.x.
 
-### [Episode 093 - Desert Strike (Es gibt noch unentdecktes)](https://youtu.be/d34ooCB5uFw)
+### [Episode 093 - Desert Strike](https://youtu.be/d34ooCB5uFw)
 
->*[??:??] Wer findet mich?*
+*[05:19](https://youtu.be/d34ooCB5uFw&t=319) Soldat auf Wachturm*
+
+Zuerst ist Patrick zu hören, wie er von Michaels Absturz spricht, direkt danach erkennt man einen kleinen Soldaten auf dem Wachturm. Der kleine Patrick mit Beret hat hier seinen zweiten Auftritt. Das erste mal ist er im Best Of Super Mario zu sehen.
+
+*[07:25](https://youtu.be/d34ooCB5uFw&t=445) Spielgrafik*
+
+Die Figur im Spiel wurde durch einen berühmt berüchtigten Diktator ersetzt. Wenn man genau hinschaut, dann erkennt man noch die Originalgrafik im Hintergrund. Dort sind noch die beiden Schultern zu sehen.
+
+*[09:45](https://youtu.be/d34ooCB5uFw&t=585) Outro*
+
+Der Lurch hat ein Nachtsichtgerät auf.
 
 ### [Episode 094 - Maniac Mansion (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=hyATC3u9oj0)
 
@@ -943,6 +953,16 @@ Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
 ### [Episode 113 - Pro Pinball Reihe (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=XIZsvryXmso)
 
 >*[??:??] Wer findet mich?*
+
+### [Episode 137 - Sim City 2000](https://youtu.be/KKqPMNPHmTg)
+
+*[02:03](https://youtu.be/KKqPMNPHmTg&t=123) UFO*
+
+Das durch das Bild fliegende UFO stammt aus der AGA-Version des Amigaspiels Deluxe Galaga.
+
+*[02:09](https://youtu.be/KKqPMNPHmTg&t=129) Blitz*
+
+Purpur Tentakel aus Day of the Tentacle ist kurz beim Blitz zu sehen.
 
 ## Episoden ohne Easter Eggs
 
