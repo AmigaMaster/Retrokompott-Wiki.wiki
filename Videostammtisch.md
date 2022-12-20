@@ -868,9 +868,11 @@ Die Kommentare von Robin wurden zusätzlich hineingemischt und haben so nicht st
 
 Auch hier wurden Robins Kommentare zusätzlich hineingemischt.
 
-### [Episode 099 - Chuck Rock (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=3r_vytAHQnQ)
+### [Episode 099 - Chuck Rock](https://www.youtube.com/watch?v=3r_vytAHQnQ)
 
->*[??:??] Wer findet mich?*
+*[05:58](https://www.youtube.com/watch?v=3r_vytAHQnQ&t=358) Arne ist verliebt*
+
+Und die Herzchen fliegen durch sein RSN8887 Logo.
 
 ### [Episode 101 - Commander Keen (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=L4gKaE1fdMk)
 
