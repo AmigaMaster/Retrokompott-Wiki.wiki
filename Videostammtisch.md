@@ -874,9 +874,22 @@ Auch hier wurden Robins Kommentare zusätzlich hineingemischt.
 
 Und die Herzchen fliegen durch sein RSN8887 Logo.
 
-### [Episode 101 - Commander Keen (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=L4gKaE1fdMk)
+### [Episode 101 - Commander Keen](https://www.youtube.com/watch?v=L4gKaE1fdMk)
 
->*[??:??] Wer findet mich?*
+*Allgemein*
+
+Im Preview Thumbnail wurde das Hinterteil von Commander Keen zensiert.
+
+Diverse Dinge im Best Of erinnern an einen DOS-PC:
+
+- Texteinblendungen
+- Geräusche von Festplatte und PC-Speaker
+- Die Farbarmut und der ASCII Look des Retrolurchs
+- Das Festplattengeräusch am Anfang ist eine Western Digital Caviar 32500
+
+*[16:01](https://www.youtube.com/watch?v=L4gKaE1fdMk&t=961) Outro*
+
+Hier erleben wir Michael und Robin, wie sie das Spiel genießen. Nur hat das so gar nicht stattgefunden, sondern wurde aus Teilen aus anderen Videostammtischen zusammengeschnitten.
 
 ### [Episode 102 - Flashback (Es gibt noch ein feines, unentdecktes Detail)](https://www.youtube.com/watch?v=x9yoh1SxRqM)
 
@@ -884,11 +897,9 @@ Und die Herzchen fliegen durch sein RSN8887 Logo.
 
 Das Intro und Outro im Best of sind jeweils Auszüge aus der Remastered Edition von Flashback und ab und an sehen wir den Lurch auf seinen Reisen durch die unendlichen Weiten.
 
->*[??:??] Wer findet mich?*
-
 *[02:48](https://www.youtube.com/watch?v=x9yoh1SxRqM&t=168) Hammer*
 
-Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild.
+Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild. Wer ganz genau hinschaut, er erkennt, dass es sich um Thors Hammer handelt.
 
 *[06:20](https://www.youtube.com/watch?v=x9yoh1SxRqM&t=380) Hund*
 
