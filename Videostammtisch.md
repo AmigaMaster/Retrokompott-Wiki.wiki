@@ -891,7 +891,7 @@ Diverse Dinge im Best Of erinnern an einen DOS-PC:
 
 Hier erleben wir Michael und Robin, wie sie das Spiel genießen. Nur hat das so gar nicht stattgefunden, sondern wurde aus Teilen aus anderen Videostammtischen zusammengeschnitten.
 
-### [Episode 102 - Flashback (Es gibt noch ein feines, unentdecktes Detail)](https://www.youtube.com/watch?v=x9yoh1SxRqM)
+### [Episode 102 - Flashback](https://www.youtube.com/watch?v=x9yoh1SxRqM)
 
 *Allgemein*
 
