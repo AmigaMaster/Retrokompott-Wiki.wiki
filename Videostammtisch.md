@@ -891,7 +891,7 @@ Diverse Dinge im Best Of erinnern an einen DOS-PC:
 
 Hier erleben wir Michael und Robin, wie sie das Spiel genießen. Nur hat das so gar nicht stattgefunden, sondern wurde aus Teilen aus anderen Videostammtischen zusammengeschnitten.
 
-### [Episode 102 - Flashback (Es gibt noch ein feines, unentdecktes Detail)](https://www.youtube.com/watch?v=x9yoh1SxRqM)
+### [Episode 102 - Flashback](https://www.youtube.com/watch?v=x9yoh1SxRqM)
 
 *Allgemein*
 
@@ -913,9 +913,15 @@ Das Hundejaulen wurde nachvertont.
 
 >*[??:??] Wer findet mich?*
 
-### [Episode 105 - Kirby's Dream Land (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=He4RFNApL7o)
+### [Episode 105 - Kirby's Dream Land](https://www.youtube.com/watch?v=He4RFNApL7o)
 
->*[??:??] Wer findet mich?*
+*[05:18](https://www.youtube.com/watch?v=He4RFNApL7o&t=318) Patricks Kommentare*
+
+Die Fischkommentare stammen aus dem Soccer Kid Videostammtisch.
+
+*[13:31](https://www.youtube.com/watch?v=He4RFNApL7o&t=811) Kirby bekommt sein Fett weg*
+
+Kirby hätte sich besser nicht mit dem Retrolurch anlegen sollen. Das "Hadouken" und "Fatality" bezieht sich auf die Spiele Street Fighter bzw. Mortal Kombat.
 
 ### [Episode 106 - Hanse (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=rDV29V-3oPM)
 
