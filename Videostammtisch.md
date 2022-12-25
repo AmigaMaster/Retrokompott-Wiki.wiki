@@ -905,9 +905,19 @@ Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild. Wer
 
 Das Hundejaulen wurde nachvertont.
 
-### [Episode 103 - Oil Imperium (Es gibt noch unentdecktes)]((https://www.youtube.com/watch?v=RK--5_ZClbI))
+### [Episode 103 - Oil Imperium](https://www.youtube.com/watch?v=RK--5_ZClbI)
 
->*[??:??] Wer findet mich?*
+*[17:03](https://www.youtube.com/watch?v=RK--5_ZClbI&t=1023) Niveau*
+
+Das sinkende Niveau sieht natürlich rein zufällig aus wie eine NIVEA Dose.
+
+*[17:47](https://www.youtube.com/watch?v=RK--5_ZClbI&t=1067) Michaels NEIIIN*
+
+Wurde nachträglich hineingeschnitten.
+
+*[21:37](https://www.youtube.com/watch?v=RK--5_ZClbI&t=1297) Michaels Dialog*
+
+Wurde um zwei Schnipsel aus anderen Videostammtischen ergänzt. Im Original sagte er nur noch "und gelöscht."
 
 ### [Episode 104 - Stunt Car Racer (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=b_DuPWJSSs4)
 
