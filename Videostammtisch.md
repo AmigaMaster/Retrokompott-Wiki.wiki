@@ -819,16 +819,60 @@ Die Figur im Spiel wurde durch einen berühmt berüchtigten Diktator ersetzt. We
 
 Der Lurch hat ein Nachtsichtgerät auf.
 
-### [Episode 094 - Maniac Mansion (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=hyATC3u9oj0)
+### [Episode 094 - Maniac Mansion](https://www.youtube.com/watch?v=hyATC3u9oj0)
 
 *Allgemein*
 
 Es wurden diverse Charaktere aus dem Maniac Mansion Mania Universum für das Best of benutzt. Download auf der [Maniac Mansion Mania Homepage](https://www.maniac-mansion-mania.com) im [Wiki](http://wiki.maniac-mansion-mania.de/wiki/Kategorie:Charaktere) oder auf der [Charakterseite](https://www.maniac-mansion-mania.com/index.php/de/spielwelt/charaktere.html)
 
+Auflistung der Maniac Mansion Mania Charaktere (Ein riesiges Dankeschön an Michael "Maniac242" für die Auflistung!):
+
+| #  | Teilnehmer        | MMM Charakter
+|----|-------------------|--------------
+|  1 | Patrick           | Ranger Frank Wood (Mütze wurde rot eingefärbt)
+|  2 | Michael           | Bob Dyle (Shirt in rot eingefärbt)
+|  3 | Jörg              | Mark Eteer
+|  4 | Stefan            | Der "Wurscht" Charakter aus einem Spritesheet
+|  5 | Sebastian         | Mulle The Striker (basierend auf Bernard Bernoulli)
+|  6 | Manfred           | Dave Miller (Jacke grün gefärbt)
+|  7 | Kleiner Marcel    | Der kleine Junge aus dem Wald der ewigen Einsamkeit (Shirt wurde blau eingefärbt)
+|  8 | Ingo              | Der Apotheker (Kittel wurde grau eingefärbt)
+|  9 | Marcels Schwester | Britney Bernoulli
+| 10 | Marcel mit Glatze | Klaus (Jacke wurde blau gefärbt)
+| 11 | Oliver            | Die Hippieversion von Professor Dilkmore
+
+*[05:47](https://www.youtube.com/watch?v=hyATC3u9oj0&t=347) Texteinblendungen*
+
+Diese sind nicht nur dem Day of the Tentacle Stil nachempfunden, sondern es ist rechts im Himmel ganz schwach auch Purpur Tentakel zu sehen.
+
+*[09:28](https://www.youtube.com/watch?v=hyATC3u9oj0&t=338) Hamster*
+
+Eds Hamster hat sich auf Sebastians Monitor verirrt und folgt Ed und dem Käse.
+
+*[14:09](https://www.youtube.com/watch?v=hyATC3u9oj0&t=849) Edna*
+
+Edna fliegt voller Freude durch das Bild und verursacht eine Bruchlandung. Man sieht ihr Skelett (und ihr ungeborenes Kind) dann in Stefans Chatbox.
+
+*[18:00](https://www.youtube.com/watch?v=hyATC3u9oj0&t=1080) Marcella*
+
+Hier sehen wir das erste Mal Marcels Schwester und sie hinterlässt sprachlose Teilnehmer.
+
+*[18:43](https://www.youtube.com/watch?v=hyATC3u9oj0&t=1123) Ingos Kommentar*
+
+Das "Warte mal, ich bin hier etwas sehr verwirrt von der Frau hier" stammt aus einem anderen Videostammtisch.
+
 *[19:04](https://www.youtube.com/watch?v=hyATC3u9oj0&t=1144) Inspektor Clouseau*
 
 Ist eine Figur aus der Maniac Mansion Mania Reihe und hat hier seinen Gastauftritt.  
 Im Hintergrund wird die die Melodie von der rosarote Panther gesungen.
+
+*[22:04](https://www.youtube.com/watch?v=hyATC3u9oj0&t=1324) Outro*
+
+Der böse Meteor fliegt an der Villa vorbei und die Stimme, die den Edisons den Tod wünscht ist Valentin. Weiterhin läuft Robert Miller Edna Edison hinterher.
+
+Die Charaktere stammen alle aus der Maniac Mansion (Mania) Reihe und die verpixelte Gestalt am Ende ist die nackte Sandy Pantz, die ihren Auftritt in einigen Episoden von Maniac Mansion Mania hat.
+
+Wie in den Texteinblendungen auch, ist hier Purpur Tentakel schwach im Himmel zu sehen, dieses Mal fliegt er jedoch quer von unten rechts nach links oben durch das Bild.
 
 ### [Episode 095 - Mr. Nutz](https://www.youtube.com/watch?v=-f0YtMZRoy0)
 
