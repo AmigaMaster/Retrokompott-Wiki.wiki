@@ -1027,6 +1027,38 @@ Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
 
 >*[??:??] Wer findet mich?*
 
+### [Episode 117 - Ghostbusters](https://www.youtube.com/watch?v=QMEIoYD5p0Q)
+
+*[00:00](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=0) Sirene und Protonenstrahl*
+
+Es handelt sich bei der Sirene um eine nachgemachte Version aus dem Ghostbusters Originalfilm und auch der Strahl, der beim Übergang vom Intro zu sehen und zu hören ist, ist dem Original nachempfunden.
+
+### [Episode 118 - Aztec Challenge](https://youtu.be/ZJD5-IGIW7o)
+
+*[04:21](https://youtu.be/ZJD5-IGIW7o&t=261) Larry Laffer*
+
+Mit Geräten im Bett spielen? Das ruft natürlich Larry Laffer aus der Leisure Suit Larry Reihe auf den Plan.
+
+*[14:49](https://youtu.be/ZJD5-IGIW7o&t=261) Py-ranha*
+
+Patrick erwähnt häufiger Py-ranhas (anstatt Piranhas), so dass eines dieser seltenen Py-ramiden Exemplare durch das Bild schwimmt.
+
+### [Episode 120 - First Samurai (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=_RgLbEINt6g)
+
+*[04:24](https://www.youtube.com/watch?v=_RgLbEINt6g&t=264) Metal Gear Solid*
+
+Und wieder einmal passt das überraschte Fragezeichen aus Metal Gear Solid perfekt.
+
+*[05:19](https://www.youtube.com/watch?v=_RgLbEINt6g&t=319) Michael's Fahrprüfung*
+
+Wurde aus Teilen aus alten Videostammtischen zusammengeschnitten. Hat jemand Michael's Gesicht im eingeblendeten Video gesehen, wie er Arne überfährt?
+
+### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
+
+*[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
+
+Abe trägt Patricks Mütze.
+
 ### [Episode 137 - Sim City 2000](https://youtu.be/KKqPMNPHmTg)
 
 *[02:03](https://youtu.be/KKqPMNPHmTg&t=123) UFO*
@@ -1036,6 +1068,16 @@ Das durch das Bild fliegende UFO stammt aus der AGA-Version des Amigaspiels Delu
 *[02:09](https://youtu.be/KKqPMNPHmTg&t=129) Blitz*
 
 Purpur Tentakel aus Day of the Tentacle ist kurz beim Blitz zu sehen.
+
+### [Episode 141 - Space Taxi (Es gibt noch unentdecktes)](https://youtu.be/Pp0Ahy2554Y)
+
+*Allgemein*
+
+Sämtliche Abtürze und Einschläge des Space Taxis sind vertont worden.
+
+*[06:00](https://youtu.be/Pp0Ahy2554Y&t=360) Nase*
+
+Michaels Nase ist nicht wirklich so rot, sondern da wurde im Post Processing ein wenig nachgeholfen genau wie mit der Weinflasche im Bild.
 
 ## Episoden ohne Easter Eggs
 
@@ -1122,3 +1164,7 @@ Durch einen Fehler beim Streaming gibt es kein Best Of, also auch kein Easter Eg
 ### [Episode 100 - Sonic the Hedgehog](https://www.youtube.com/watch?v=CZsk6gZmWRA)
 
 Es gibt leider kein Best Of - schaut bitte den Originalstream an.
+
+### [Episode 121 - Armalyte](https://www.youtube.com/watch?v=AmFDetSBowM)
+
+### [Episode 123 - Z](https://www.youtube.com/watch?v=GRJxfBClbUs)
