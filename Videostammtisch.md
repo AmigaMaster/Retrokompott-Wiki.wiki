@@ -1069,7 +1069,13 @@ Das durch das Bild fliegende UFO stammt aus der AGA-Version des Amigaspiels Delu
 
 Purpur Tentakel aus Day of the Tentacle ist kurz beim Blitz zu sehen.
 
-### [Episode 141 - Space Taxi (Es gibt noch unentdecktes)](https://youtu.be/Pp0Ahy2554Y)
+### [Episode 140 - Pushover (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=ssYyyH46dQI)
+
+*Allgemein*
+
+Das Öffnen und Schließen aller Türen ist vertont worden, auch die eine aus dem Weltraumlevel.
+
+### [Episode 141 - Space Taxi](https://youtu.be/Pp0Ahy2554Y)
 
 *Allgemein*
 
@@ -1078,6 +1084,22 @@ Sämtliche Abtürze und Einschläge des Space Taxis sind vertont worden.
 *[06:00](https://youtu.be/Pp0Ahy2554Y&t=360) Nase*
 
 Michaels Nase ist nicht wirklich so rot, sondern da wurde im Post Processing ein wenig nachgeholfen genau wie mit der Weinflasche im Bild.
+
+*[09:27](https://youtu.be/Pp0Ahy2554Y&t=567) Hexenschloss*
+
+Das Sprite stammt aus Cauldron bzw. Hexenküche und das Lachen im Hintergrund ist Arne aus dem Hexenküche Videostammtisch.
+
+*[19:24](https://youtu.be/Pp0Ahy2554Y&t=1164) Werde eine mit dem Loch*
+
+Hier hören wir Miriam, Manfred, Stefan, Ingo wie sie gemeinsam Patrick Anweisungen geben.
+
+*[21:47](https://youtu.be/Pp0Ahy2554Y&t=1307) Leg dich nicht mit dem Cutter an*
+
+Patrick möchte Marcel, der die Videos schneidet, antreiben aber das geht wohl irgendwie schief.
+
+*[22:18](https://youtu.be/Pp0Ahy2554Y&t=1338) Gedicht*
+
+Patrick ist das Gedicht wohl peinlich, da er rot wird.
 
 ## Episoden ohne Easter Eggs
 
