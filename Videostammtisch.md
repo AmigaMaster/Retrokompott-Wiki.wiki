@@ -1089,7 +1089,7 @@ Michaels Nase ist nicht wirklich so rot, sondern da wurde im Post Processing ein
 
 Das Sprite stammt aus Cauldron bzw. Hexenküche und das Lachen im Hintergrund ist Arne aus dem Hexenküche Videostammtisch.
 
-*[19:24](https://youtu.be/Pp0Ahy2554Y&t=1164) Werde eine mit dem Loch*
+*[19:24](https://youtu.be/Pp0Ahy2554Y&t=1164) Werde eins mit dem Loch*
 
 Hier hören wir Miriam, Manfred, Stefan, Ingo wie sie gemeinsam Patrick Anweisungen geben.
 
