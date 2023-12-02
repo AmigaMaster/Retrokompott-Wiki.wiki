@@ -963,9 +963,15 @@ Wurde nachträglich hineingeschnitten.
 
 Wurde um zwei Schnipsel aus anderen Videostammtischen ergänzt. Im Original sagte er nur noch "und gelöscht."
 
-### [Episode 104 - Stunt Car Racer (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=b_DuPWJSSs4)
+### [Episode 104 - Stunt Car Racer](https://www.youtube.com/watch?v=b_DuPWJSSs4)
 
->*[??:??] Wer findet mich?*
+*[00:00](https://www.youtube.com/watch?v=b_DuPWJSSs4&t=0) Flüchtender Lurch*
+
+Der Soundeffekt stammt aus dem Spiel Lemmings.
+
+*[02:36](https://www.youtube.com/watch?v=b_DuPWJSSs4&t=156) Manfred ist durch*
+
+Hier wird der legendäre Spruch von Manfred aus dem Last Ninja Videostammtisch benutzt.
 
 ### [Episode 105 - Kirby's Dream Land](https://www.youtube.com/watch?v=He4RFNApL7o)
 
@@ -1190,3 +1196,5 @@ Es gibt leider kein Best Of - schaut bitte den Originalstream an.
 ### [Episode 121 - Armalyte](https://www.youtube.com/watch?v=AmFDetSBowM)
 
 ### [Episode 123 - Z](https://www.youtube.com/watch?v=GRJxfBClbUs)
+
+### [Episode 149 - Quake]()
