@@ -983,9 +983,31 @@ Die Fischkommentare stammen aus dem Soccer Kid Videostammtisch.
 
 Kirby hätte sich besser nicht mit dem Retrolurch anlegen sollen. Das "Hadouken" und "Fatality" bezieht sich auf die Spiele Street Fighter bzw. Mortal Kombat.
 
-### [Episode 106 - Hanse (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=rDV29V-3oPM)
+### [Episode 106 - Hanse](https://www.youtube.com/watch?v=rDV29V-3oPM)
 
->*[??:??] Wer findet mich?*
+*[01:36](https://www.youtube.com/watch?v=rDV29V-3oPM&t=96) Boing Ball*
+
+Nachdem Stefan von seiner "Tank"-Maus berichtet freut sich der Boing Ball und hüpft kurz ins Bild. Die Maus und der Boing Ball sind typische Merkmale des Amiga Computers von damals. Mit der Boing Ball Demo wurden die Echtzeitfähigkeiten und Soundausgabe des Amigas präsentiert und hervorgehoben.
+
+*[06:54](https://www.youtube.com/watch?v=rDV29V-3oPM&t=414) Waldmeister*
+
+Stefan fühlt sich nicht nur wie ein Waldmeister, er mutiert auch langsam dazu.
+
+*[09:34](https://www.youtube.com/watch?v=rDV29V-3oPM&t=574) Knarrendes Bett*
+
+Nachdem Simon Kind auf Kind bekommt und Stefan "Was machst du denn?" fragst, hören wir ein knarrendes Bett im Hintergrund. Scheinbar war Simon da schon wieder bschäftigt.
+
+*[09:47](https://www.youtube.com/watch?v=rDV29V-3oPM&t=587) Schlafender Stefan*
+
+Hat so nicht stattgefunden, es handelt sich um eine Collage und ein in Schleife abgespieltes Video von Stefan. Das Spielbild ist unverändert.
+
+*[10:04](https://www.youtube.com/watch?v=rDV29V-3oPM&t=604) Wilde Geste*
+
+Im Original streckt Michael nur die Faust nach oben und nicht, wie man denken könnte, den Mittelfinger. Wenn man sich das Video in Zeitlupe oder zum richtigen Zeitpunkt ein Standbild anschaut, kann man es eigentlich recht gut erkennen, da das Herz transparente Stellen hat.
+
+*[17:16](https://www.youtube.com/watch?v=rDV29V-3oPM&t=1036) Outro*
+
+Auch hier bekommt Stefan nochmals seinen Auftritt. Und wieder ist das Spiel in Echtzeit und nicht verändert.
 
 ### [Episode 107 - Ghosts 'n Goblins (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=le2K71_hnkY)
 
