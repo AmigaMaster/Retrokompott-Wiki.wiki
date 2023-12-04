@@ -1009,23 +1009,39 @@ Im Original streckt Michael nur die Faust nach oben und nicht, wie man denken k�
 
 Auch hier bekommt Stefan nochmals seinen Auftritt. Und wieder ist das Spiel in Echtzeit und nicht verändert.
 
-### [Episode 107 - Ghosts 'n Goblins (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=le2K71_hnkY)
+### [Episode 107 - Ghosts 'n Goblins](https://www.youtube.com/watch?v=le2K71_hnkY)
+
+*[05:13](https://www.youtube.com/watch?v=le2K71_hnkY&t=313) Texteinblendung und Übergang*
+
+Ist eine Anlehnung an eine Szene aus Monty Python's Das Leben des Brian, in dem Frauen bei einer Steinigung anwesend sind.
+
+*[18:51](https://www.youtube.com/watch?v=le2K71_hnkY&t=1131) Marcel mit Glatze*
+
+Das Bild unten links stammt aus dem Maniac Mansion Videostammtisch, bei dem Marcel mit SnapChat Filter unterwegs war. Auch das "Was gibt's 'n da zu lachen" wurde aus einem anderen Videostammtisch ausgeliehen.
 
 *[19:44](https://www.youtube.com/watch?v=le2K71_hnkY&t=1184) Rülpsen*
 
 Das Rülpsen stammt natürlich nicht von Miriam, sondern wurde nachträglich hineingeschnitten.
 
->*[??:??] Wer findet mich?*
+*[29:10](https://www.youtube.com/watch?v=le2K71_hnkY&t=1750) Arnes Kommentar*
 
-### [Episode 108 - The Goonies (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=7_Iwshu-qho)
+Das "Noch was richtig nerviges" wurde nachträglich hineingeschnitten.
+
+### [Episode 108 - The Goonies](https://www.youtube.com/watch?v=7_Iwshu-qho)
 
 *[12:59](https://www.youtube.com/watch?v=7_Iwshu-qho&t=779) Outro*
 
 Die Sammlung von Patricks Ausbrüchen stammt aus Abschnitten aus dem Goonies Videostammtisch. Der Dialog zwischen Michael und Stefan wurde aus alten Videostammtischen zusammengeschnitten.
 
-### [Episode 109 - Dragon's Lair C64 (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=z7i3E77ei5o)
+### [Episode 109 - Dragon's Lair C64](https://www.youtube.com/watch?v=z7i3E77ei5o)
 
- (Es gibt noch unentdecktes)
+*[09:56](https://www.youtube.com/watch?v=z7i3E77ei5o&t=596) Das Leben des Brian*
+
+Die Szene bis zu dem steinigen Übergang bezieht sich auf den Film "Das Leben des Brian", in dem als Männer verkleidete Frauen an einer Steinigung teilnehmen.
+
+*[21:57](https://www.youtube.com/watch?v=z7i3E77ei5o&t=1317) Outro*
+
+Das Outro wurde um einige Ausschnitte aus anderen Videostammtischen ergänzt - die meisten Schnipsel stammten allerdings rein aus dem Dragon's Lair Stammtisch.
 
 ### [Episode 110 - Arkanoid & Co (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=GKr4Mkvtetk)
 
