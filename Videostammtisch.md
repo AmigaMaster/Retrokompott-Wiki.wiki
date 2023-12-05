@@ -1043,7 +1043,7 @@ Die Szene bis zu dem steinigen Übergang bezieht sich auf den Film "Das Leben de
 
 Das Outro wurde um einige Ausschnitte aus anderen Videostammtischen ergänzt - die meisten Schnipsel stammten allerdings rein aus dem Dragon's Lair Stammtisch.
 
-### [Episode 110 - Arkanoid & Co (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=GKr4Mkvtetk)
+### [Episode 110 - Arkanoid & Co](https://www.youtube.com/watch?v=GKr4Mkvtetk)
 
 *[01:14](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=74) Flagge*
 
@@ -1052,6 +1052,10 @@ Ganz ehrlich: Wer von Euch hat die Flagge am Raumschiff im Hintergrund bemerkt?
 *[08:32](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=512) Ballersatz*
 
 Nachdem Michael so ausdrücklich das Wort "Scheiße" brüllt, verwandelt sich der Arkanoid Ball in eben so einen Haufen.
+
+*[09:48](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=588) Banane*
+
+Kaum fällt das Wort Banane, wird wieder der Spielcharakter aus Top Banana wach und schaut mal kurz vorbei.
 
 *[15:22](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=922) Musik*
 
