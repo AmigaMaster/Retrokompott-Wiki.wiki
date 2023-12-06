@@ -1061,9 +1061,15 @@ Kaum fällt das Wort Banane, wird wieder der Spielcharakter aus Top Banana wach 
 
 Wer ganz genau hinhört, der hört eine vertraute Melodie, die im Raumschiff gespielt wird. Es handelt sich dabei um die Titelmelodie von Arkanoid.
 
-### [Episode 111 - Toki (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=Hw3ZhgadrXM)
+### [Episode 111 - Toki](https://www.youtube.com/watch?v=Hw3ZhgadrXM)
 
->*[??:??] Wer findet mich?*
+*[05:57](https://www.youtube.com/watch?v=Hw3ZhgadrXM&t=357) Bartwischerei*
+
+Die Geräusche, als sich Michael durch seinen Bart streicht, sind nachträglich hinzugefügt.
+
+*[06:43](https://www.youtube.com/watch?v=Hw3ZhgadrXM&t=403) Mimimi*
+
+Die Mimimi-Disko stammt aus diversen anderen Videostammtischen.
 
 ### [Episode 112 - Theme Park (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=jH03O8qo41g)
 
