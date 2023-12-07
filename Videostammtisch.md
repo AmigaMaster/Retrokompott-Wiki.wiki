@@ -1071,15 +1071,37 @@ Die Geräusche, als sich Michael durch seinen Bart streicht, sind nachträglich 
 
 Die Mimimi-Disko stammt aus diversen anderen Videostammtischen.
 
-### [Episode 112 - Theme Park (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=jH03O8qo41g)
+### [Episode 112 - Theme Park](https://www.youtube.com/watch?v=jH03O8qo41g)
 
 *[08:11](https://www.youtube.com/watch?v=jH03O8qo41g&t=491) Rauchende Burg*
 
 Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
 
-### [Episode 113 - Pro Pinball Reihe (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=XIZsvryXmso)
+*[12:06](https://www.youtube.com/watch?v=jH03O8qo41g&t=726) Outro*
 
->*[??:??] Wer findet mich?*
+Der Lurch darf auch mal Achterbahn fahren.
+
+### [Episode 113 - Pro Pinball Reihe](https://www.youtube.com/watch?v=XIZsvryXmso)
+
+*[01:25](https://www.youtube.com/watch?v=XIZsvryXmso&t=85) BoingBall*
+
+Irgenwie hat sich der Amiga Boing Ball auf Arnes Arcade Controller eingeschlichen.
+
+*[04:17](https://www.youtube.com/watch?v=XIZsvryXmso&t=257) Kommentare*
+
+Die Kommentare von Marcel und das "What" von Ingo stammen aus alten Videostammtischen.
+
+*[04:29](https://www.youtube.com/watch?v=XIZsvryXmso&t=269) Frau über dem RSN8887 Logo*
+
+Arne spricht von Beinen über dem Tisch und schon räkelt sich eine Dame über seinem RSN8887 Logo.
+
+*[08:30](https://www.youtube.com/watch?v=XIZsvryXmso&t=510) Reiterin*
+
+Das "Jaahaaaa" stammt von Miriam aus einem anderen Videostammtisch.
+
+*[11:24](https://www.youtube.com/watch?v=XIZsvryXmso&t=684) Patrick meckert*
+
+Auch hier wurde ein Zitat aus einem anderen Videostammtisch missbraucht.
 
 ### [Episode 117 - Ghostbusters](https://www.youtube.com/watch?v=QMEIoYD5p0Q)
 
