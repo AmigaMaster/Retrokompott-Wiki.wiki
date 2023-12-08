@@ -1103,6 +1103,24 @@ Das "Jaahaaaa" stammt von Miriam aus einem anderen Videostammtisch.
 
 Auch hier wurde ein Zitat aus einem anderen Videostammtisch missbraucht.
 
+### [Episode 114 - Mad News](https://www.youtube.com/watch?v=vSoyH30qEQE)
+
+*[01:04](https://www.youtube.com/watch?v=vSoyH30qEQE&t=64) Zensiert*
+
+Da wir nach Möglichkeit sauber bleiben wollen (Haha, das wäre ja das erste Mal), wurden hier die nackten Tatsachen in der Grafik zensiert.
+
+*[04:19](https://www.youtube.com/watch?v=vSoyH30qEQE&t=259) Manta Manni*
+
+Manta-Marcel aus dem Test Drive II Videostammtisch schaut kurz rein.
+
+*[04:28](https://www.youtube.com/watch?v=vSoyH30qEQE&t=259) Tequila mit Gurke*
+
+Das Getränk stammt aus einem anderen Videostammtisch und hat hier einen erneuten Auftritt.
+
+*[10:15](https://www.youtube.com/watch?v=vSoyH30qEQE&t=615) Outro*
+
+Ist aus diversen alten Videostammtischen zusammengeschnitten.
+
 ### [Episode 117 - Ghostbusters](https://www.youtube.com/watch?v=QMEIoYD5p0Q)
 
 *[00:00](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=0) Sirene und Protonenstrahl*
