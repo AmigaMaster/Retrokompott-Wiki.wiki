@@ -1121,6 +1121,16 @@ Das Getränk stammt aus einem anderen Videostammtisch und hat hier einen erneute
 
 Ist aus diversen alten Videostammtischen zusammengeschnitten.
 
+### [Episode 115 - Wizkid](https://www.youtube.com/watch?v=nRVFtRuYrEI)
+
+*[04:00](https://www.youtube.com/watch?v=nRVFtRuYrEI&t=240) Metal Gear Solid*
+
+Das Fragezeichen und der Ton sind Metal Gear Solid nachempfunden.
+
+*[07:54](https://www.youtube.com/watch?v=nRVFtRuYrEI&t=474) Metal Gear Solid*
+
+Und nochmal eine Anspielung auf Metal Gear Solid.
+
 ### [Episode 117 - Ghostbusters](https://www.youtube.com/watch?v=QMEIoYD5p0Q)
 
 *[00:00](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=0) Sirene und Protonenstrahl*
