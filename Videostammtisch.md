@@ -1131,6 +1131,16 @@ Das Fragezeichen und der Ton sind Metal Gear Solid nachempfunden.
 
 Und nochmal eine Anspielung auf Metal Gear Solid.
 
+### [Episode 116 - The Humans](https://www.youtube.com/watch?v=O4pBL2QzBFE)
+
+*[04:09](https://www.youtube.com/watch?v=O4pBL2QzBFE&t=249) Lemming*
+
+Kaum erwähnt Sebastian das Spiel Lemmings, tummelt sich schon eines dieser putzigen Wesen auf dem Bildschirm herum.
+
+*[12:09](https://www.youtube.com/watch?v=O4pBL2QzBFE&t=729) Top Banana & Toasty*
+
+Die Spielfigur aus Top Banana hat wieder mal einen kurzen Auftritt. Begleitet wird sie von einem "Toasty"-Ruf, der ein Easter Egg aus Mortal Kombat darstellt. Das Easter Egg tritt zufällig auf und es wird ein kleines Portrait eines Programmierers samt des Soundeffekt eingeblendet.
+
 ### [Episode 117 - Ghostbusters](https://www.youtube.com/watch?v=QMEIoYD5p0Q)
 
 *[00:00](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=0) Sirene und Protonenstrahl*
