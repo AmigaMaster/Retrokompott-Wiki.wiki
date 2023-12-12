@@ -1147,6 +1147,18 @@ Die Spielfigur aus Top Banana hat wieder mal einen kurzen Auftritt. Begleitet wi
 
 Es handelt sich bei der Sirene um eine nachgemachte Version aus dem Ghostbusters Originalfilm und auch der Strahl, der beim Übergang vom Intro zu sehen und zu hören ist, ist dem Original nachempfunden.
 
+*[00:12](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=12) Geister*
+
+Der durch das Bild fliegende Geist stammt aus dem Spiel Pacman.
+
+*[03:50](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=230) Furz*
+
+In Danny's Furz versteckt sich auch ein Geist.
+
+*[06:08](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=368) Farben*
+
+Stefan's Webcambild ist kein Fehler, sondern ist in etwa der Grafikqualität des ZX-Spectrum nachempfunden.
+
 ### [Episode 118 - Aztec Challenge](https://youtu.be/ZJD5-IGIW7o)
 
 *[04:21](https://youtu.be/ZJD5-IGIW7o&t=261) Larry Laffer*
