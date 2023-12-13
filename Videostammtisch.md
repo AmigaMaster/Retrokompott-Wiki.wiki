@@ -1169,6 +1169,12 @@ Mit Geräten im Bett spielen? Das ruft natürlich Larry Laffer aus der Leisure S
 
 Patrick erwähnt häufiger Py-ranhas (anstatt Piranhas), so dass eines dieser seltenen Py-ramiden Exemplare durch das Bild schwimmt.
 
+### [Episode 119 - P. P. Hammer and his Pneumatic Weapon](https://www.youtube.com/watch?v=NKtmwjtr9aA)
+
+*[06:50](https://www.youtube.com/watch?v=NKtmwjtr9aA&t=365) Blume*
+
+Die Blume ist das Sprite aus Mario World vom NES.
+
 ### [Episode 120 - First Samurai (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=_RgLbEINt6g)
 
 *[04:24](https://www.youtube.com/watch?v=_RgLbEINt6g&t=264) Metal Gear Solid*
