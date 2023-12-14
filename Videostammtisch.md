@@ -1171,11 +1171,15 @@ Patrick erwähnt häufiger Py-ranhas (anstatt Piranhas), so dass eines dieser se
 
 ### [Episode 119 - P. P. Hammer and his Pneumatic Weapon](https://www.youtube.com/watch?v=NKtmwjtr9aA)
 
-*[06:50](https://www.youtube.com/watch?v=NKtmwjtr9aA&t=365) Blume*
+*[06:50](https://www.youtube.com/watch?v=NKtmwjtr9aA&t=410) Blume*
 
 Die Blume ist das Sprite aus Mario World vom NES.
 
-### [Episode 120 - First Samurai (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=_RgLbEINt6g)
+### [Episode 120 - First Samurai](https://www.youtube.com/watch?v=_RgLbEINt6g)
+
+*Allgemein*
+
+Dieses Best Of hat eine exakte Dauer von 11 Minuten, 11 Sekunden und 11 Frames.
 
 *[04:24](https://www.youtube.com/watch?v=_RgLbEINt6g&t=264) Metal Gear Solid*
 
