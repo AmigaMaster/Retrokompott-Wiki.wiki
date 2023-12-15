@@ -1189,6 +1189,17 @@ Und wieder einmal passt das überraschte Fragezeichen aus Metal Gear Solid perfe
 
 Wurde aus Teilen aus alten Videostammtischen zusammengeschnitten. Hat jemand Michael's Gesicht im eingeblendeten Video gesehen, wie er Arne überfährt?
 
+### [Episode 122 - Rolling Ronny](https://www.youtube.com/watch?v=_rq-sCrKvIw)
+
+*[08:38](https://www.youtube.com/watch?v=_rq-sCrKvIw&t=518) Stefans Traum*
+
+Ist eine Szene aus Metal Gear Solid V. Man sieht die Scharfschützin Quiet in einem Helikopter.  
+Das "Burn, Baby, burn" ist Stefan aus einem anderen Videostammtisch.
+
+*[15:49](https://www.youtube.com/watch?v=_rq-sCrKvIw&t=949) Outro*
+
+Die Busszene stammt aus Rolling Ronny und der Lurch hat neben der Clownsnase jetzt auch einen Faschingshut auf.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
