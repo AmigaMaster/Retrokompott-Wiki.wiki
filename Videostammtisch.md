@@ -1200,6 +1200,20 @@ Das "Burn, Baby, burn" ist Stefan aus einem anderen Videostammtisch.
 
 Die Busszene stammt aus Rolling Ronny und der Lurch hat neben der Clownsnase jetzt auch einen Faschingshut auf.
 
+### [Episode 124 - Pizza Connection](https://www.youtube.com/watch?v=at8wxwTItus)
+
+*[00:30](https://www.youtube.com/watch?v=at8wxwTItus&t=30) Pizzakartons*
+
+Wem sind die gestapelten Pizzakartons hinter Michael aufgefallen?
+
+*[06:37](https://www.youtube.com/watch?v=at8wxwTItus&t=397) Der Verantwortliche*
+
+Stammt aus dem Maniac Mansion Videostammtisch und heißt Marcel.
+
+*[11:05](https://www.youtube.com/watch?v=at8wxwTItus&t=665) Outro*
+
+Das "Pizza schmeckt mir gut" ist das Original Sample aus der Amiga Version von Pizza Connection.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
