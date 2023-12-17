@@ -1214,6 +1214,26 @@ Stammt aus dem Maniac Mansion Videostammtisch und heißt Marcel.
 
 Das "Pizza schmeckt mir gut" ist das Original Sample aus der Amiga Version von Pizza Connection.
 
+### [Episode 125 - Tomb Raider](https://www.youtube.com/watch?v=F5ft8Y3_5Vs)
+
+*[05:51](https://www.youtube.com/watch?v=F5ft8Y3_5Vs&t=351) Arne im Dschungel*
+
+Hat jemand die Spinne oben rechts bemerkt?
+
+*[08:17](https://www.youtube.com/watch?v=F5ft8Y3_5Vs&t=497) Blöder Bär*
+
+Der im Bild eingeblendete Bär stammt aus Parodius.
+
+*[12:14](https://www.youtube.com/watch?v=F5ft8Y3_5Vs&t=734) Retro Chuck Norris*
+
+Chuck Norris hilft unserem Retro Chuck Norris den Raptoren zu besiegen.
+
+### [Episode 126 - Der Clou!](https://www.youtube.com/watch?v=t1nZn8H8zWo)
+
+*[05:43](https://www.youtube.com/watch?v=t1nZn8H8zWo&t=343) Mimimi*
+
+Das Mimimi von Manfred stammt aus einem anderen Videostammtisch.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
