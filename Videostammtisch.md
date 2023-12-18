@@ -1234,6 +1234,24 @@ Chuck Norris hilft unserem Retro Chuck Norris den Raptoren zu besiegen.
 
 Das Mimimi von Manfred stammt aus einem anderen Videostammtisch.
 
+### [Episode 127 - The Incredible Machine](https://www.youtube.com/watch?v=4vpAzc1O0r4)
+
+*[06:31](https://youtu.be/4vpAzc1O0r4&t=447) Was sich liebt, das neckt sich*
+
+Ja, hier musste Stefan wirklich zensiert werden.
+
+*[07:27](https://youtu.be/4vpAzc1O0r4&t=447) Stimme*
+
+Das ist tatsächlich Miriams Stimme, jedoch 2 Oktaven tiefer gepitched und mit einem Echo versehen.
+
+*[08:42](https://youtu.be/4vpAzc1O0r4&t=522) Lache*
+
+Auch das ist Miriams Lache, ebenfalls 2 Oktaven tiefer und mit einem Echo versehen.
+
+*[08:52](https://youtu.be/4vpAzc1O0r4&t=532) Larry*
+
+Leisure Suit Larry aus dem Remake beehrt uns hier, nachdem er Miriams "wumsen" falsch verstanden hat. Allzeit bereit, unser Larry.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
