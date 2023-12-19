@@ -1252,6 +1252,35 @@ Auch das ist Miriams Lache, ebenfalls 2 Oktaven tiefer und mit einem Echo verseh
 
 Leisure Suit Larry aus dem Remake beehrt uns hier, nachdem er Miriams "wumsen" falsch verstanden hat. Allzeit bereit, unser Larry.
 
+### [Episode 128 - Micro Machines](https://www.youtube.com/watch?v=k3_vYFvc9-0)
+
+*[10:11](https://www.youtube.com/watch?v=k3_vYFvc9-0&t=611) Strudel*
+
+OK, den Strudel wird jeder erkannt haben.
+
+*[10:55](https://www.youtube.com/watch?v=k3_vYFvc9-0&t=655) Noch ein Strudel*
+
+Aber habt ihr auch diesen erkannt im Chatbereich?
+
+*[11:23](https://www.youtube.com/watch?v=k3_vYFvc9-0&t=683) Zensiert*
+
+Hier musste Michael doch tatsächlich aufgrund seiner Gesten zensiert werden.
+
+### [Episode 129 - To Be On Top](https://www.youtube.com/watch?v=PNt-Qa8Bduw)
+
+*[08:44](https://www.youtube.com/watch?v=PNt-Qa8Bduw&t=524) Konzert*
+
+Wir sehen hier Auftritte von Figuren aus verschiedenen Videospielen. Von links nach rechts: Earthworm Jim, Cool Spot und direkt links neben Michael Fire and Ice.
+
+*[10:06](https://www.youtube.com/watch?v=PNt-Qa8Bduw&t=606) Musik*
+
+Die Hintergrundmusik stammt aus To Be On Top und es ist der gesamte zweite Subsong des SID's.
+
+### [Episode 130 - The Games - Winter Edition](https://www.youtube.com/watch?v=5uMPcD1NZLU)
+
+*[02:18](https://www.youtube.com/watch?v=5uMPcD1NZLU&t=138) Huiiii*
+Das "Huiiii" stammt von Marcel aus einem anderen Videostammtisch.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
