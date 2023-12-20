@@ -1281,6 +1281,20 @@ Die Hintergrundmusik stammt aus To Be On Top und es ist der gesamte zweite Subso
 *[02:18](https://www.youtube.com/watch?v=5uMPcD1NZLU&t=138) Huiiii*
 Das "Huiiii" stammt von Marcel aus einem anderen Videostammtisch.
 
+### [Episode 131 - The Games - Summer Edition](https://www.youtube.com/watch?v=vbHXR4Rhfbg)
+
+*[13:00](https://www.youtube.com/watch?v=vbHXR4Rhfbg&t=780) Patrick*
+
+Das Avatar von "Patrick" ist André Lobineau aus der Baphomets Fluch Reihe.
+
+*[14:07](https://www.youtube.com/watch?v=vbHXR4Rhfbg&t=847) Nochmal Patrick*
+
+Und der zweite Auftritt von André Lobineau als Patrick.
+
+*[15:21](https://www.youtube.com/watch?v=vbHXR4Rhfbg&t=921) Zensiert*
+
+Der angeblich nackte wurde an der wichtigsten Stelle ausreichend dimensioniert zensiert.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
