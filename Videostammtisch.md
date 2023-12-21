@@ -1295,6 +1295,24 @@ Und der zweite Auftritt von André Lobineau als Patrick.
 
 Der angeblich nackte wurde an der wichtigsten Stelle ausreichend dimensioniert zensiert.
 
+### [Episode 132 - SWIV](https://www.youtube.com/watch?v=yVefQLbUCFQ)
+
+*[00:50](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=50) Boing Ball*
+
+Oben links hat sich der Boing Ball (das Amiga Markenzeichen) über das SWIV Logo gelegt.
+
+*[06:59](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=419) Eule*
+
+Die Agony Eule hebt links im Hintergrund zeitgleich mit dem Raumschiff ab.
+
+*[11:23](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=419) Nochmals Eule*
+
+Dasselbe wie bei 06:59 - das ist ein Fehler. Eigentlich sollte hier ein anderes Objekt aus einem anderen Spiel abheben aber das wurde vergessen.
+
+*[12:01](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=721) Musik*
+
+Bei der Hintergrundmusik handelt es sich um die Highscore Musik der Amigaversion von SWIV.
+
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
