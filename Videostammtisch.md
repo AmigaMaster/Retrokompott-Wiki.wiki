@@ -1307,17 +1307,33 @@ Die Agony Eule hebt links im Hintergrund zeitgleich mit dem Raumschiff ab.
 
 *[11:23](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=419) Nochmals Eule*
 
-Dasselbe wie bei 06:59 - das ist ein Fehler. Eigentlich sollte hier ein anderes Objekt aus einem anderen Spiel abheben aber das wurde vergessen.
+Dasselbe wie bei 06:59 - das ist ein Fehler. Eigentlich sollte hier ein anderes Objekt aus einem anderen Spiel abheben aber da wurde vergessen die Grafik anzupassen.
 
 *[12:01](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=721) Musik*
 
 Bei der Hintergrundmusik handelt es sich um die Highscore Musik der Amigaversion von SWIV.
+
+### [Episode 133 - Die Siedler 2](https://www.youtube.com/watch?v=SqxN1nxUvrE)
+
+*[00:07](https://www.youtube.com/watch?v=SqxN1nxUvrE&t=7) Schriftzug*
+
+Wem ist der "Die" Schriftzug oben bei der Texteinblendung aufgefallen?
+
+*[09:41](https://www.youtube.com/watch?v=SqxN1nxUvrE&t=581) Patrick im Abspann*
+
+Wurde aus verschieden Videostammtischen zusammengeschnitten.
 
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
 
 Abe trägt Patricks Mütze.
+
+### [Episode 135 - The Legend of Zelda: Link's Awakening](https://www.youtube.com/watch?v=v4j4dpW6Ong)
+
+*[04:01](https://www.youtube.com/watch?v=v4j4dpW6Ong&t=241) Schwertgeräusch*
+
+Das Schwertgeräusch ist ein Laserschwert aus Star Wars.
 
 ### [Episode 137 - Sim City 2000](https://youtu.be/KKqPMNPHmTg)
 
