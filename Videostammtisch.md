@@ -1359,6 +1359,24 @@ Das durch das Bild fliegende UFO stammt aus der AGA-Version des Amigaspiels Delu
 
 Purpur Tentakel aus Day of the Tentacle ist kurz beim Blitz zu sehen.
 
+### [Episode 138 - Bruce Lee](https://www.youtube.com/watch?v=udpf7BhJl40)
+
+*[00:00](https://www.youtube.com/watch?v=udpf7BhJl40) Hohohohoho*
+
+Das Hohoho stammt von Arne aus einem unbekannten anderen Videostammtisch.
+
+*[03:17](https://www.youtube.com/watch?v=udpf7BhJl40&t=197) Klementine*
+
+Natürlich ist Klementine aus der Ariel Werbung gemeint, was hier eine Klementine mit Ariel Logo auf den Plan ruft.
+
+*[10:53](https://www.youtube.com/watch?v=udpf7BhJl40&t=653) Lache*
+
+Das ist Michaels Original Lache, nur leicht verändert.
+
+*[13:01](&t=781) Bruce Lee Lurch*
+
+Der Lurch trägt das ikonische Bruce Lee Kostüm und hat seine Frisur bekommen.
+
 ### [Episode 140 - Pushover (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=ssYyyH46dQI)
 
 *Allgemein*
