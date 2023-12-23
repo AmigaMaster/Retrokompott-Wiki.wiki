@@ -1335,6 +1335,20 @@ Abe trägt Patricks Mütze.
 
 Das Schwertgeräusch ist ein Laserschwert aus Star Wars.
 
+### [Episode 136 - Blood Money](https://www.youtube.com/watch?v=k1EltZNHq9I)
+
+*Videolänge*
+
+Die Gesamtdauer des Videos beträgt 17 Minuten, 17 Sekunden und 17 Bilder.
+
+*[00:19](https://www.youtube.com/watch?v=k1EltZNHq9I&t=19) Blood Money*
+
+Das "Blood Money" ist das Original Sprachsample aus dem Spiel Blood Money.
+
+*[09:02](https://www.youtube.com/watch?v=k1EltZNHq9I&t=542) Gähnen*
+
+Bei dem Geräusch handelt es sich um einen Leoparden.
+
 ### [Episode 137 - Sim City 2000](https://youtu.be/KKqPMNPHmTg)
 
 *[02:03](https://youtu.be/KKqPMNPHmTg&t=123) UFO*
