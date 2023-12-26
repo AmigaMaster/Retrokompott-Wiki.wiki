@@ -1377,6 +1377,28 @@ Das ist Michaels Original Lache, nur leicht verändert.
 
 Der Lurch trägt das ikonische Bruce Lee Kostüm und hat seine Frisur bekommen.
 
+### [Episode 139 - Metal Gear Solid](https://www.youtube.com/watch?v=j1HIp5LjFHU)
+
+*[06:10](https://www.youtube.com/watch?v=j1HIp5LjFHU&t=370) Duke Nukem*
+
+Im Hintergrund ist wirklich Duke Nukem als Gesprächspartner nachträglich hineingeschnitten worden.
+
+*[06:33](https://www.youtube.com/watch?v=j1HIp5LjFHU&t=370) Toilette*
+
+Die Geräusche wurden nachträglich hineingeschnitten.
+
+*[11:30](https://www.youtube.com/watch?v=j1HIp5LjFHU&t=690) Fragezeichen*
+
+Das Fragezeichen ist dem Stil von Metal Gear Solid nachempfunden.
+
+*[12:09](https://www.youtube.com/watch?v=j1HIp5LjFHU&t=729) Benachrichtigungston*
+
+Der Ton stammt ebenfalls aus Metal Gear Solid.
+
+*[13:57](https://www.youtube.com/watch?v=j1HIp5LjFHU&t=837) Karton Szene*
+
+Nur wer wirklich bis zum bitteren Ende durchhält, der sieht eine der ikonischsten Szenen aus Metal Gear: Das Verstecken in einem Karton.
+
 ### [Episode 140 - Pushover (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=ssYyyH46dQI)
 
 *Allgemein*
