@@ -1399,11 +1399,27 @@ Der Ton stammt ebenfalls aus Metal Gear Solid.
 
 Nur wer wirklich bis zum bitteren Ende durchhält, der sieht eine der ikonischsten Szenen aus Metal Gear: Das Verstecken in einem Karton.
 
-### [Episode 140 - Pushover (Es gibt noch unentdecktes)](https://www.youtube.com/watch?v=ssYyyH46dQI)
+### [Episode 140 - Pushover](https://www.youtube.com/watch?v=ssYyyH46dQI)
 
 *Allgemein*
 
 Das Öffnen und Schließen aller Türen ist vertont worden, auch die eine aus dem Weltraumlevel.
+
+*[02:38](https://www.youtube.com/watch?v=ssYyyH46dQI&t=158) Oh No!*
+
+Das "Oh No" stammt aus dem Spiel Lemmings und kommt noch häufiger in diesem Best of vor.
+
+*[03:45](https://www.youtube.com/watch?v=ssYyyH46dQI&t=225) Fragezeichen und Soundeffekt*
+
+Sind wie schon mächtig bekannt eine Anspielung an Metal Gear Solid.
+
+*[04:17](https://www.youtube.com/watch?v=ssYyyH46dQI&t=257) Vorwärts und Rückwärts*
+
+Hier wird Patrick vorwärts und rückwärts abgespielt. Das besondere daran ist, dass der Ton **nicht** verändert wurde und sein Aaaaah, Ja rückwärts exakt so klingt wie zu hören.
+
+*[09:22](https://www.youtube.com/watch?v=ssYyyH46dQI&t=562) Hirschlaut*
+
+Laut der genutzten Soundbibliothek soll das tatsächlich ein Hirsch sein.
 
 ### [Episode 141 - Space Taxi](https://youtu.be/Pp0Ahy2554Y)
 
