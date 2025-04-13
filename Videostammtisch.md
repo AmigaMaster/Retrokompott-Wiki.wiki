@@ -1447,6 +1447,22 @@ Patrick möchte Marcel, der die Videos schneidet, antreiben aber das geht wohl i
 
 Patrick ist das Gedicht wohl peinlich, da er rot wird.
 
+### [Episode 142 - Grand Monster Slam](https://youtu.be/j7_spwaqcAI)
+
+[![Thumbnail](https://img.youtube.com/vi/j7_spwaqcAI/maxresdefault.jpg)](https://youtu.be/j7_spwaqcAI)
+
+*[06:02](https://youtu.be/j7_spwaqcAI&t=362) Mjom mjom mjom mjom mjom*
+
+Stammt von Danny aus einem anderen Videostammtisch und wird hier bei jedem erfolgreichen Fütterungsversuch benutzt.
+
+*[07:23](https://youtu.be/j7_spwaqcAI&t=443) Loch*
+
+Das "Werde Eins mit dem Loch" stammt aus einem anderen Videostammtisch.
+
+*[14:35](https://youtu.be/j7_spwaqcAI&t=875) Huii*
+
+Das hochgepitschte "Huii" am Ende stammt von Marcel aus einem anderen Videostammtisch.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
@@ -1537,4 +1553,4 @@ Es gibt leider kein Best Of - schaut bitte den Originalstream an.
 
 ### [Episode 123 - Z](https://www.youtube.com/watch?v=GRJxfBClbUs)
 
-### [Episode 149 - Quake]()
+### [Episode 149 - Quake](https://www.youtube.com/watch?v=27GXrYNyLY0)
