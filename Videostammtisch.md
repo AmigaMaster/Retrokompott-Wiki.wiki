@@ -783,6 +783,8 @@ Der Lurch trägt den schwarzen Gürtel um seinen Hals.
 
 ### [Episode 091 - Super Turrican](https://www.youtube.com/watch?v=cEOX4pbw0e8)
 
+[![Thumbnail](https://img.youtube.com/vi/cEOX4pbw0e8/maxresdefault.jpg)](https://youtu.be/cEOX4pbw0e8)
+
 *[11:05](https://www.youtube.com/watch?v=cEOX4pbw0e8&t=665) Yeehaw*
 
 Das zu hörende "Yeehaw" stammt von Stefan aus einem anderen Videostammtisch.
@@ -792,6 +794,8 @@ Das zu hörende "Yeehaw" stammt von Stefan aus einem anderen Videostammtisch.
 Das "Mimimi" stammt von Danny aus einem Twitch Stream.
 
 ### [Episode 092 - Mad TV](https://www.youtube.com/watch?v=XzlZ9aZ0XoI)
+
+[![Thumbnail](https://img.youtube.com/vi/XzlZ9aZ0XoI/maxresdefault.jpg)](https://youtu.be/XzlZ9aZ0XoI)
 
 *[00:00](https://www.youtube.com/watch?v=XzlZ9aZ0XoI&t=0) Schlagzeilen*
 
@@ -807,6 +811,8 @@ Es ist der Amiga-Mauspfeil von Kickstart 1.x.
 
 ### [Episode 093 - Desert Strike](https://youtu.be/d34ooCB5uFw)
 
+[![Thumbnail](https://img.youtube.com/vi/d34ooCB5uFw/maxresdefault.jpg)](https://youtu.be/d34ooCB5uFw)
+
 *[05:19](https://youtu.be/d34ooCB5uFw&t=319) Soldat auf Wachturm*
 
 Zuerst ist Patrick zu hören, wie er von Michaels Absturz spricht, direkt danach erkennt man einen kleinen Soldaten auf dem Wachturm. Der kleine Patrick mit Beret hat hier seinen zweiten Auftritt. Das erste mal ist er im Best Of Super Mario zu sehen.
@@ -820,6 +826,8 @@ Die Figur im Spiel wurde durch einen berühmt berüchtigten Diktator ersetzt. We
 Der Lurch hat ein Nachtsichtgerät auf.
 
 ### [Episode 094 - Maniac Mansion](https://www.youtube.com/watch?v=hyATC3u9oj0)
+
+[![Thumbnail](https://img.youtube.com/vi/hyATC3u9oj0/maxresdefault.jpg)](https://youtu.be/hyATC3u9oj0)
 
 *Allgemein*
 
@@ -876,6 +884,8 @@ Wie in den Texteinblendungen auch, ist hier Purpur Tentakel schwach im Himmel zu
 
 ### [Episode 095 - Mr. Nutz](https://www.youtube.com/watch?v=-f0YtMZRoy0)
 
+[![Thumbnail](https://img.youtube.com/vi/-f0YtMZRoy0/maxresdefault.jpg)](https://youtu.be/-f0YtMZRoy0)
+
 *[01:35](https://www.youtube.com/watch?v=-f0YtMZRoy0&t=95) Mr. Nutz Titelbild*
 
 Die Animation im Hintergrund wurde zusätzlich hinein geschnitten.
@@ -889,6 +899,8 @@ Die Figur, die kurz durch das Bild springt ist der Charakter aus dem Spiel Top B
 Wer bis ganz zum Ende schaut, der wird noch von Mr. Nutz überrascht. Das Geräusch stammt von einem Streifenhörnchen.
 
 ### [Episode 096 - Gobliiins](https://www.youtube.com/watch?v=jvPcXtxElq4)
+
+[![Thumbnail](https://img.youtube.com/vi/jvPcXtxElq4/maxresdefault.jpg)](https://youtu.be/jvPcXtxElq4)
 
 *[08:24](https://www.youtube.com/watch?v=jvPcXtxElq4&t=504) Schlürfen*
 
@@ -904,6 +916,8 @@ Stellt das Schnellraten aus der Fernsehshow Dalli Dalli aus den 70er und 80er Ja
 
 ### [Episode 097 - Donkey Kong Country](https://www.youtube.com/watch?v=Pr6I9Jl01-E)
 
+[![Thumbnail](https://img.youtube.com/vi/Pr6I9Jl01-E/maxresdefault.jpg)](https://youtu.be/Pr6I9Jl01-E)
+
 *[15:51](https://www.youtube.com/watch?v=Pr6I9Jl01-E&t=951) Robin im Hintergrund*
 
 Die Kommentare von Robin wurden zusätzlich hineingemischt und haben so nicht stattgefunden.
@@ -914,11 +928,15 @@ Auch hier wurden Robins Kommentare zusätzlich hineingemischt.
 
 ### [Episode 099 - Chuck Rock](https://www.youtube.com/watch?v=3r_vytAHQnQ)
 
+[![Thumbnail](https://img.youtube.com/vi/3r_vytAHQnQ/maxresdefault.jpg)](https://youtu.be/3r_vytAHQnQ)
+
 *[05:58](https://www.youtube.com/watch?v=3r_vytAHQnQ&t=358) Arne ist verliebt*
 
 Und die Herzchen fliegen durch sein RSN8887 Logo.
 
 ### [Episode 101 - Commander Keen](https://www.youtube.com/watch?v=L4gKaE1fdMk)
+
+[![Thumbnail](https://img.youtube.com/vi/L4gKaE1fdMk/maxresdefault.jpg)](https://youtu.be/L4gKaE1fdMk)
 
 *Allgemein*
 
@@ -937,6 +955,8 @@ Hier erleben wir Michael und Robin, wie sie das Spiel genießen. Nur hat das so 
 
 ### [Episode 102 - Flashback](https://www.youtube.com/watch?v=x9yoh1SxRqM)
 
+[![Thumbnail](https://img.youtube.com/vi/x9yoh1SxRqM/maxresdefault.jpg)](https://youtu.be/x9yoh1SxRqM)
+
 *Allgemein*
 
 Das Intro und Outro im Best of sind jeweils Auszüge aus der Remastered Edition von Flashback und ab und an sehen wir den Lurch auf seinen Reisen durch die unendlichen Weiten.
@@ -950,6 +970,8 @@ Nachdem Arne sagt "Es ist der Hammer", fliegt dieser spontan durch das Bild. Wer
 Das Hundejaulen wurde nachvertont.
 
 ### [Episode 103 - Oil Imperium](https://www.youtube.com/watch?v=RK--5_ZClbI)
+
+[![Thumbnail](https://img.youtube.com/vi/RK--5_ZClbI/maxresdefault.jpg)](https://youtu.be/RK--5_ZClbI)
 
 *[17:03](https://www.youtube.com/watch?v=RK--5_ZClbI&t=1023) Niveau*
 
@@ -965,6 +987,8 @@ Wurde um zwei Schnipsel aus anderen Videostammtischen ergänzt. Im Original sagt
 
 ### [Episode 104 - Stunt Car Racer](https://www.youtube.com/watch?v=b_DuPWJSSs4)
 
+[![Thumbnail](https://img.youtube.com/vi/b_DuPWJSSs4/maxresdefault.jpg)](https://youtu.be/b_DuPWJSSs4)
+
 *[00:00](https://www.youtube.com/watch?v=b_DuPWJSSs4&t=0) Flüchtender Lurch*
 
 Der Soundeffekt stammt aus dem Spiel Lemmings.
@@ -975,6 +999,8 @@ Hier wird der legendäre Spruch von Manfred aus dem Last Ninja Videostammtisch b
 
 ### [Episode 105 - Kirby's Dream Land](https://www.youtube.com/watch?v=He4RFNApL7o)
 
+[![Thumbnail](https://img.youtube.com/vi/He4RFNApL7o/maxresdefault.jpg)](https://youtu.be/He4RFNApL7o)
+
 *[05:18](https://www.youtube.com/watch?v=He4RFNApL7o&t=318) Patricks Kommentare*
 
 Die Fischkommentare stammen aus dem Soccer Kid Videostammtisch.
@@ -984,6 +1010,8 @@ Die Fischkommentare stammen aus dem Soccer Kid Videostammtisch.
 Kirby hätte sich besser nicht mit dem Retrolurch anlegen sollen. Das "Hadouken" und "Fatality" bezieht sich auf die Spiele Street Fighter bzw. Mortal Kombat.
 
 ### [Episode 106 - Hanse](https://www.youtube.com/watch?v=rDV29V-3oPM)
+
+[![Thumbnail](https://img.youtube.com/vi/rDV29V-3oPM/maxresdefault.jpg)](https://youtu.be/rDV29V-3oPM)
 
 *[01:36](https://www.youtube.com/watch?v=rDV29V-3oPM&t=96) Boing Ball*
 
@@ -1011,6 +1039,8 @@ Auch hier bekommt Stefan nochmals seinen Auftritt. Und wieder ist das Spiel in E
 
 ### [Episode 107 - Ghosts 'n Goblins](https://www.youtube.com/watch?v=le2K71_hnkY)
 
+[![Thumbnail](https://img.youtube.com/vi/le2K71_hnkY/maxresdefault.jpg)](https://youtu.be/le2K71_hnkY)
+
 *[05:13](https://www.youtube.com/watch?v=le2K71_hnkY&t=313) Texteinblendung und Übergang*
 
 Ist eine Anlehnung an eine Szene aus Monty Python's Das Leben des Brian, in dem Frauen bei einer Steinigung anwesend sind.
@@ -1029,11 +1059,15 @@ Das "Noch was richtig nerviges" wurde nachträglich hineingeschnitten.
 
 ### [Episode 108 - The Goonies](https://www.youtube.com/watch?v=7_Iwshu-qho)
 
+[![Thumbnail](https://img.youtube.com/vi/7_Iwshu-qho/maxresdefault.jpg)](https://youtu.be/7_Iwshu-qho)
+
 *[12:59](https://www.youtube.com/watch?v=7_Iwshu-qho&t=779) Outro*
 
 Die Sammlung von Patricks Ausbrüchen stammt aus Abschnitten aus dem Goonies Videostammtisch. Der Dialog zwischen Michael und Stefan wurde aus alten Videostammtischen zusammengeschnitten.
 
 ### [Episode 109 - Dragon's Lair C64](https://www.youtube.com/watch?v=z7i3E77ei5o)
+
+[![Thumbnail](https://img.youtube.com/vi/z7i3E77ei5o/maxresdefault.jpg)](https://youtu.be/z7i3E77ei5o)
 
 *[09:56](https://www.youtube.com/watch?v=z7i3E77ei5o&t=596) Das Leben des Brian*
 
@@ -1044,6 +1078,8 @@ Die Szene bis zu dem steinigen Übergang bezieht sich auf den Film "Das Leben de
 Das Outro wurde um einige Ausschnitte aus anderen Videostammtischen ergänzt - die meisten Schnipsel stammten allerdings rein aus dem Dragon's Lair Stammtisch.
 
 ### [Episode 110 - Arkanoid & Co](https://www.youtube.com/watch?v=GKr4Mkvtetk)
+
+[![Thumbnail](https://img.youtube.com/vi/GKr4Mkvtetk/maxresdefault.jpg)](https://youtu.be/GKr4Mkvtetk)
 
 *[01:14](https://www.youtube.com/watch?v=GKr4Mkvtetk&t=74) Flagge*
 
@@ -1063,6 +1099,8 @@ Wer ganz genau hinhört, der hört eine vertraute Melodie, die im Raumschiff ges
 
 ### [Episode 111 - Toki](https://www.youtube.com/watch?v=Hw3ZhgadrXM)
 
+[![Thumbnail](https://img.youtube.com/vi/Hw3ZhgadrXM/maxresdefault.jpg)](https://youtu.be/Hw3ZhgadrXM)
+
 *[05:57](https://www.youtube.com/watch?v=Hw3ZhgadrXM&t=357) Bartwischerei*
 
 Die Geräusche, als sich Michael durch seinen Bart streicht, sind nachträglich hinzugefügt.
@@ -1073,6 +1111,8 @@ Die Mimimi-Disko stammt aus diversen anderen Videostammtischen.
 
 ### [Episode 112 - Theme Park](https://www.youtube.com/watch?v=jH03O8qo41g)
 
+[![Thumbnail](https://img.youtube.com/vi/jH03O8qo41g/maxresdefault.jpg)](https://youtu.be/jH03O8qo41g)
+
 *[08:11](https://www.youtube.com/watch?v=jH03O8qo41g&t=491) Rauchende Burg*
 
 Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
@@ -1082,6 +1122,8 @@ Die Hüpfburg im Hintergrund bei Stefan raucht eine Zigarette.
 Der Lurch darf auch mal Achterbahn fahren.
 
 ### [Episode 113 - Pro Pinball Reihe](https://www.youtube.com/watch?v=XIZsvryXmso)
+
+[![Thumbnail](https://img.youtube.com/vi/XIZsvryXmso/maxresdefault.jpg)](https://youtu.be/XIZsvryXmso)
 
 *[01:25](https://www.youtube.com/watch?v=XIZsvryXmso&t=85) BoingBall*
 
@@ -1105,6 +1147,8 @@ Auch hier wurde ein Zitat aus einem anderen Videostammtisch missbraucht.
 
 ### [Episode 114 - Mad News](https://www.youtube.com/watch?v=vSoyH30qEQE)
 
+[![Thumbnail](https://img.youtube.com/vi/vSoyH30qEQE/maxresdefault.jpg)](https://youtu.be/vSoyH30qEQE)
+
 *[01:04](https://www.youtube.com/watch?v=vSoyH30qEQE&t=64) Zensiert*
 
 Da wir nach Möglichkeit sauber bleiben wollen (Haha, das wäre ja das erste Mal), wurden hier die nackten Tatsachen in der Grafik zensiert.
@@ -1123,6 +1167,8 @@ Ist aus diversen alten Videostammtischen zusammengeschnitten.
 
 ### [Episode 115 - Wizkid](https://www.youtube.com/watch?v=nRVFtRuYrEI)
 
+[![Thumbnail](https://img.youtube.com/vi/nRVFtRuYrEI/maxresdefault.jpg)](https://youtu.be/nRVFtRuYrEI)
+
 *[04:00](https://www.youtube.com/watch?v=nRVFtRuYrEI&t=240) Metal Gear Solid*
 
 Das Fragezeichen und der Ton sind Metal Gear Solid nachempfunden.
@@ -1133,6 +1179,8 @@ Und nochmal eine Anspielung auf Metal Gear Solid.
 
 ### [Episode 116 - The Humans](https://www.youtube.com/watch?v=O4pBL2QzBFE)
 
+[![Thumbnail](https://img.youtube.com/vi/O4pBL2QzBFE/maxresdefault.jpg)](https://youtu.be/O4pBL2QzBFE)
+
 *[04:09](https://www.youtube.com/watch?v=O4pBL2QzBFE&t=249) Lemming*
 
 Kaum erwähnt Sebastian das Spiel Lemmings, tummelt sich schon eines dieser putzigen Wesen auf dem Bildschirm herum.
@@ -1142,6 +1190,8 @@ Kaum erwähnt Sebastian das Spiel Lemmings, tummelt sich schon eines dieser putz
 Die Spielfigur aus Top Banana hat wieder mal einen kurzen Auftritt. Begleitet wird sie von einem "Toasty"-Ruf, der ein Easter Egg aus Mortal Kombat darstellt. Das Easter Egg tritt zufällig auf und es wird ein kleines Portrait eines Programmierers samt des Soundeffekt eingeblendet.
 
 ### [Episode 117 - Ghostbusters](https://www.youtube.com/watch?v=QMEIoYD5p0Q)
+
+[![Thumbnail](https://img.youtube.com/vi/QMEIoYD5p0Q/maxresdefault.jpg)](https://youtu.be/QMEIoYD5p0Q)
 
 *[00:00](https://www.youtube.com/watch?v=QMEIoYD5p0Q&t=0) Sirene und Protonenstrahl*
 
@@ -1161,6 +1211,8 @@ Stefan's Webcambild ist kein Fehler, sondern ist in etwa der Grafikqualität des
 
 ### [Episode 118 - Aztec Challenge](https://youtu.be/ZJD5-IGIW7o)
 
+[![Thumbnail](https://img.youtube.com/vi/ZJD5-IGIW7o/maxresdefault.jpg)](https://youtu.be/ZJD5-IGIW7o)
+
 *[04:21](https://youtu.be/ZJD5-IGIW7o&t=261) Larry Laffer*
 
 Mit Geräten im Bett spielen? Das ruft natürlich Larry Laffer aus der Leisure Suit Larry Reihe auf den Plan.
@@ -1171,11 +1223,15 @@ Patrick erwähnt häufiger Py-ranhas (anstatt Piranhas), so dass eines dieser se
 
 ### [Episode 119 - P. P. Hammer and his Pneumatic Weapon](https://www.youtube.com/watch?v=NKtmwjtr9aA)
 
+[![Thumbnail](https://img.youtube.com/vi/NKtmwjtr9aA/maxresdefault.jpg)](https://youtu.be/NKtmwjtr9aA)
+
 *[06:50](https://www.youtube.com/watch?v=NKtmwjtr9aA&t=410) Blume*
 
 Die Blume ist das Sprite aus Mario World vom NES.
 
 ### [Episode 120 - First Samurai](https://www.youtube.com/watch?v=_RgLbEINt6g)
+
+[![Thumbnail](https://img.youtube.com/vi/_RgLbEINt6g/maxresdefault.jpg)](https://youtu.be/_RgLbEINt6g)
 
 *Allgemein*
 
@@ -1191,6 +1247,8 @@ Wurde aus Teilen aus alten Videostammtischen zusammengeschnitten. Hat jemand Mic
 
 ### [Episode 122 - Rolling Ronny](https://www.youtube.com/watch?v=_rq-sCrKvIw)
 
+[![Thumbnail](https://img.youtube.com/vi/_rq-sCrKvIw/maxresdefault.jpg)](https://youtu.be/_rq-sCrKvIw)
+
 *[08:38](https://www.youtube.com/watch?v=_rq-sCrKvIw&t=518) Stefans Traum*
 
 Ist eine Szene aus Metal Gear Solid V. Man sieht die Scharfschützin Quiet in einem Helikopter.  
@@ -1201,6 +1259,8 @@ Das "Burn, Baby, burn" ist Stefan aus einem anderen Videostammtisch.
 Die Busszene stammt aus Rolling Ronny und der Lurch hat neben der Clownsnase jetzt auch einen Faschingshut auf.
 
 ### [Episode 124 - Pizza Connection](https://www.youtube.com/watch?v=at8wxwTItus)
+
+[![Thumbnail](https://img.youtube.com/vi/at8wxwTItus/maxresdefault.jpg)](https://youtu.be/at8wxwTItus)
 
 *[00:30](https://www.youtube.com/watch?v=at8wxwTItus&t=30) Pizzakartons*
 
@@ -1216,6 +1276,8 @@ Das "Pizza schmeckt mir gut" ist das Original Sample aus der Amiga Version von P
 
 ### [Episode 125 - Tomb Raider](https://www.youtube.com/watch?v=F5ft8Y3_5Vs)
 
+[![Thumbnail](https://img.youtube.com/vi/F5ft8Y3_5Vs/maxresdefault.jpg)](https://youtu.be/F5ft8Y3_5Vs)
+
 *[05:51](https://www.youtube.com/watch?v=F5ft8Y3_5Vs&t=351) Arne im Dschungel*
 
 Hat jemand die Spinne oben rechts bemerkt?
@@ -1230,11 +1292,15 @@ Chuck Norris hilft unserem Retro Chuck Norris den Raptoren zu besiegen.
 
 ### [Episode 126 - Der Clou!](https://www.youtube.com/watch?v=t1nZn8H8zWo)
 
+[![Thumbnail](https://img.youtube.com/vi/t1nZn8H8zWo/maxresdefault.jpg)](https://youtu.be/t1nZn8H8zWo)
+
 *[05:43](https://www.youtube.com/watch?v=t1nZn8H8zWo&t=343) Mimimi*
 
 Das Mimimi von Manfred stammt aus einem anderen Videostammtisch.
 
 ### [Episode 127 - The Incredible Machine](https://www.youtube.com/watch?v=4vpAzc1O0r4)
+
+[![Thumbnail](https://img.youtube.com/vi/4vpAzc1O0r4/maxresdefault.jpg)](https://youtu.be/4vpAzc1O0r4)
 
 *[06:31](https://youtu.be/4vpAzc1O0r4&t=447) Was sich liebt, das neckt sich*
 
@@ -1254,6 +1320,8 @@ Leisure Suit Larry aus dem Remake beehrt uns hier, nachdem er Miriams "wumsen" f
 
 ### [Episode 128 - Micro Machines](https://www.youtube.com/watch?v=k3_vYFvc9-0)
 
+[![Thumbnail](https://img.youtube.com/vi/k3_vYFvc9-0/maxresdefault.jpg)](https://youtu.be/k3_vYFvc9-0)
+
 *[10:11](https://www.youtube.com/watch?v=k3_vYFvc9-0&t=611) Strudel*
 
 OK, den Strudel wird jeder erkannt haben.
@@ -1268,6 +1336,8 @@ Hier musste Michael doch tatsächlich aufgrund seiner Gesten zensiert werden.
 
 ### [Episode 129 - To Be On Top](https://www.youtube.com/watch?v=PNt-Qa8Bduw)
 
+[![Thumbnail](https://img.youtube.com/vi/PNt-Qa8Bduw/maxresdefault.jpg)](https://youtu.be/PNt-Qa8Bduw)
+
 *[08:44](https://www.youtube.com/watch?v=PNt-Qa8Bduw&t=524) Konzert*
 
 Wir sehen hier Auftritte von Figuren aus verschiedenen Videospielen. Von links nach rechts: Earthworm Jim, Cool Spot und direkt links neben Michael Fire and Ice.
@@ -1278,10 +1348,14 @@ Die Hintergrundmusik stammt aus To Be On Top und es ist der gesamte zweite Subso
 
 ### [Episode 130 - The Games - Winter Edition](https://www.youtube.com/watch?v=5uMPcD1NZLU)
 
+[![Thumbnail](https://img.youtube.com/vi/5uMPcD1NZLU/maxresdefault.jpg)](https://youtu.be/5uMPcD1NZLU)
+
 *[02:18](https://www.youtube.com/watch?v=5uMPcD1NZLU&t=138) Huiiii*
 Das "Huiiii" stammt von Marcel aus einem anderen Videostammtisch.
 
 ### [Episode 131 - The Games - Summer Edition](https://www.youtube.com/watch?v=vbHXR4Rhfbg)
+
+[![Thumbnail](https://img.youtube.com/vi/vbHXR4Rhfbg/maxresdefault.jpg)](https://youtu.be/vbHXR4Rhfbg)
 
 *[13:00](https://www.youtube.com/watch?v=vbHXR4Rhfbg&t=780) Patrick*
 
@@ -1296,6 +1370,8 @@ Und der zweite Auftritt von André Lobineau als Patrick.
 Der angeblich nackte wurde an der wichtigsten Stelle ausreichend dimensioniert zensiert.
 
 ### [Episode 132 - SWIV](https://www.youtube.com/watch?v=yVefQLbUCFQ)
+
+[![Thumbnail](https://img.youtube.com/vi/yVefQLbUCFQ/maxresdefault.jpg)](https://youtu.be/yVefQLbUCFQ)
 
 *[00:50](https://www.youtube.com/watch?v=yVefQLbUCFQ&t=50) Boing Ball*
 
@@ -1315,6 +1391,8 @@ Bei der Hintergrundmusik handelt es sich um die Highscore Musik der Amigaversion
 
 ### [Episode 133 - Die Siedler 2](https://www.youtube.com/watch?v=SqxN1nxUvrE)
 
+[![Thumbnail](https://img.youtube.com/vi/SqxN1nxUvrE/maxresdefault.jpg)](https://youtu.be/SqxN1nxUvrE)
+
 *[00:07](https://www.youtube.com/watch?v=SqxN1nxUvrE&t=7) Schriftzug*
 
 Wem ist der "Die" Schriftzug oben bei der Texteinblendung aufgefallen?
@@ -1325,17 +1403,23 @@ Wurde aus verschieden Videostammtischen zusammengeschnitten.
 
 ### [Episode 134 - Oddworld Abe's Oddysee](https://www.youtube.com/watch?v=D6XB6oBtqBI)
 
+[![Thumbnail](https://img.youtube.com/vi/D6XB6oBtqBI/maxresdefault.jpg)](https://youtu.be/D6XB6oBtqBI)
+
 *[00:07](https://www.youtube.com/watch?v=D6XB6oBtqBI&t=7) Abe's Mütze*
 
 Abe trägt Patricks Mütze.
 
 ### [Episode 135 - The Legend of Zelda: Link's Awakening](https://www.youtube.com/watch?v=v4j4dpW6Ong)
 
+[![Thumbnail](https://img.youtube.com/vi/v4j4dpW6Ong/maxresdefault.jpg)](https://youtu.be/v4j4dpW6Ong)
+
 *[04:01](https://www.youtube.com/watch?v=v4j4dpW6Ong&t=241) Schwertgeräusch*
 
 Das Schwertgeräusch ist ein Laserschwert aus Star Wars.
 
 ### [Episode 136 - Blood Money](https://www.youtube.com/watch?v=k1EltZNHq9I)
+
+[![Thumbnail](https://img.youtube.com/vi/k1EltZNHq9I/maxresdefault.jpg)](https://youtu.be/k1EltZNHq9I)
 
 *Videolänge*
 
@@ -1351,6 +1435,8 @@ Bei dem Geräusch handelt es sich um einen Leoparden.
 
 ### [Episode 137 - Sim City 2000](https://youtu.be/KKqPMNPHmTg)
 
+[![Thumbnail](https://img.youtube.com/vi/KKqPMNPHmTg/maxresdefault.jpg)](https://youtu.be/KKqPMNPHmTg)
+
 *[02:03](https://youtu.be/KKqPMNPHmTg&t=123) UFO*
 
 Das durch das Bild fliegende UFO stammt aus der AGA-Version des Amigaspiels Deluxe Galaga.
@@ -1360,6 +1446,8 @@ Das durch das Bild fliegende UFO stammt aus der AGA-Version des Amigaspiels Delu
 Purpur Tentakel aus Day of the Tentacle ist kurz beim Blitz zu sehen.
 
 ### [Episode 138 - Bruce Lee](https://www.youtube.com/watch?v=udpf7BhJl40)
+
+[![Thumbnail](https://img.youtube.com/vi/udpf7BhJl40/maxresdefault.jpg)](https://youtu.be/udpf7BhJl40)
 
 *[00:00](https://www.youtube.com/watch?v=udpf7BhJl40) Hohohohoho*
 
@@ -1378,6 +1466,9 @@ Das ist Michaels Original Lache, nur leicht verändert.
 Der Lurch trägt das ikonische Bruce Lee Kostüm und hat seine Frisur bekommen.
 
 ### [Episode 139 - Metal Gear Solid](https://www.youtube.com/watch?v=j1HIp5LjFHU)
+
+[![Thumbnail](https://img.youtube.com/vi/j1HIp5LjFHU/maxresdefault.jpg)](https://youtu.be/j1HIp5LjFHU)
+
 
 *[06:10](https://www.youtube.com/watch?v=j1HIp5LjFHU&t=370) Duke Nukem*
 
@@ -1401,6 +1492,8 @@ Nur wer wirklich bis zum bitteren Ende durchhält, der sieht eine der ikonischst
 
 ### [Episode 140 - Pushover](https://www.youtube.com/watch?v=ssYyyH46dQI)
 
+[![Thumbnail](https://img.youtube.com/vi/ssYyyH46dQI/maxresdefault.jpg)](https://youtu.be/ssYyyH46dQI)
+
 *Allgemein*
 
 Das Öffnen und Schließen aller Türen ist vertont worden, auch die eine aus dem Weltraumlevel.
@@ -1422,6 +1515,8 @@ Hier wird Patrick vorwärts und rückwärts abgespielt. Das besondere daran ist,
 Laut der genutzten Soundbibliothek soll das tatsächlich ein Hirsch sein.
 
 ### [Episode 141 - Space Taxi](https://youtu.be/Pp0Ahy2554Y)
+
+[![Thumbnail](https://img.youtube.com/vi/Pp0Ahy2554Y/maxresdefault.jpg)](https://youtu.be/Pp0Ahy2554Y)
 
 *Allgemein*
 
@@ -1462,6 +1557,14 @@ Das "Werde Eins mit dem Loch" stammt aus einem anderen Videostammtisch.
 *[14:35](https://youtu.be/j7_spwaqcAI&t=875) Huii*
 
 Das hochgepitschte "Huii" am Ende stammt von Marcel aus einem anderen Videostammtisch.
+
+### [Episode 143 - Duke Nukem 3D](Grbi3yEGnx0)
+
+[![Thumbnail](https://img.youtube.com/vi/Grbi3yEGnx0/maxresdefault.jpg)](https://youtu.be/Grbi3yEGnx0)
+
+*Allgemein*
+
+Einige Stellen wurden mit Duke Nukem Sprüchen nachvertont.
 
 ## Episoden ohne Easter Eggs
 
@@ -1505,11 +1608,19 @@ Unser erster Versuch und leider ist viel zu wenig vom Spiel zu sehen, was wir de
 
 ### [Episode 019 - Last Ninja](https://www.youtube.com/watch?v=q9oycisNTnw)
 
+[![Thumbnail](https://img.youtube.com/vi/q9oycisNTnw/maxresdefault.jpg)](https://youtu.be/q9oycisNTnw)
+
 ### [Episode 020 - Turrican 2](https://www.youtube.com/watch?v=2w66mf0KX4A)
 
-### [Episode 021 - Ruff'n Tumble](https://www.youtube.com/watch?v=2w66mf0KX4A)
+[![Thumbnail](https://img.youtube.com/vi/2w66mf0KX4A/maxresdefault.jpg)](https://youtu.be/2w66mf0KX4A)
+
+### [Episode 021 - Ruff'n Tumble](https://www.youtube.com/watch?v=YLJ7vn5_wj0)
+
+[![Thumbnail](https://img.youtube.com/vi/YLJ7vn5_wj0/maxresdefault.jpg)](https://youtu.be/YLJ7vn5_wj0)
 
 ### [Episode 022 - Last Ninja 2](https://www.youtube.com/watch?v=N-lQ249Wx-g)
+
+[![Thumbnail](https://img.youtube.com/vi/N-lQ249Wx-g/maxresdefault.jpg)](https://youtu.be/N-lQ249Wx-g)
 
 ### [Episode 025 - Turrican 3 und andere](https://www.youtube.com/watch?v=8PSIiVyhI-I)
 
@@ -1545,12 +1656,20 @@ Durch einen Fehler beim Streaming gibt es kein Best Of, also auch kein Easter Eg
 
 ### [Episode 098 - Fire and Ice](https://www.youtube.com/watch?v=QHVSWbBtOm0)
 
+[![Thumbnail](https://img.youtube.com/vi/QHVSWbBtOm0/maxresdefault.jpg)](https://youtu.be/QHVSWbBtOm0)
+
 ### [Episode 100 - Sonic the Hedgehog](https://www.youtube.com/watch?v=CZsk6gZmWRA)
 
 Es gibt leider kein Best Of - schaut bitte den Originalstream an.
 
 ### [Episode 121 - Armalyte](https://www.youtube.com/watch?v=AmFDetSBowM)
 
+[![Thumbnail](https://img.youtube.com/vi/AmFDetSBowM/maxresdefault.jpg)](https://youtu.be/AmFDetSBowM)
+
 ### [Episode 123 - Z](https://www.youtube.com/watch?v=GRJxfBClbUs)
 
+[![Thumbnail](https://img.youtube.com/vi/GRJxfBClbUs/maxresdefault.jpg)](https://youtu.be/GRJxfBClbUs)
+
 ### [Episode 149 - Quake](https://www.youtube.com/watch?v=27GXrYNyLY0)
+
+[![Thumbnail](https://img.youtube.com/vi/27GXrYNyLY0/maxresdefault.jpg)](https://youtu.be/27GXrYNyLY0)
