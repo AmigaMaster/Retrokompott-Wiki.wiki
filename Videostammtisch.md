@@ -1578,6 +1578,18 @@ Das Spiel heißt "Pirates!" und nicht "Pirates" - so viel Zeit muss sein.
 
 Stefan wurde eine feuchte Aussprach bei den typisch spanischen "c" Lauten angedichtet. Das wiederholt sich an weiteren Stellen im Best Of.
 
+### [Episode 145 - New Zealand Story](https://youtu.be/LLLkY9knzNk)
+
+[![Thumbnail](https://img.youtube.com/vi/LLLkY9knzNk/maxresdefault.jpg)](https://youtu.be/LLLkY9knzNk)
+
+*[04:45](https://youtu.be/LLLkY9knzNk&t=285) Navi*
+
+Die Richtungsanweisung stammt von Marcel aus einem anderen Videostammtisch.
+
+*[09:45](https://youtu.be/LLLkY9knzNk&t=585) Navigator*
+
+Im Chatfenster erscheint der Navigatorkopf aus The Secret of Monkey Island.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
