@@ -1558,7 +1558,7 @@ Das "Werde Eins mit dem Loch" stammt aus einem anderen Videostammtisch.
 
 Das hochgepitschte "Huii" am Ende stammt von Marcel aus einem anderen Videostammtisch.
 
-### [Episode 143 - Duke Nukem 3D](Grbi3yEGnx0)
+### [Episode 143 - Duke Nukem 3D](https://youtu.be/Grbi3yEGnx0)
 
 [![Thumbnail](https://img.youtube.com/vi/Grbi3yEGnx0/maxresdefault.jpg)](https://youtu.be/Grbi3yEGnx0)
 
@@ -1566,15 +1566,15 @@ Das hochgepitschte "Huii" am Ende stammt von Marcel aus einem anderen Videostamm
 
 Einige Stellen wurden mit Duke Nukem Sprüchen nachvertont.
 
-### [Episode 144 - Pirates!](ccdCkkPPZQc)
+### [Episode 144 - Pirates!](https://youtu.be/ccdCkkPPZQc)
 
 [![Thumbnail](https://img.youtube.com/vi/ccdCkkPPZQc/maxresdefault.jpg)](https://youtu.be/ccdCkkPPZQc)
 
-*[00:17](&t=17) Pirates!*
+*[00:17](https://youtu.be/ccdCkkPPZQc&t=17) Pirates!*
 
 Das Spiel heißt "Pirates!" und nicht "Pirates" - so viel Zeit muss sein.
 
-*[05:07](&t=307) Feuchte Aussprache*
+*[05:07](https://youtu.be/ccdCkkPPZQc&t=307) Feuchte Aussprache*
 
 Stefan wurde eine feuchte Aussprach bei den typisch spanischen "c" Lauten angedichtet. Das wiederholt sich an weiteren Stellen im Best Of.
 
