@@ -1566,6 +1566,18 @@ Das hochgepitschte "Huii" am Ende stammt von Marcel aus einem anderen Videostamm
 
 Einige Stellen wurden mit Duke Nukem Sprüchen nachvertont.
 
+### [Episode 144 - Pirates!](ccdCkkPPZQc)
+
+[![Thumbnail](https://img.youtube.com/vi/ccdCkkPPZQc/maxresdefault.jpg)](https://youtu.be/ccdCkkPPZQc)
+
+*[00:17](&t=17) Pirates!*
+
+Das Spiel heißt "Pirates!" und nicht "Pirates" - so viel Zeit muss sein.
+
+*[05:07](&t=307) Feuchte Aussprache*
+
+Stefan wurde eine feuchte Aussprach bei den typisch spanischen "c" Lauten angedichtet. Das wiederholt sich an weiteren Stellen im Best Of.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
