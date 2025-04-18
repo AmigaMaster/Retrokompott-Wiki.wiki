@@ -1590,6 +1590,22 @@ Die Richtungsanweisung stammt von Marcel aus einem anderen Videostammtisch.
 
 Im Chatfenster erscheint der Navigatorkopf aus The Secret of Monkey Island.
 
+### [Episode 146 - Dune 2](https://youtu.be/P0R6U1q2dlo)
+
+[![Thumbnail](https://img.youtube.com/vi/P0R6U1q2dlo/maxresdefault.jpg)](https://youtu.be/P0R6U1q2dlo)
+
+*[00:56](https://youtu.be/P0R6U1q2dlo&t=56) Spectrum*
+
+Spectrum oder oder Speck drum? Das ist hier die Frage. Schaut mal oben links ins Chat Fenster.
+
+*[01:01](https://youtu.be/P0R6U1q2dlo&t=61) Robin*
+
+Patrick spricht vom anstürmenden Robin, der dann auch wie in Jurassic Park in Szene gesetzt wird.
+
+*[09:04](https://youtu.be/P0R6U1q2dlo&t=544) Musik*
+
+Im Hintergrund hört man das Original Amiga MOD Musikstück "Ecolove2 aus Dune 2. Es ist allerdings auf 86% der Originalgeschwindigkeit gedrosselt.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
