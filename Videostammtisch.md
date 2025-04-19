@@ -1612,7 +1612,7 @@ Im Hintergrund hört man das Original Amiga MOD Musikstück "Ecolove2 aus Dune 2
 
 *[00:00](https://youtu.be/B0y14UTWCZI&t=0) Gesang*
 
-Was wir hier hören ist Arne, der die Hauptmelodie von James Pond 2 zum Besten gibt.
+Wir hören hier Arne, der die Titelmelodie von James Pond 2 zum Besten gibt.
 
 ## Episoden ohne Easter Eggs
 
