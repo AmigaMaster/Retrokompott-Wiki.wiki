@@ -1606,6 +1606,14 @@ Patrick spricht vom anstürmenden Robin, der dann auch wie in Jurassic Park in S
 
 Im Hintergrund hört man das Original Amiga MOD Musikstück "Ecolove2 aus Dune 2. Es ist allerdings auf 86% der Originalgeschwindigkeit gedrosselt.
 
+### [Episode 147 - James Pond 2 Robocod](https://youtu.be/B0y14UTWCZI)
+
+[![Thumbnail](https://img.youtube.com/vi/B0y14UTWCZI/maxresdefault.jpg)](https://youtu.be/B0y14UTWCZI)
+
+*[00:00](https://youtu.be/B0y14UTWCZI&t=0) Gesang*
+
+Was wir hier hören ist Arne, der die Hauptmelodie von James Pond 2 zum Besten gibt.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
