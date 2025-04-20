@@ -1614,6 +1614,15 @@ Im Hintergrund hört man das Original Amiga MOD Musikstück "Ecolove2 aus Dune 2
 
 Wir hören hier Arne, der die Titelmelodie von James Pond 2 zum Besten gibt.
 
+### [Episode 148 - Arabian Nights](https://youtu.be/CbjQqvY3sSA)
+
+[![Thumbnail](https://img.youtube.com/vi/CbjQqvY3sSA/maxresdefault.jpg)](https://youtu.be/CbjQqvY3sSA)
+
+*[14:40](https://youtu.be/CbjQqvY3sSA&t=880) Metal Gear Solid und Doom*
+
+Wir sehen den Hauptcharakter aus Arabian Nights, wie er sich darüber erschreckt, dass Stefan plötzlich Doom spielt.  
+Bei 15:07 fehlt er dann in der Spielgrafik hinter Manfred und man hört im Hintergrund eine Spraydose, mit der er Doom übersprüht und das Arabian Nights Logo an einer Kette hinunterlässt.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
