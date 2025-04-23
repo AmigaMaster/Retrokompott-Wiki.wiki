@@ -1623,6 +1623,54 @@ Wir hören hier Arne, der die Titelmelodie von James Pond 2 zum Besten gibt.
 Wir sehen den Hauptcharakter aus Arabian Nights, wie er sich darüber erschreckt, dass Stefan plötzlich Doom spielt.  
 Bei 15:07 fehlt er dann in der Spielgrafik hinter Manfred und man hört im Hintergrund eine Spraydose, mit der er Doom übersprüht und das Arabian Nights Logo an einer Kette hinunterlässt.
 
+### [Episode 150 - Lemmings 2](https://youtu.be/YVO0q4DZW40)
+
+[![Thumbnail](https://img.youtube.com/vi/YVO0q4DZW40/maxresdefault.jpg)](https://youtu.be/YVO0q4DZW40)
+
+*[00:08](https://youtu.be/YVO0q4DZW40&t=8) Boing und Plopp und weitere Soundeffekte und Musik*
+
+Die Soundeffekte stammen aus dem Original Lemmings 1 Spiel und die Musik ist die Titelmelodie aus Lemmings 2.
+
+*[00:10](https://youtu.be/YVO0q4DZW40&t=10) Huiiii*
+
+Das "Huiii" stammt von Marcel aus einem der Videostammtische.
+
+*[01:51](https://youtu.be/YVO0q4DZW40&t=111) Eule*
+
+Hier fliegt die Eule aus dem Spiel Agony durch das Bild.
+
+*[02:53](https://youtu.be/YVO0q4DZW40&t=173) Hochlandlemming*
+
+Beim eingeblendeten Anhänger handelt es sich um einen der im Originalspiel enthaltenen Lemminge.
+
+*[05:14](https://youtu.be/YVO0q4DZW40&t=314) Turbolemming*
+
+Das Sprite aus Lemmings 1 rast beim Wort Turbolemming durch das Bild, auch wieder begleitet von einem original Soundeffekt.
+
+*[05:22](https://youtu.be/YVO0q4DZW40&t=322) Fatality*
+
+Der Soundeffekt stammt aus Mortal Kombat.
+
+*[06:18](https://youtu.be/YVO0q4DZW40&t=378) Katze & Metal Gear Solid*
+
+Der Tierlaut stammt von einem Puma, das Fragezeichen und der Soundeffekt sind die bereits allseits bekannten Effekte aus dem Spiel Metal Gear Solid.
+
+*[07:46](https://youtu.be/YVO0q4DZW40&t=466) Toastie*
+
+Das berühmte Toastie Easter Egg stammt aus Mortal Kombat. Im Best of wird aber das Programmiererbild durch das Klettersprite von Ghost 'n Goblins ersetzt, bei dem man das Hinterteil sieht.
+
+*[11:54](https://youtu.be/YVO0q4DZW40&t=714) Zensur*
+
+Stefan hat hier gar nichts gesagt, der Beep wurde einfach so darübergelegt.
+
+*[15:31](https://youtu.be/YVO0q4DZW40&t=931) Worms*
+
+Nachdem Stefan auch noch behauptet, dass er Worms nicht gerade mag, tritt eines dieser possierlichen Tierchen auf den Plan. Die Sprachsamples stammen aus einem der Worms Spiele.
+
+*[17:16](https://youtu.be/YVO0q4DZW40&t=1036) Outro*
+
+Das Outro ist dieses mal dem Amiga Betriebssystem unter Kickstart (quasi das BIOS) und Workbench V1.3 (Dem Betriebssystem) gewidmet. Es beginnt mit dem Startgeräusch des Floppylaufwerks, gefolgt von den Ladegeräuschen. Danach folgt das typische Flackern beim Entpacken von Programmen, bevor nochmals die Grafik des Lurchs nachgeladen wird, der zudem mit einem typischen Sinusscrollereffekt animiert ist.
+
 ## Episoden ohne Easter Eggs
 
 ### [Episode 001 - Prince of Persia](https://www.youtube.com/watch?v=MAmoOssPqiE)
