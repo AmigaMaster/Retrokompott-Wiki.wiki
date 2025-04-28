@@ -7,9 +7,6 @@ Eine Anleitung, was zur Teilnahme benötigt wird, findet man auf der [Retrokompo
 Die Liste aller bisher entdeckten oder im Zuge des BoingsWorld Discord Adventskalenders 2021 veröffentlichten Easter Eggs.  
 Jedes Best Of ist mit einem Klick auf die Überschrift direkt verlinks und ein Klick auf die Zeitangaben springt sofort zur Stelle des Easter Eggs.
 
->**INFO:** Es gibt weiterhin unentdeckte Easter Eggs  
->Falls du eines finden solltest, aktualisiere gerne dieses Wiki oder hinterlasse eine Nachricht auf dem BoingsWorld Discord Server. Einladungslink in der Fußnote unten auf dieser Seite.
-
 ### [Episode 023 - X-Out](https://www.youtube.com/watch?v=HLGTKCSRXN0)
 
 *[00:00](https://www.youtube.com/watch?v=HLGTKCSRXN0&t=0) Intro*
