@@ -311,7 +311,7 @@ Ab hier ist im Hintergrund immer ein weinendes Baby zu hören, wenn Marcel im Bi
 
 *[15:58](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=958) Arnes Kommentar*
 
-Der Kommentar von Arne ist nur eingespielt und hat so nie stattgefunden. Patrick wird bezogen auf das Thema Hochzeit und Marcels und Arnes eingespieltem Kommentar rot im Gesicht bevor er plötzlich zum Teufel mutiert.
+Der Kommentar von Arne ist nur eingespielt und hat so nie stattgefunden. Patrick wird bezogen auf das Thema Hochzeit und Marcels und Arnes eingespieltem Kommentar rot im Gesicht, bevor er plötzlich zum Teufel mutiert.
 
 *[21:40](https://www.youtube.com/watch?v=5jjb0Q5WWfk&t=1300) Outro*
 
